@@ -1,6 +1,777 @@
 {
   "selected": [
     {
+      "title": "Μάντσεστερ Γιουνάιτεντ: Ο Ποτσετίνο άγγιξε αρνητικό ρεκόρ Premier League",
+      "link": "https://www.gazzetta.gr/football/premier-league/2591821/mantsester-gioynaitent-o-potsetino-aggixe-arnitiko-rekor-premier",
+      "date": "2026-12-02T23:00:33+00:00",
+      "summary": "Ο Μαουρίτσιο Ποτσετίνο έχει πραγματοποιήσει τραγικό ξεκίνημα στον πάγκο της Μάντσεστερ Γιουνάιτεντ, αγγίζοντας το απόλυτο αρνητικό ρεκόρ.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pochettino_getty.jpg?itok=hv-e63Ht",
+      "categories": [
+        "Premier League",
+        "Μάντσεστερ Γιουνάιτεντ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "be048982a11f97d6f67414d3",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ρεκόρ αποκλεισμών ομάδων της LaLiga στο Κύπελλο Ισπανίας!",
+      "link": "http://www.sport-fm.gr/article/5165062",
+      "date": "2026-12-02T23:00:00+00:00",
+      "summary": "Ο αποκλεισμός-σοκ της Θέλτα απ’ το Κύπελλο Ισπανίας σήμανε αρνητικό ρεκόρ για τις ομάδες της LaLiga.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/03/celta_010215.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "ba877964a23966959da4e186",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Μπαρτσελόνα - Ατλέτικο: Ο Σιμεόνε έκανε νοήματα στον διαιτητή να μετρήσει το γκολ",
+      "link": "https://www.gazzetta.gr/football/la-liga/2591820/mpartselona-atletiko-o-simeone-ekane-noimata-ston-diaititi-na-metrisei",
+      "date": "2026-12-02T22:51:00+00:00",
+      "summary": "Ο Ντιέγκο Σιμεόνε προσπάθησε να... ψήσει τον διαιτητή να μετρήσει το γκολ της Ατλέτικο Μαδρίτης ενάντια στην Μπαρτσελόνα.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/simeone_diaititis.jpg?itok=aG-EiqR7",
+      "categories": [
+        "La Liga",
+        "Μπαρτσελόνα",
+        "Ατλέτικο Μαδρίτης",
+        "Ποδόσφαιρο"
+      ],
+      "id": "e828f13a8758470a8ac9645f",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κόμο - Κρεμονέζε 0-2: Εκτός Κυπέλλου η ομάδα του Δουβίκα",
+      "link": "https://www.gazzetta.gr/football/kypello-italias/2591819/komo-kremoneze-0-2-ektos-kypelloy-i-omada-toy-doybika",
+      "date": "2026-12-02T22:36:22+00:00",
+      "summary": "Η Κρεμονέζε πέταξε εκτός Κυπέλλου Ιταλίας την Κόμο του Τάσου Δουβίκα, νικώντας τη 2-0 εκτός έδρας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/cremonese_getty.jpg?itok=fc2_LdNp",
+      "categories": [
+        "Κύπελλο Ιταλίας",
+        "Κρεμονέζε",
+        "Κόμο",
+        "Ποδόσφαιρο"
+      ],
+      "id": "f2d3a34b43e607de71a5bdeb",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κύπελλο Ισπανίας: Αποκλεισμός-σοκ από ομάδα Δ' κατηγορίας για τη Θέλτα",
+      "link": "https://www.gazzetta.gr/football/copa-del-rey/2591818/kypello-ispanias-apokleismos-sok-apo-omada-d-katigorias-gia-ti-thelta",
+      "date": "2026-12-02T22:32:00+00:00",
+      "summary": "Θύμα έκπληξης έπεσε στο Κύπελλο Ισπανίας η Θέλτα, που ηττήθηκε 1-0 από την Αρόσα της Δ' κατηγορίας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/celta_getty.jpg?itok=Cir0ma0o",
+      "categories": [
+        "Copa del Rey",
+        "Θέλτα",
+        "Ντεπορτίβο Λα Κορούνια",
+        "Ποδόσφαιρο"
+      ],
+      "id": "ef80d9510e507b70016fb613",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Μπαρτσελόνα - Ατλέτικο Μαδρίτης 2-1: Οι Καταλανοί πήραν το δραματικό ντέρμπι και συνεχίζουν ακάθεκτοι στην κορυφή",
+      "link": "https://www.gazzetta.gr/football/la-liga/2591817/mpartselona-atletiko-madrlitis-2-1-oi-katalanoi-piran-dramatiko-ntermpi",
+      "date": "2026-12-02T22:30:18+00:00",
+      "summary": "Ακάθεκτη συνεχίζει η Μπαρτσελόνα στη La Liga, η οποία λύγισε την Ατλέτικο με 2-1 στο Καμπ Νόου και ξέφυγε ακόμα περισσότερο στη βαθμολογία.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2307370161_1.jpg?itok=HaqAIEdp",
+      "categories": [
+        "La Liga",
+        "Μπαρτσελόνα",
+        "Ατλέτικο Μαδρίτης",
+        "Ποδόσφαιρο"
+      ],
+      "id": "40505ce97c9059045bc51d34",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "No Karetsas, no party: Η Αιντραχτ απέκλεισε την Ντόρτμουντ με πεντάρα - Ολα τα αποτελέσματα του κυπέλλου Γερμανίας",
+      "link": "https://www.athletiko.gr/no-karetsas-no-party-i-aintracht-apekleise-tin-ntortmoynt-me-pentara-ola-ta-apotelesmata-toy-kypelloy-germanias-119730",
+      "date": "2026-12-02T22:27:00+00:00",
+      "summary": "    Βραδιά γεμάτη γκολ, ανατροπές και συγκινήσεις στο Κύπελλο Γερμανίας, με τις Άιντραχτ Φρανκφούρτης, Λειψία, Φράιμπουργκ και Άουγκσμπουργκ να ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/imago1086681925h.jpg?crop=2048,1152,0,213",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "ff9626233e7a12fd57e3f5fc",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Έστειλε μήνυμα προς πάσα κατεύθυνση ο Ολυμπιακός!",
+      "link": "https://www.athletiko.gr/esteile-minyma-pros-pasa-kateythynsi-o-olympiakos-119729",
+      "date": "2026-12-02T22:18:00+00:00",
+      "summary": "    Για να είμαι ειλικρινής, δεν πίστευα πως ένα παιχνίδι Κυπέλλου ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό, με τα δεδομένα που υπήρχαν πριν από τη ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5477344.jpg?crop=2048,1152,0,80",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "54e99004c91ba7bfedaddd34",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Μαύρα χάλια η προτελευταία Γιουνάιτεντ, ήττα και στο Νιούκαστλ - Νέα γκέλα για Άρσεναλ και... φωτιά στο πρωτάθλημα!",
+      "link": "http://www.sport-fm.gr/article/5165059",
+      "date": "2026-12-02T22:14:00+00:00",
+      "summary": "Απογοητευτική Γιουνάιτεντ, ηττήθηκε και στο Νιούκαστλ, παραμένοντας προτελευταία, κακό αποτέλεσμα και για την Άρσεναλ που ισοφαρίστηκε από την Μπρέντφορντ στο 88' και έβαλε φωτιά στο πρωτάθλημα!",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/03/rttyulkghg_001436.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "f57aedf5d82e1c8ac1bbfd05",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Premier League: Δεν λέει να σηκώσει κεφάλι η Γιουνάιτεντ - Νέα γκέλα για Άρσεναλ",
+      "link": "https://www.gazzetta.gr/football/premier-league/2591815/premier-league-den-leei-na-sikosei-kefali-i-gioynaitent-nea-gkela",
+      "date": "2026-12-02T22:10:41+00:00",
+      "summary": "Η Μάντσεστερ Γιουνάιτεντ ηττήθηκε ξανά, αυτή τη 2-1 εκτός έδρας από τη Νιουκάστλ, την ώρα που η Άρσεναλ έμενε στο 1-1 με την Μπρέντφορντ.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/manchester_united_getty.jpg?itok=TbrVCKkz",
+      "categories": [
+        "Premier League",
+        "Μάντσεστερ Γιουνάιτεντ",
+        "Νιούκαστλ",
+        "Μπρέντφορντ",
+        "Άρσεναλ",
+        "Έβερτον",
+        "Άστον Βίλα",
+        "Μπόρνμουθ",
+        "Μπράιτον",
+        "Ποδόσφαιρο"
+      ],
+      "id": "4326214154e03a1ad89c49ea",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ο Μπαρτζώκας δεν υποστηρίζει μόνο τον Ολυμπιακό - Ποιας άλλης ομάδας είναι οπαδός",
+      "link": "https://www.athletiko.gr/o-mpartzokas-den-ypostirizei-mono-ton-olympiako-poias-allis-omadas-einai-opados-119724",
+      "date": "2026-12-02T21:57:00+00:00",
+      "summary": "    Ο Γιώργος Μπαρτζώκας έχει συνδέσει εδώ και χρόνια το όνομά του με τον Ολυμπιακό, τόσο λόγω της παρουσίας του στον πάγκο των «ερυθρόλευκων», όσο και ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/34/6986467.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "8479d1d464d2e92980c3c479",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Πέντε ομάδες προκρίθηκαν στα προημιτελικά του Champions League - Διεκδικεί θέση στους «8» ο Ολυμπιακός",
+      "link": "https://www.athletiko.gr/pente-omades-prokrithikan-sta-proimitelika-toy-champions-league-diekdikei-thesi-stoys-8-o-olympiakos-119715",
+      "date": "2026-12-02T21:55:00+00:00",
+      "summary": "    Η φάση των ομίλων του Champions League πλησιάζει στην ολοκλήρωσή της&nbsp;και ήδη πέντε ομάδες έχουν εξασφαλίσει μαθηματικά την πρόκριση στα ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5413026.jpg",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "7631adb48b8ff439f83aa143",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Η Κρεμονέζε της Serie B προσγείωσε απότομα την Κόμο και την απέκλεισε από το Κύπελλο Ιταλίας",
+      "link": "http://www.sport-fm.gr/article/5165053",
+      "date": "2026-12-02T21:52:00+00:00",
+      "summary": "Η Κόμο του Δουβίκα παρατάχθηκε με αρκετές αλλαγές στην ενδεκάδα της κόντρα στην Κρεμονέζε της Serie B και το πλήρωσε, γνωρίζοντας την ήττα 2-0 και μένοντας εκτός προημιτελικών του Κυπέλλου Ιταλίας.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/02/hyj9s6jwyaathgh-(1)_235123.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "786caf0df9e9eee0d699bf4e",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ανοιχτό το θέμα του ΜακΚίσικ για τον Ολυμπιακό - Ποια τα τελευταία δεδομένα",
+      "link": "https://www.athletiko.gr/anoichto-to-thema-toy-makkisik-gia-ton-olympiako-poia-ta-teleytaia-dedomena-119717",
+      "date": "2026-12-02T21:50:00+00:00",
+      "summary": "    Η ενδεχόμενη επιστροφή του Σακίλ ΜακΚίσικ είναι ένα σενάριο που απασχολεί τον Ολυμπιακό τις τελευταίες εβδομάδες, ιδιαίτερα μετά το κενό που άφησε ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5094079.jpg?crop=2048,1152,0,68",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "1a755f9a2761325774d6e447",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Άιντραχτ Φρανκφούρτης - Ντόρτμουντ 5-2: Την πέταξε εκτός Κυπέλλου με πεντάρα",
+      "link": "https://www.gazzetta.gr/football/kypello-germanias/2591814/aintraht-frankfoyrtis-ntortmoynt-5-2-tin-petaxe-ektos-kypelloy",
+      "date": "2026-12-02T21:48:24+00:00",
+      "summary": "Η Άιντραχτ επικράτησε 5-2 της Ντόρτμουντ στη Φρανκφούρτη και πέρασε στα προημιτελικά του Κυπέλλου Γερμανίας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/eintracht_getty.jpg?itok=erNhuiHN",
+      "categories": [
+        "Κύπελλο Γερμανίας",
+        "Άιντραχτ Φρανκφούρτης",
+        "Ντόρτμουντ",
+        "Μπόχουμ",
+        "Άουγκσμπουργκ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "abedc5e6d3d4d77b74e1019a",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός: Κυριαρχικός, ισοπεδωτικός και με έναν Γιάρεμτσουκ από άλλον πλανήτη!",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591797/olympiakos-kyriarhikos-isopedotikos-kai-me-enan-giaremtsoyk-apo",
+      "date": "2026-12-02T21:19:07+00:00",
+      "summary": "Ο Ολυμπιακός οργάνωσε το δικό του αγωνιστικό «πάρτι» στο Καραϊσκάκη απέναντι στον Παναθηναϊκό με τον Γιάρεμτσουκ να ξανακάνει ματσάρα σε ντέρμπι Κυπέλλου και τον κόσμο να το ευχαριστιέται παρά το τσουχτερό κρύο. Γράφει ο Δημήτρης Τομαράς.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/giaremtsoyk_oly_pan_meta_apo_panathinaiko.jpg?itok=J3Kl8Czx",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Ολυμπιακός",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "4f206a22f508f11a6abb07b5",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κύπελλο Ελλάδας: Ο Βοΐλης πέτυχε το γκολ της αγωνιστικής με φοβερό τακουνάκι",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591807/kypello-elladas-o-boilis-petyhe-gkol-tis-agonistikis-me-fobero",
+      "date": "2026-12-02T21:10:20+00:00",
+      "summary": "Ο Αλέξανδρος Βοΐλης πέτυχε το πιο όμορφο γκολ της 5ης αγωνιστικής του Κυπέλλου Ελλάδας, καθώς σκόραρε στο Μαρκό - Νίκη Βόλου, με φοβερό τακουνάκι.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/voilis.jpg?itok=gZ7bKKpG",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Μαρκό",
+        "Ποδόσφαιρο"
+      ],
+      "id": "d08c97d9b8f354fb6025a107",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ο Άλιμος έκλεισε την αυλαία της Water Polo League για το 2026 - Στην κορυφή κι αήττητος ο Ολυμπιακός",
+      "link": "https://www.athletiko.gr/o-alimos-ekleise-tin-aylaia-tis-water-polo-league-gia-to-2026-stin-koryfi-ki-aittitos-o-olympiakos-119718",
+      "date": "2026-12-02T21:08:00+00:00",
+      "summary": "    Ο Άλιμος ΝΑΣ πήρε τη νίκη με 14-12 κόντρα στη ΝΕ Πατρών και έκλεισε έτσι τόσο την 11η αγωνιστική της&nbsp;Water Polo League Γυναικών όσο και ολόκληρη ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5457620.jpg?crop=2049,1152,0,39",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "9e6a94154694ad2854cd1cc8",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Τα σχόλια στον bwinΣΠΟΡ FM για το ντέρμπι «αιωνίων» και όλα τα ματς που έκλεισαν τη League Phase του Superbet Κυπέλλου",
+      "link": "http://www.sport-fm.gr/article/5165039",
+      "date": "2026-12-02T20:59:00+00:00",
+      "summary": "Ακούστε πώς σχολίασαν οι παραγωγοί του bwinΣΠΟΡ FM 94,6 τα παιχνίδια της τελευταίας αγωνιστικής της League Phase του Superbet Κυπέλλου Ελλάδας.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/02/940301192_1155523393518766_615_225521.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "5210f0bee234fea01c34cb95",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Αλγουαθίλ: «Δείξαμε ότι είμαστε καλύτεροι από τον Παναθηναϊκό στα δύο παιχνίδια»",
+      "link": "https://www.athletiko.gr/algoyathil-deixame-oti-eimaste-kalyteroi-apo-ton-panathinaiko-sta-dyo-paichnidia-119703",
+      "date": "2026-12-02T20:42:00+00:00",
+      "summary": "    Ο Ολυμπιακός ήταν ο μεγάλος θριαμβευτής στο ντέρμπι «αιωνίων»!\nΟι «ερυθρόλευκοι» επικράτησαν 3-0 του Παναθηναϊκού, για την πέμπτη και τελευταία ... ",
+      "sources": [
+        "Sport-FM Football",
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7188774.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "ca39997eb8f2486816b83e5a",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός - Παναθηναϊκός: Ο Κοντούρης τραυματίστηκε στον αστράγαλο",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591796/olympiakos-panathinaikos-o-kontoyris-traymatistike-ston-astragalo",
+      "date": "2026-12-02T20:41:35+00:00",
+      "summary": "Ο Κοντούρης έχει τραυματιστεί στον αστράγαλο και θα υποβληθεί σε μαγνητική.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/kontoyris.jpg?itok=KOWvYjaJ",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "fc37ba578557fef419083e14",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κύπελλο Ελλάδας: Τα 22 γκολ της τελευταίας αγωνιστικής της League Phase",
+      "link": "https://www.gazzetta.gr/football/kypello-andron/2591794/kypello-elladas-ta-22-gkol-tis-teleytaias-agonistikis-tis-league",
+      "date": "2026-12-02T20:40:00+00:00",
+      "summary": "Δείτε τα 22 γκολ που σημειώθηκαν στα οκτώ παιχνίδια της 5ης και τελευταίας αγωνιστικής της League Phase του Κυπέλλου Ελλάδας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/osfp_1.jpg?itok=yqTHe9KI",
+      "categories": [
+        "Κύπελλο Ανδρών",
+        "ΑΕΚ",
+        "Ολυμπιακός",
+        "Παναθηναϊκός",
+        "ΠΑΟΚ",
+        "ΟΦΗ",
+        "Άρης",
+        "Κηφισιά",
+        "Αστέρας Τρίπολης",
+        "ΑΕΛ Novibet",
+        "Ατρόμητος Αθηνών",
+        "Καλαμάτα",
+        "Βόλος Elabet",
+        "Μαρκό",
+        "Πανσερραϊκός",
+        "Νέστος Χρυσούπολης",
+        "Ποδόσφαιρο"
+      ],
+      "id": "b1478670700b1061ee17965c",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Φέιο: «Παίξαμε γενναία στην έδρα της πρωταθλήτριας ΑΕΚ που ανταγωνίζεται στο Champions League»",
+      "link": "http://www.sport-fm.gr/article/5165033",
+      "date": "2026-12-02T20:38:04.363000+00:00",
+      "summary": "Οι δηλώσεις του Γκονσάλο Φέιο στη συνέντευξη Τύπου μετά την ήττα του Asteras AKTOR στο φινάλε με 1-0 από την ΑΕΚ.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/02/7159142_223804.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "1df1df4be1fa897aa8c2842b",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ο Αθηναϊκός ηττήθηκε από τη Λαντ, αποχαιρέτησε τη EuroLeague και συνεχίζει στο EuroCup Women",
+      "link": "https://www.athletiko.gr/o-athinaikos-ittithike-apo-ti-lant-kai-synechizei-sto-eurocup-women-119704",
+      "date": "2026-12-02T20:25:00+00:00",
+      "summary": "    O Αθηναϊκός δεν κατάφερε να ανταποκριθεί στις απαιτήσεις της αναμέτρησης με τη Λαντ και γνώρισε την ήττα στη Γαλλία με 79-71, αποτέλεσμα που του ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5412383.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "c3c8d5c0ebe69e9f24e79421",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Το σκάνδαλο της Nvidia αγγίζει το NBA - Στο επίκεντρο ο ιδιοκτήτης των Μπρούκλιν Νετς",
+      "link": "https://www.athletiko.gr/to-skandalo-tis-nvidia-aggizei-to-nba-sto-epikentro-o-idioktitis-ton-mproyklin-nets-119701",
+      "date": "2026-12-02T20:19:00+00:00",
+      "summary": "    Χωρίς την Nvidia, η τεχνητή νοημοσύνη (καθ’ υπερβολή) θα θύμιζε σήμερα ένα κομπιουτεράκι που κάνει προσθέσεις, αφαιρέσεις και διαιρέσεις. Άντε και ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/gettyimages-1244768215.jpg?crop=2048,1152,0,69",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "13aab30b8b208a32d2931d98",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Η Βουλιαγμένη νίκησε το Περιστέρι και πέρασε δεύτερη πίσω από τον Ολυμπιακό στη Water Polo League",
+      "link": "https://www.athletiko.gr/i-voyliagmeni-nikise-to-peristeri-kai-perase-deyteri-piso-apo-ton-olympiako-stin-water-polo-league-119699",
+      "date": "2026-12-02T20:17:00+00:00",
+      "summary": "    Στη δεύτερη θέση της βαθμολογίας της Water Polo Champions League Ανδρών ανέβηκε ο&nbsp;ΝΟ Βουλιαγμένης, η οποία έφυγε με το διπλό από το κολυμβητήριο ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5384333.jpg?crop=2048,1152,0,45",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "59ebbbdd991b55c0b78f5e64",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ο Κώτσιρας στο Athletiko: «Θα μπορούσαμε να είχαμε εύκολα 12 βαθμούς στο πρωτάθλημα»",
+      "link": "https://www.athletiko.gr/o-kotsiras-sto-athletiko-tha-mporoysame-na-eichame-eykola-12-vathmoys-sto-protathlima-119696",
+      "date": "2026-12-02T20:01:00+00:00",
+      "summary": "    Ο Αστέρας AKTOR έφυγε με άδεια χέρια από τη Νέα Φιλαδέλφεια καθώς ηττήθηκε με 1-0, παρά την ιδιαίτερα αξιόλογη εμφάνισή του. Οι Αρκάδες έδειξαν ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/screenshot-2026-12-02-215141.png?crop=1267,713,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "cff188ce678bc5305480b35a",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κύπελλο Γερμανίας: Η Λειψία πήρε το ματς-θρίλερ κόντρα στη Λεβερκούζεν - Πρόκριση και για την Φράιμπουργκ στους «8»",
+      "link": "https://www.gazzetta.gr/football/kypello-germanias/2591779/kypello-germanias-i-leipsia-pire-mats-thriler-kontra-sti",
+      "date": "2026-12-02T19:57:59+00:00",
+      "summary": "Η Λειψία πήρε τη ματσάρα απέναντι στη Μπάγερ Λεβερκούζεν με 5-4, ενώ την ίδια ώρα, η Φράιμπουργκ, αντίπαλος του Παναθηναϊκού στο Conference League, νίκησε 2-1 την Καϊζερσλάουντερ και προκρίθηκε στους «8» του Κυπέλλου Γερμανίας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2307341519_1.jpg?itok=LpylckD1",
+      "categories": [
+        "Κύπελλο Γερμανίας",
+        "Φράιμπουργκ",
+        "Μπάγερ Λεβερκούζεν",
+        "Καϊζερσλάουτερν",
+        "Λειψία",
+        "Ποδόσφαιρο"
+      ],
+      "id": "7408910de573b792bd0f0832",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός - Παναθηναϊκός 3-0: Ο Ντε Φράι δεν έκρυψε τον εκνευρισμό του",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591774/olympiakos-panathinaikos-3-0-o-nte-frai-den-ekrypse-ton-ekneyrismo",
+      "date": "2026-12-02T19:47:32+00:00",
+      "summary": "Ο Στέφαν Ντε Φράι τόνισε ότι ο Παναθηναϊκός δεν πήρε το μάθημά του από το πρώτο ντέρμπι με τον Ολυμπιακό.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5476150_1.jpg?itok=WlPmX7f-",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Ολυμπιακός",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "1167f151826e5c5352db8a51",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός - ΑΕΚ: Τί ισχύει για την ημερομηνία του ντέρμπι μετά το τέλος της League Phase του Κυπέλλου",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591769/olympiakos-aek-ti-ishyei-gia-tin-imerominia-toy-ntermpi-meta-telos",
+      "date": "2026-12-02T19:41:23+00:00",
+      "summary": "Από τη στιγμή που η ΑΕΚ και ο Ολυμπιακός προκρίθηκαν στα προημιτελικά του Κυπέλλου Ελλάδας το εξ αναβολής ντέρμπι πάει για τις 23 Δεκεμβρίου.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/koita-bryno.jpg?itok=PsWQzxyC",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "ΑΕΚ",
+        "Ολυμπιακός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "2dea52e71c780781a5b6726a",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Νίκολιτς: «Κερδίσαμε, προκριθήκαμε και ξεκουράσαμε παίκτες – Απέχει πολύ το ματς με τον Ολυμπιακό»",
+      "link": "https://www.athletiko.gr/nikolits-kerdisame-prokrithikame-kai-xekoyrasame-paiktes-apechei-poly-to-mats-me-ton-olympiako-119685",
+      "date": "2026-12-02T19:40:00+00:00",
+      "summary": "    Η ΑΕΚ επικράτησε με 1-0 του Αστέρα AKTOR στην Allwyn Arena χάρη στο γκολ του Λούκα Γιόβιτς στο 90ό λεπτό, εξασφαλίζοντας την παρουσία της στην πρώτη ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5476085.jpg?crop=1872,1053,0,18",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "89a588c40e907cb7cdc4d8d9",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Καλαμάτα - ΠΑΟΚ 2-2: Τα highlights της αναμέτρησης",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591767/kalamata-paok-2-2-ta-highlights-tis-anametrisis",
+      "date": "2026-12-02T19:35:07+00:00",
+      "summary": "Τα γκολ και οι καλύτερες στιγμές της αναμέτρησης Καλαμάτα - ΠΑΟΚ 2-2.",
+      "sources": [
+        "Athletiko",
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/kalamata_-_paok_4.jpg?itok=KZZ_1J9y",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "ΠΑΟΚ",
+        "Καλαμάτα",
+        "Ποδόσφαιρο"
+      ],
+      "id": "684f7346d3c3467bb4701cd2",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Φέιο: «Περήφανος για την ομάδα μου απέναντι στην πρωταθλήτρια ΑΕΚ»",
+      "link": "https://www.athletiko.gr/feio-perifanos-gia-tin-omada-moy-apenanti-stin-protathlitria-aek-119683",
+      "date": "2026-12-02T19:31:00+00:00",
+      "summary": "    Παρά την ήττα από την ΑΕΚ (1-0) στη Νέα Φιλαδέλφεια, με το γκολ του Λούκα Γιόβιτς στο 90ό λεπτό, ο Γκονζάλο Φέιο εμφανίστηκε ικανοποιημένος από την ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5477037.jpg?crop=1760,990,0,89",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "a320fe53598399280d4fc0b5",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Η Κηφισιά έκαμψε την αντίσταση της ΑΕΛ και αμφότεροι προκρίθηκαν στα playoffs του Κυπέλλου",
+      "link": "https://www.athletiko.gr/kifisia-ael-1-0-prokrithikan-amfoteroi-sta-playoffs-toy-kypelloy-119662",
+      "date": "2026-12-02T19:20:00+00:00",
+      "summary": "    Στην 8η θέση του Superbet Κυπέλλου Ελλάδας τερμάτισε η Κηφισιά. Η ομάδα των βορείων προαστίων επικράτησε 1-0 της ΑΕΛ για την 5η αγωνιστική της League ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/kifisia5476334.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "66bf3f7b15881d2407fa19b6",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός – Παναθηναϊκός 3-0: Τα highlights του ματς (vid)",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591763/olympiakos-panathinaikos-3-0-ta-highlights-toy-mats-vid",
+      "date": "2026-12-02T19:19:45+00:00",
+      "summary": "Ο Ολυμπιακός κυριάρχησε στο ντέρμπι με τον Παναθηναϊκό επικρατώντας με 3-0 και κάνοντας το τέσσερα στα τέσσερα στην League Phase του Κυπέλλου. Δείτε τα γκολ και τις καλύτερες φάσεις του ματς.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5477136_1.jpg?itok=nRp6jSTA",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Παναθηναϊκός",
+        "Ολυμπιακός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "20b1b568ae0beb76332df02b",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "ΑΕΚ - Αστέρας AKTOR: Το γκολ του Γιόβιτς στο 90' που έστειλε τον Δικέφαλο στα προημιτελικά",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591762/aek-asteras-aktor-gkol-toy-giobits-sto-90-poy-esteile-ton-dikefalo",
+      "date": "2026-12-02T19:16:28+00:00",
+      "summary": "Ο Λούκα Γιόβιτς σκόραρε στο 90ο λεπτό του αγώνα της ΑΕΚ με τον Αστέρα AKTOR κι έστειλε τους πρωταθλητές Ελλάδας στα προημιτελικά του Κυπέλλου Ελλάδας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/jovic.jpg?itok=PhMX1V6R",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "ΑΕΚ",
+        "Αστέρας Τρίπολης",
+        "Ποδόσφαιρο"
+      ],
+      "id": "79e81d24ea8a17198f91e032",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κύπελλο Ελλάδας: «Πέταξε» για τα προημιτελικά ο Ατρόμητος, ο ΟΦΗ απέκλεισε τον Βόλο ELABET",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591758/kypello-elladas-petaxe-gia-ta-proimitelika-o-atromitos-sta-play",
+      "date": "2026-12-02T19:04:14+00:00",
+      "summary": "Ο Ατρόμητος με την ευρεία νίκη του επί του Νέστου Χρυσούπολης τερμάτισε στην 3η θέση της League Phase του Κυπέλλου Ελλάδας και προκίθηκε στα προημιτελικά. Πρόκριση για τη Νίκη Βόλου και την ΑΕΛ Novibet, παρά την ήττα της.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/atromitos.jpg?itok=flwiodqu",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "ΟΦΗ",
+        "ΑΕΛ Novibet",
+        "Κηφισιά",
+        "Ατρόμητος Αθηνών",
+        "Βόλος Elabet",
+        "Μαρκό",
+        "Νίκη Βόλου",
+        "Νέστος Χρυσούπολης",
+        "Ποδόσφαιρο"
+      ],
+      "id": "084d71f88afd8b568173f3d2",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Κύπελλο Ελλάδας: Τα ζευγάρια των Play Offs και στο... βάθος Παναθηναϊκός - ΠΑΟΚ",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591757/kypello-elladas-ta-zeygaria-ton-play-offs-kai-sto-bathos",
+      "date": "2026-12-02T19:01:28+00:00",
+      "summary": "Τα τέσσερα ζευγάρια των Play Offs του Κυπέλλου Ελλάδας και οι διασταυρώσεις μέχρι τον μεγάλο τελικό του ΟΑΚΑ.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-09/programma_kypelloy.jpg?itok=CV32xXEg",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "ΑΕΚ",
+        "Παναθηναϊκός",
+        "Ολυμπιακός",
+        "Άρης",
+        "Ποδόσφαιρο"
+      ],
+      "id": "6ebc89cc8b4d3ffcd7e7af76",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Βαθμολογία Κυπέλλου: Ολυμπιακός, ΑΕΚ, Παναθηναϊκός στην 4άδα, εκτός ο ΠΑΟΚ",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591756/bathmologia-kypelloy-olympiakos-aek-panathinaikos-stin-4ada-ektos",
+      "date": "2026-12-02T19:00:56+00:00",
+      "summary": "Η βαθμολογία στη League Phase του Κυπέλλου Ελλάδας. Στην τετράδα Ολυμπιακός, ΑΕΚ, Ατρόμητος και Παναθηναϊκός, εκτός ο ΠΑΟΚ!",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/olympiakos_-_panathinaikos_6.jpg?itok=3Zd0qTC8",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Ολυμπιακός",
+        "ΑΕΚ",
+        "Παναθηναϊκός",
+        "ΠΑΟΚ",
+        "ΟΦΗ",
+        "Ατρόμητος Αθηνών",
+        "Καλαμάτα",
+        "Άρης",
+        "Νίκη Βόλου",
+        "ΑΕΛ Novibet",
+        "Αστέρας Τρίπολης",
+        "Κηφισιά",
+        "Ποδόσφαιρο"
+      ],
+      "id": "f93e3026442374adc34d5d92",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Καλαμάτα - ΠΑΟΚ 2-2: Του έκανε ζημιά και στο Κύπελλο!",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591754/kalamata-paok-2-2-toy-ekane-zimia-kai-sto-kypello",
+      "date": "2026-12-02T19:00:22+00:00",
+      "summary": "Μετά το ματς του πρωταθλήματος, η εκπληκτική Καλαμάτα... έκανε ζημιά στον ΠΑΟΚ και στο Κύπελλο! Με το 2-2 της Νίκαιας η «Μαύρη Θύελλα» άφησε τον Δικέφαλο του Βορρά εκτός 4άδας στη League Phase.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/7189636.jpg?itok=vB7OzVeB",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "ΠΑΟΚ",
+        "Καλαμάτα",
+        "Ποδόσφαιρο"
+      ],
+      "id": "cf326d5025e1e5052050a486",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός - Παναθηναϊκός 3-0: Πάρτι με οργανωτή τον οδοστρωτήρα Γιάρεμτσουκ! (Vids)",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591753/olympiakos-panathinaikos-3-0-parti-me-organoti-ton-odostrotira",
+      "date": "2026-12-02T18:58:15+00:00",
+      "summary": "Με απόλυτο πρωταγωνιστή τον Ρόμαν Γιάρεμτσουκ ο οποίος πέτυχε δύο γκολ  - κι ένα επιπλέον που ακυρώθηκε - ο Ολυμπιακός νίκησε εύκολα και δίκαια τον αγνώριστο Παναθηναϊκό στην τελευταία αγωνιστική της League Phase του Κυπέλλου Ελλάδας.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/jaremcuk_pao.jpg?itok=0PXXDcm4",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Ολυμπιακός",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "71ba1c9fd65ba8791e6060c1",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
+      "title": "Ολυμπιακός - Παναθηναϊκός: Ο Ζότα το 3-0 για τους Πειραιώτες",
+      "link": "https://www.gazzetta.gr/football/kypello-elladas/2591749/olympiakos-panathinaikos-o-zota-3-0-gia-toys-peiraiotes",
+      "date": "2026-12-02T18:41:16+00:00",
+      "summary": "Ενας εξαιρετικός συνδυασμός έφερε το 3-0 για τον Ολυμπιακό στο ντέρμπι με τον Παναθηναϊκό με σκόρερ τον Ζότα Σίλβα.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/da6503a4-431c-4113-ad30-67828ac74d72.jpg?itok=mftj7KjE",
+      "categories": [
+        "Κύπελλο Ελλάδας",
+        "Ολυμπιακός",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "680801bc02b2368410c9048f",
+      "selected_at": "2026-12-03T01:06:48.380828+00:00"
+    },
+    {
       "title": "Στο Hall of Fame της Premier League ο Σολ Κάμπελ",
       "link": "http://www.sport-fm.gr/article/5164794",
       "date": "2026-12-02T01:15:00+00:00",
@@ -1316,745 +2087,6 @@
       ],
       "id": "badbf40cc0599ef7dee00e56",
       "selected_at": "2026-11-30T15:43:24.005694+00:00"
-    },
-    {
-      "title": "Απόλυτη και κυρίαρχη Πόρτο, έστησε πάρτι κόντρα στην Σπόρτινγκ και την πέταξε εκτός διεκδίκησης τίτλου!",
-      "link": "http://www.sport-fm.gr/article/5164398",
-      "date": "2026-11-29T22:38:51.150000+00:00",
-      "summary": "Η Πόρτο πήρε το μεγάλο ντέρμπι στο «Ντραγκάο» με σκορ 3-0 επί της Σπόρτινγκ Λισαβώνας και άφησε την ομάδα των Ιωαννίδη και Βαγιαννίδη εκτός τίτλου και στο -12 από την κορυφή!",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/11/30/befunky-photo---2026-11-30t003_003851.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "9f768f0fd21292fe615bb1bc",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Κοϊτά: «Τρομερό συναίσθημα αυτό που έγινε στο τέλος, μαθαίνω από τα λάθη μου»",
-      "link": "https://www.gazzetta.gr/football/superleague/2590957/koita-tromero-synaisthima-ayto-poy-egine-sto-telos-mathaino-apo-ta",
-      "date": "2026-11-29T22:32:36+00:00",
-      "summary": "Οι δηλώσεις του Αμπουμπακαρί Κοϊτά μετά τη νίκη της ΑΕΚ επί του ΠΑΟΚ στη Νέα Φιλαδέλφεια.",
-      "sources": [
-        "Sport-FM Football",
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/koita_5_0.jpg?itok=w65j2cOQ",
-      "categories": [
-        "Superleague",
-        "ΑΕΚ",
-        "ΠΑΟΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "64519fb86b4cebea7370b43e",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Καθησυχαστικές οι πρώτες εκτιμήσεις για Ρέτσο και Τικνιζιάν",
-      "link": "http://www.sport-fm.gr/article/5164395",
-      "date": "2026-11-29T22:27:58.467000+00:00",
-      "summary": "Τα νεότερα αναφορικά με τους τραυματισμούς των Ναΐρ Τικνιζιάν και Παναγιώτη Ρέτσου στον Ολυμπιακό.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/11/30/7185343-(1)_002758.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "04ba9669ab77a569b069e46b",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Ρότα: «Από τα χειρότερα παιχνίδια στην έδρα μας, όμως έχουμε το mentality του νικητή»",
-      "link": "https://www.gazzetta.gr/football/superleague/2590955/rota-apo-ta-heirotera-paihnidia-stin-edra-mas-omos-ehoyme-mentality",
-      "date": "2026-11-29T22:21:07+00:00",
-      "summary": "Οι δηλώσεις του Λάζαρου Ρότα στην κάμερα της Magenta TV μετά τη νίκη της ΑΕΚ επί του ΠΑΟΚ στη Νέα Φιλαδέλφεια.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/5177e9b4-401b-4383-b9f8-9510c0d4cce0.jpg?itok=sdXiniPx",
-      "categories": [
-        "Superleague",
-        "ΑΕΚ",
-        "ΠΑΟΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "767aaddf5605c15303ad68ef",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "ΑΕΚ - ΠΑΟΚ: Ξέσπασμα Ηλιόπουλου στους πανηγυρισμούς στο γκολ του Ζίνι στο 93'!",
-      "link": "https://www.gazzetta.gr/football/superleague/2590954/aek-paok-xespasma-iliopoyloy-stoys-panigyrismoys-sto-gkol-toy-zini-sto",
-      "date": "2026-11-29T22:19:28+00:00",
-      "summary": "Ο Μάριος Ηλιόπουλος πανηγύρισε έντονα το γκολ του Ζίνι στις καθυστερήσεις, με το οποίο η ΑΕΚ πήρε τη νίκη με 3-2 επί του ΠΑΟΚ.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/marios_iliopoulos.jpg?itok=N2vBuf1f",
-      "categories": [
-        "Superleague",
-        "ΑΕΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "2cea90ba33ffcdab5ec1be62",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Κωνσταντίνος Καρέτσας: Η πρώτη εκτίμηση για τον νέο του τραυματισμό",
-      "link": "https://www.gazzetta.gr/football/bundesliga/2590953/konstantinos-karetsas-i-proti-ektimisi-gia-ton-neo-toy-traymatismo",
-      "date": "2026-11-29T22:17:16+00:00",
-      "summary": "Ο αθλητικός διευθυντής της Ντόρτμουντ, Όλε Μπουκ, αναφέρθηκε στον νέο τραυματισμό του Κωνσταντίνου Καρέτσα.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/karetsas_getty.jpg?itok=eAoVYyxr",
-      "categories": [
-        "Bundesliga",
-        "Ντόρτμουντ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "a93ccab84e7b2f1f05cce382",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Ντεσπόντοφ: «Ήμασταν κοντά στο να σκοράρουμε και τρίτο γκολ, αλλά τελικά το δεχτήκαμε» (video)",
-      "link": "https://www.athletiko.gr/ntespontof-imastan-konta-sto-na-skoraroyme-kai-trito-gkol-alla-telika-to-dechtikame-video-119098",
-      "date": "2026-11-29T22:17:00+00:00",
-      "summary": "    Ο ΠΑΟΚ έφερε το παιχνίδι από το 2-0 στο 2-2 και κυνήγησε την ανατροπή στη Νέα Φιλαδέλφεια, όμως το τρίτο γκολ ήρθε για την ΑΕΚ στην τελευταία φάση. Ο ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5472572.jpg?crop=2048,1151,0,107",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "2ad5a75cb9e36fcfdb90b525",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Πήλιος: «Μπορεί να βγαίνει κούραση μετά από υπερπροσπάθειες, ο ΠΑΟΚ θα μπορούσε να το γυρίσει»",
-      "link": "https://www.gazzetta.gr/football/superleague/2590952/pilios-mporei-na-bgainei-koyrasi-meta-apo-yperprospatheies-omos-prepei",
-      "date": "2026-11-29T22:13:32+00:00",
-      "summary": "Οι δηλώσεις του Σταύρου Πήλιου στην κάμερα της Magenta TV μετά τη νίκη της ΑΕΚ επί του ΠΑΟΚ στη Νέα Φιλαδέλφεια.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/pilios_1_0.jpg?itok=-ZNbkTZ6",
-      "categories": [
-        "Superleague",
-        "ΑΕΚ",
-        "ΠΑΟΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "dc3e5e285192e37bd20ced67",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Τεσσάρα η Σεβίλλη στο «Σαν Σεμπαστιάν»",
-      "link": "https://www.gazzetta.gr/football/la-liga/2590951/tessara-i-sebilli-sto-san-sempastian",
-      "date": "2026-11-29T22:07:59+00:00",
-      "summary": "H Σεβίλλη πέρασε νικηφόρα από το «Σαν Σεμπαστιάν», επικράτησε 4-2 της Σοσιεδάδ και την έπιασε στην 5η θέση.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/sevilla_6.jpg?itok=RzOb8Hsd",
-      "categories": [
-        "La Liga",
-        "Ρεάλ Σοσιεδάδ",
-        "Σεβίλλη",
-        "Ποδόσφαιρο"
-      ],
-      "id": "0c0eba2ae3ce3cfba442568a",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Ζότα για τον Ιμανόλ και την απώλεια του πατέρα του: «Είναι ένας απίστευτος άνθρωπος, μας έδωσε δύναμη»",
-      "link": "https://www.gazzetta.gr/football/superleague/2590950/zota-gia-ton-imanol-kai-tin-apoleia-toy-patera-toy-einai-enas",
-      "date": "2026-11-29T22:06:38+00:00",
-      "summary": "Ο Πορτογάλος μεσοεπιθετικός, Ζότα Σίλβα, μίλησε στη NOVA και για τον Βάσκο τεχνικό της ομάδας του Ολυμπιακού και την απώλεια του πατέρα του.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/zota_oly_meta_apo_arh.jpg?itok=GRoTYjFy",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Άρης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "e426b9b414104ff552ee0324",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Άρης - Ολυμπιακός 0-2: Τα Highlights του ερυθρόλευκου διπλού",
-      "link": "https://www.gazzetta.gr/football/superleague/2590917/aris-olympiakos-0-2-ta-highlights-toy-erythroleykoy-diploy",
-      "date": "2026-11-29T20:11:30+00:00",
-      "summary": "Με δύο γκολ του Ζότα Σίλβα ο Ολυμπιακός πέρασε νικηφόρα από το «Novibet Stadium Κλεάνθης Βικελίδης».",
-      "sources": [
-        "Gazzetta Football",
-        "Athletiko"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/aris_oly_1.jpg?itok=E502l7a_",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Άρης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "34daec56ce741f924d0d867a",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Εκτός Παγκοσμίου Κυπέλλου η Ελλάδα: Η βαθμολογία του ομίλου μετά την ήττα από την Ισπανία",
-      "link": "https://www.athletiko.gr/i-vathmologia-toy-omiloy-tis-ethnikis-elladas-meta-to-mats-me-tin-ispania-118953",
-      "date": "2026-11-29T18:54:00+00:00",
-      "summary": "    Η Εθνική Ελλάδας έχασε με σχετική ευκολία από τους Ισπανούς (74-83) στο&nbsp;«Σαντιάγο ντε Κομποστέλα» και είναι εκτός Παγκοσμίου Κυπέλλου. Οι ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5471918.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "837543df293c218cf4a17f7c",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "ΑΕΚ - ΠΑΟΚ: Από σουίτα της Allwyn Arena θα δει το ματς ο τιμωρημένος Νίκολιτς",
-      "link": "https://www.gazzetta.gr/football/superleague/2590883/aek-paok-apo-soyita-tis-allwyn-arena-tha-dei-mats-o-timorimenos",
-      "date": "2026-11-29T18:52:51+00:00",
-      "summary": "Ο τιμωρημένος Μάρκο Νίκολιτς θα παρακολουθήσει την αναμέτρηση της ΑΕΚ με τον ΠΑΟΚ από σουίτα της Allwyn Arena.",
-      "sources": [
-        "Athletiko",
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/nikolic_12_0.jpg?itok=FdvTIyJ5",
-      "categories": [
-        "Superleague",
-        "ΑΕΚ",
-        "ΠΑΟΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "bd6ae89eb30c55105ffc383f",
-      "selected_at": "2026-11-29T23:09:42.614847+00:00"
-    },
-    {
-      "title": "Superleague, η βαθμολογία: Ο Παναθηναϊκός στο +7 από τον Ολυμπιακό, στο +10 από την ΑΕΚ και... περιμένει!",
-      "link": "https://www.gazzetta.gr/football/superleague/2590850/superleague-i-bathmologia-o-panathinaikos-sto-7-apo-ton-olympiako-sto",
-      "date": "2026-11-29T16:56:37+00:00",
-      "summary": "Με τον... περίπατο στο Περιστέρι ο Παναθηναϊκός βρίσκεται με ένα ματς περισσότερο από τον Ολυμπιακό στο +7 και δύο ματς περισσότερα από την ΑΕΚ στο +10!",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/7184988_1.jpg?itok=2xum5wuy",
-      "categories": [
-        "Superleague",
-        "Παναθηναϊκός",
-        "Ολυμπιακός",
-        "ΑΕΚ",
-        "ΠΑΟΚ",
-        "Άρης",
-        "ΟΦΗ",
-        "Αστέρας Τρίπολης",
-        "Ατρόμητος Αθηνών",
-        "Ηρακλής",
-        "Κηφισιά",
-        "Παναιτωλικός",
-        "Καλαμάτα",
-        "Βόλος Elabet",
-        "Λεβαδειακός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "90d781badfcd3c3beb0ae8ef",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Αλλαγή της τελευταίας στιγμής στην ενδεκάδα του Ολυμπιακού: Ξεκινά ο Σμαΐλοβιτς, στον πάγκο ο Ρέτσος",
-      "link": "https://www.athletiko.gr/allagi-tis-teleytaias-stigmis-stin-endekada-toy-olympiakoy-xekina-o-smailovits-ston-pagko-o-retsos-118994",
-      "date": "2026-11-29T16:47:00+00:00",
-      "summary": "    Αλλαγή σχεδίων στην αναμέτρηση του Ολυμπιακού με τον Αρη στο «Κλεάνθης Βικελίδης», για τη 12η αγωνιστική της Stoiximan Super League.Ο Παναγιώτης ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5471252.jpg?crop=2048,1151,0,107",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "0e9d2d8ae8fa83a054f5044f",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Άρης: Η 11αδα απέναντι στον Ολυμπιακό και το 4-4-2",
-      "link": "https://www.gazzetta.gr/football/superleague/2590844/aris-i-11ada-apenanti-ston-olympiako-kai-4-4-2",
-      "date": "2026-11-29T16:28:27+00:00",
-      "summary": "Ο Άρης θα παραταχθεί, απέναντι στον Ολυμπιακό, με το σχήμα που χρησιμοποιεί ο Μιχάλης Γρηγορίου στους τελευταίους δύο μήνες, με δίδυμο στην επίθεση του Καντεβέρε-Κουαμέ.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/7178299_1.jpg?itok=iqq9e2v_",
-      "categories": [
-        "Superleague",
-        "Άρης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "92a21a38a331359eb5d88df9",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Οι 11 του Αλγκουαθίλ για το ματς τον Άρη",
-      "link": "https://www.gazzetta.gr/football/superleague/2590826/olympiakos-oi-11-toy-algkoyathil-gia-mats-ton-ari",
-      "date": "2026-11-29T16:10:30+00:00",
-      "summary": "Ο Βάσκος τεχνικός, Ιμανόλ Αλγκουαθίλ, πήρε τις αποφάσεις του για τον καταρτισμό της 11άδας του Ολυμπιακού με τον Άρη. Σμαϊλοβτς αντί Ρέτσου η αλλαγή τελευταίας στιγμής.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/imanol_alguathil_oly.jpg?itok=y2LoPObQ",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Άρης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "1608f7a963fb0a95e6df678c",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Η ενδεκάδα του Ολυμπιακού απέναντι στον Αρη",
-      "link": "https://www.athletiko.gr/i-endekada-toy-olympiakoy-apenanti-ston-ari-118946",
-      "date": "2026-11-29T16:09:00+00:00",
-      "summary": "    Μετά την ήττα από τη Μίλαν, ο Ολυμπιακός στρέφει εκ νέου την προσοχή του στις υποχρεώσεις του στο πρωτάθλημα, όπου αντιμετωπίζει τον Αρη στο «Κλεάνθης... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/25/6835337.jpg",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "cd18020d80e4044aa5c83c63",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Η ενδεκάδα κόντρα στον Άρη",
-      "link": "http://www.sport-fm.gr/article/5164308",
-      "date": "2026-11-29T16:07:00+00:00",
-      "summary": "Οι επιλογές του Ιμανόλ Αλγουαθίλ στην εκτός έδρας δοκιμασία του Ολυμπιακού με τον Άρη.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/11/29/7184834_174058.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "a68e5974cfb37bb0c2dd4e64",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Η ενδεκάδα του Άρη κόντρα στον Ολυμπιακό",
-      "link": "https://www.athletiko.gr/i-entekada-toy-ari-kontra-ston-olympiako-anetoimo-118883",
-      "date": "2026-11-29T16:00:00+00:00",
-      "summary": "    Με καλή ψυχολογία, μετά τα τελευταία θετικά αποτελέσματα, αλλά και με την θέληση να πανηγυρίσει την πρώτη του φετινή νίκη σε ντέρμπι, ο Άρης ... ",
-      "sources": [
-        "Sport-FM Football",
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/23/4983905.jpg",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "3e3b99aba655472502f656b7",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "H δωδεκάδα της Εθνικής Ελλάδας για το ματς με την Ισπανία στα Προκριματικά του Παγκοσμίου Κυπέλλου",
-      "link": "https://www.athletiko.gr/h-dodekada-tis-ethnikis-elladas-gia-to-mats-me-toys-ispanoys-sta-prokrimatika-toy-pagkosmioy-kypelloy-118944",
-      "date": "2026-11-29T15:59:00+00:00",
-      "summary": "    Η Εθνική Ελλάδας βρίσκεται αντιμέτωπη με τη μεγαλύτερη πρόκληση, όσον αφορά τα Προκριματικά του MundoBasket 2027. Απέναντί της παρατάσσονται απόψε ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5466482.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "b6e72f5b6bd98fae3460f0c2",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Σουηδία: Η Χάμαρμπι αυτοκτόνησε και έστεψε πρωταθλήτρια τη Σίριους",
-      "link": "https://www.gazzetta.gr/football/2590810/soyidia-i-hamarmpi-aytoktonise-kai-estepse-protathlitria-ti-sirioys",
-      "date": "2026-11-29T15:55:23+00:00",
-      "summary": "Η Σίριους κατέκτησε το πρώτο πρωτάθλημα Σουηδίας της ιστορίας της νικώντας 1-0 την Γκέτεμποργκ, καθώς η Χάμαρμπι έχασε 1-0 από τη Βαστέρας.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/hammarby_getty.jpg?itok=499EpDYm",
-      "categories": [
-        "Ποδόσφαιρο",
-        "Χάμαρμπι",
-        "Σίριους"
-      ],
-      "id": "61b7baf9415edb1eb12a95b1",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Live: Το grand prix της Formula 1 στο Κατάρ",
-      "link": "https://www.athletiko.gr/live-to-grand-prix-tis-formula-1-sto-katar-118912",
-      "date": "2026-11-29T15:45:00+00:00",
-      "summary": "    \n\n\n  window.renderSportWidgetFeed('sport-widget-feed', {\n    eventId: '1bae9d09-03bb-44db-b75b-13be26638fe3',\n  });\n ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/27/f1-live3.jpg",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "3a3114375f9c3ba09ad71dd4",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Νέα ανακοίνωση Ολυμπιακού κατά Γιαννακόπουλου: «Εχει καταφέρει σε 13 χρόνια να τιμωρηθεί με δεκαετή αποκλεισμό»",
-      "link": "https://www.athletiko.gr/nea-anakoinosi-olympiakoy-kata-giannakopoyloy-echei-kataferei-se-13-chronia-na-timorithei-me-dekaeti-apokleismo-118956",
-      "date": "2026-11-29T15:40:00+00:00",
-      "summary": "    Ο «πόλεμος» ανακοινώσεων μεταξύ Ολυμπιακού και Παναθηναϊκού καλά κρατεί την Κυριακή 29/11. Οι «ερυθρόλευκοι» απάντησαν με δική τους τοποθέτηση πάνω σε... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/46/7163101.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "596bbdc77801afd8c31a32c3",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "ΑΕΚ: Δεν θα πραγματοποιηθεί το το «Meet and Greet the Legends» με τον Μπακάκη πριν το ντέρμπι με τον ΠΑΟΚ",
-      "link": "http://www.sport-fm.gr/article/5164307",
-      "date": "2026-11-29T15:39:46.983000+00:00",
-      "summary": "Η ενημέρωση της ΠΑΕ ΑΕΚ για τη μη πραγματοποίηση του event «Meet and Greet the Legends» με τον Μιχάλη Μπακάκη πριν το ντέρμπι με τον ΠΑΟΚ.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/11/29/thumb_143915_173946.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "a44da93e9788364ec1df3b0c",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Τα σενάρια πρόκρισης της Εθνικής Ελλάδας στο Παγκόσμιο Κύπελλο 2027",
-      "link": "https://www.athletiko.gr/ta-senaria-prokrisis-tis-ethnikis-elladas-sto-pagkosmio-kypello-2027-118943",
-      "date": "2026-11-29T15:21:00+00:00",
-      "summary": "    Η Εθνική Ελλάδας έχοντας γνωρίσει οδυνηρή ήττα από τη Γεωργία στο Τ-Center, καλείται πλέον να παίξει τα... ρέστα της απέναντι στην Ισπανία, καθώς ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5466379.jpg?crop=2048,1152,3,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "fe59cd0b6285ac4887aeef0c",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Όρθιος στην Καρδίτσα ο Ολυμπιακός Β - Ανατροπή και 2η θέση για Πανιώνιο",
-      "link": "http://www.sport-fm.gr/article/5164302",
-      "date": "2026-11-29T14:56:00+00:00",
-      "summary": "Ο Ολυμπιακός Β πήρε τον βαθμό στον βούρκο της Καρδίτσας απέναντι στην Αναγέννηση (0-0), την ώρα που ο Πανιώνιος «τούμπαρε» τον Νέστο για να ανέβει στη 2η θέση. Ξεφεύγει από τα χαμηλά ο Πανθρακικός.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/11/29/7184431_165624.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "f94c0de39486b6099c78defc",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Η κακοκαιρία «Αργος» ανέβαλε τα Αρης - Ολυμπιακός, Ηρακλής - Παναιτωλικός για το πρωτάθλημα Κ19",
-      "link": "https://www.athletiko.gr/i-kakokairia-argos-anevale-ta-aris-olympiakos-iraklis-panaitolikos-gia-to-protathlima-k19-118941",
-      "date": "2026-11-29T14:45:00+00:00",
-      "summary": "    Ακραία καιρικά φαινόμενα επικρατούν στη χώρα μας από το Σάββατο (28/11). Η κακοκαιρία «Αργος» έχει πλήξει την Αττική και την Κυριακή (29/11) εκτός από... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/aris-olympiakos5470770.jpg?crop=2048,1152,0,134",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "a2a3e17bdeecc4f918a33ea5",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Αναγέννηση Καρδίτσας - Ολυμπιακός Β' 0-0: Κόλλησαν στο βροχή",
-      "link": "https://www.gazzetta.gr/football/superleague-2/2590784/anagennisi-karditsas-olympiakos-b-0-0-kollisan-sto-brohi",
-      "date": "2026-11-29T14:42:11+00:00",
-      "summary": "Αναγέννηση Καρδίτσας και Ολυμπιακός Β' ήρθαν ισόπαλοι 0-0.",
-      "sources": [
-        "Gazzetta Football",
-        "Athletiko"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/karditsa_-_olympiakos.jpg?itok=ox8Vf1mk",
-      "categories": [
-        "Superleague 2",
-        "Αναγέννηση Καρδίτσας",
-        "Ολυμπιακός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "277ae76f674ac9dfb22c7d43",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Υπό το βάρος της απώλειας του πατέρα του θα κοουτσάρει με Άρη ο Αλγκουαθίλ",
-      "link": "https://www.gazzetta.gr/football/superleague/2590782/olympiakos-ypo-baros-tis-apoleias-toy-patera-toy-tha-kooytsarei-me-ari",
-      "date": "2026-11-29T14:40:01+00:00",
-      "summary": "Ο Άνχελ Αλγκουαθίλ Μαρτίνεθ, πατέρας του ερυθρόλευκου κόουτς Ιμανόλ Αλγκουαθίλ, απεβίωσε την Πέμπτη, ανήμερα του αγώνα Ολυμπιακός - Μίλαν.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/imanol_oly.jpg?itok=dk9sOscI",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Άρης",
-        "Μίλαν",
-        "Ποδόσφαιρο"
-      ],
-      "id": "2149cd9e42f2bff46a984807",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Έβερτον - Λίβερπουλ 1-1: Μοιρασιά στο ντέρμπι του Μέρσεϊσαϊντ",
-      "link": "https://www.gazzetta.gr/football/premier-league/2590760/eberton-liberpoyl-1-1-moirasia-sto-ntermpi-toy-merseisaint",
-      "date": "2026-11-29T13:56:19+00:00",
-      "summary": "Το γρήγορο γκολ του Σόμποσλαϊ δεν ήταν αρκετό για τη Λίβερπουλ, που μοιράστηκε τους βαθμούς με την Έβερτον (1-1), καθώς το αυτογκόλ του Φρίμπονγκ έβαλε φρένο στο νικηφόρο των «Reds».",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/eberton_libeproyl.jpg?itok=so2kFBV9",
-      "categories": [
-        "Premier League",
-        "Έβερτον",
-        "Λίβερπουλ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "21bdcbbca61e00dc57fcca9b",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Επίσημο: Στη Μάλαγα ο Κορόνα μετά τον Παναθηναϊκό",
-      "link": "https://www.gazzetta.gr/football/la-liga/2590759/episimo-sti-malaga-o-korona-meta-ton-panathinaiko",
-      "date": "2026-11-29T13:55:13+00:00",
-      "summary": "Ο Μιγκέλ Άνχελ Κορόνα ανέλαβε και επίσημα καθήκοντα στη Μάλαγα λίγες ώρες μετά την ανακοίνωση της αποχώρησης του από τον Παναθηναϊκό",
-      "sources": [
-        "Gazzetta Football",
-        "Athletiko"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/korona.jpg?itok=lE-9dtIZ",
-      "categories": [
-        "La Liga",
-        "Παναθηναϊκός",
-        "Μάλαγα",
-        "Ποδόσφαιρο"
-      ],
-      "id": "01a9cd02c179806a0ddcfcbe",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Η Λίβερπουλ σκόραρε και στις δύο εστίες και το ντέρμπι του Μέρσεϊσαϊντ έμεινε χωρίς νικητή",
-      "link": "https://www.athletiko.gr/i-liverpoyl-vrike-dichtya-kai-stis-dyo-esties-kai-to-ntermpi-toy-merseisaint-emeine-choris-nikiti-118921",
-      "date": "2026-11-29T13:54:00+00:00",
-      "summary": "    Χωρίς νικητή ολοκληρώθηκε στο 249ο ντέρμπι του Μέρσεϊσαιντ. Έβερτον και Λίβερπουλ αναδείχθηκαν ισόπαλες (1-1) στο «Χιλ Ντίκινσον Στέιντιουμ» για την ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/imago1086531827h.jpg?crop=2048,1152,0,107",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "bae6d1792f8469ee92d51f68",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "ΚΑΕ Ολυμπιακός για ΚΑΕ Παναθηναϊκός: «Στις οκτώ οι καταγγελίες για Μπαρτζώκα, επιβεβαίωση εμμονής»",
-      "link": "https://www.athletiko.gr/kae-olympiakos-gia-kae-panathinaikos-stis-okto-oi-kataggelies-gia-mpartzoka-epivevaiosi-emmonis-118917",
-      "date": "2026-11-29T12:35:00+00:00",
-      "summary": "    Η κόντρα ανάμεσα σε Ολυμπιακό και Παναθηναϊκό συνεχίζεται με τους Πειραιώτες να αναφέρονται με επίσημη ανακοίνωσή του στις καταγγελίες που έχουν ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/26/6864376.jpg",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "044153e58e67be08952c400f",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Τα επτά «κλειδιά» για την άλωση του «Κλ. Βικελίδης»",
-      "link": "https://www.gazzetta.gr/football/superleague/2590716/olympiakos-ta-epta-kleidia-gia-tin-alosi-toy-kl-bikelidis",
-      "date": "2026-11-29T11:56:51+00:00",
-      "summary": "Ο Αλέξης Βιρβίλης μεταφέρει στο blog του στο gazzetta.gr ορισμένα πράγματα που έχουν συζητηθεί ήδη στο ερυθρόλευκο «στρατηγείο» για την αναμέτρηση του Ολυμπιακού με τον Άρη στη Θεσσαλονίκη.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/osfp_gia_aris.jpg?itok=MnazyhBI",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Άρης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "9cbcac9b3c40cfc3258e688f",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Η πιο σκληρή έδρα και το εκτεταμένο rotation που κάνει πάντα ο Ιμανόλ",
-      "link": "https://www.gazzetta.gr/football/2590717/olympiakos-i-pio-skliri-edra-kai-ektetameno-rotation-poy-kanei-panta-o-imanol",
-      "date": "2026-11-29T09:30:36+00:00",
-      "summary": "Ο Κώστας Νικολακόπουλος προσεγγίζει μέσα από το blog του στο Gazzetta τη δύσκολη αποστολή του Ολυμπιακού στο Χαριλάου.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/4947141.jpg?itok=neTbqFEN",
-      "categories": [
-        "Ποδόσφαιρο",
-        "Ολυμπιακός"
-      ],
-      "id": "2ef2472d847516b3a07fdde8",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "ΑΠΙΣΤΕΥΤΗ απόδοση στο σημερινό ντέρμπι ΑΕΚ - ΠΑΟΚ",
-      "link": "https://www.gazzetta.gr/football/2590346/apisteyti-apodosi-sto-simerino-ntermpi-aek-paok",
-      "date": "2026-11-29T09:30:00+00:00",
-      "summary": "Η ELABET ανεβάζει την αδρεναλίνη, την εμπειρία του παιχνιδιού σου και τις ανταμοιβές* σε άλλη διάσταση.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/aek_paok.jpg?itok=qP7hPY5M",
-      "categories": [
-        "Ποδόσφαιρο"
-      ],
-      "id": "ca58cd2765917178a4bf8d86",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός - Παναθηναϊκός: Φωτιάς στο ντέρμπι Κυπέλλου, Ολλανδοί στο VAR",
-      "link": "https://www.gazzetta.gr/football/kypello-elladas/2590709/olympiakos-panathinaikos-fotias-sto-ntermpi-kypelloy-ollandoi-sto",
-      "date": "2026-11-29T08:44:59+00:00",
-      "summary": "Η αρμόδια επιτροπή της ΚΕΔ όρισε τον Βασίλη Φωτιά για να σφυρίξει το ντέρμπι Ολυμπιακός - Παναθηναϊκός (2/12, 19:00) για το Κύπελλο Ελλάδας.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/fotias.jpg?itok=euDCc1Ep",
-      "categories": [
-        "Κύπελλο Ελλάδας",
-        "Ολυμπιακός",
-        "Παναθηναϊκός",
-        "ΑΕΚ",
-        "Αστέρας Τρίπολης",
-        "Καλαμάτα",
-        "ΠΑΟΚ",
-        "ΟΦΗ",
-        "Βόλος Elabet",
-        "Άρης",
-        "Πανσερραϊκός",
-        "Κηφισιά",
-        "ΑΕΛ Novibet",
-        "Ατρόμητος Αθηνών",
-        "Νέστος Χρυσούπολης",
-        "Νίκη Βόλου",
-        "Μαρκό",
-        "Ποδόσφαιρο"
-      ],
-      "id": "53000a71a0a0edaf2158843b",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Το πλάνο που «προκρίνει» ο κόουτς Αλγκουαθίλ για τον Άρη",
-      "link": "https://www.gazzetta.gr/football/superleague/2590598/olympiakos-plano-poy-prokrinei-o-kooyts-algkoyathil-gia-ton-ari",
-      "date": "2026-11-29T07:21:39+00:00",
-      "summary": "Ο Βάσκος τεχνικός της ομάδας του Ολυμπιακού δείχνει να έχει κατασταλάξει σε ένα συγκεκριμένο αγωνιστικό σχέδιο για τον Άρη. Τι σχήμα φαίνεται να είναι σε πρώτο πλάνο.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/imanol_aguathil_oly1.jpg?itok=ivjpPgbR",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Άρης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "332827450d29d0d3ae6d51bb",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
-    },
-    {
-      "title": "Το τελευταίο χαρτί της Εθνικής για πρόκριση στο World Cup 2027",
-      "link": "https://www.athletiko.gr/to-teleytaio-charti-tis-ethnikis-gia-prokrisi-sto-world-cup-2027-118873",
-      "date": "2026-11-29T07:06:00+00:00",
-      "summary": "    Άλλα περιθώρια δεν υπάρχουν για την Εθνική ομάδα. Η «γαλανόλευκη» βρίσκεται στην Κομποστέλα για να αντιμετωπίσει την Ισπανία, στο πλαίσιο της 10ης ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5467205.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "574e0bcb843c79a74144a1f9",
-      "selected_at": "2026-11-29T08:39:08.368614+00:00"
-    },
-    {
-      "title": "Άρης: Με 4-4-2 και φιλοδοξίες απέναντι στον Ολυμπιακό",
-      "link": "https://www.gazzetta.gr/football/superleague/2590528/aris-me-4-4-2-kai-filodoxies-apenanti-ston-olympiako",
-      "date": "2026-11-29T06:30:40+00:00",
-      "summary": "Ο Άρης υποδέχεται τον Ολυμπιακό με στόχο να αξιοποιήσει τη δυναμική της έδρας του και να μπει με νίκη στον κύκλο των πέντε διαδοχικών ντέρμπι.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/5431001_2_1.jpg?itok=S3v4btaV",
-      "categories": [
-        "Superleague",
-        "Άρης",
-        "Ολυμπιακός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "c6645996824fee750630997f",
-      "selected_at": "2026-11-29T17:11:26.405870+00:00"
     }
   ],
   "v02_initialized": true,
