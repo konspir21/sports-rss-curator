@@ -1,6 +1,41 @@
 {
   "selected": [
     {
+      "title": "Tired of Microsoft 365 bills? Office for Mac is $99.97 for life",
+      "link": "https://www.macworld.com/article/3305183/tired-of-microsoft-365-bills-office-for-mac-is-99-97-for-life.html",
+      "date": "2026-12-07T08:00:35+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Microsoft Office Home &amp; Business 2021 for Mac is $99.97 (reg. $219), a  one-time payment for Word, Excel, PowerPoint , and Outlook with no subscription. \n\n\n\n Microsoft 365 charges you every year to keep using the same Office apps, and the renewal reminders never really stop. If you’d rather pay",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3305183-0-59747600-1796630434-mso-2021-hb-mac.jpg?quality=50&strip=all",
+      "categories": [
+        "Professional Software",
+        "Professional Software"
+      ],
+      "id": "ea44d36896d7c25c98e26cc1",
+      "selected_at": "2026-12-07T08:47:43.509733+00:00"
+    },
+    {
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "link": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "date": "2026-12-07T01:20:18+00:00",
+      "summary": " Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to  Bloomberg 's Mark Gurman. In his   Power On  newsletter today , however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back internally on the idea of fundamentally rebuilding iOS.\"\n \n\n \nIn response to AI agents like M",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg",
+      "categories": [
+        "iOS 27",
+        "No Linkback",
+        "Mark Gurman"
+      ],
+      "id": "167c08a1f7f7b4fdc94d1879",
+      "selected_at": "2026-12-07T08:47:43.509733+00:00"
+    },
+    {
       "title": "The Apple device you want is already sold out",
       "link": "https://www.macworld.com/article/3305449/apple-devices-sold-out-homeview-tv-iphone-duo-macbook-pro.html",
       "date": "2026-12-06T21:22:22+00:00",
@@ -1262,106 +1297,6 @@
       ],
       "id": "c20d56f7a4e0fbe19cac9010",
       "selected_at": "2026-12-04T13:41:40.971142+00:00"
-    },
-    {
-      "title": "Keeprix’s lifetime streaming video downloader is just $79.97 through Dec. 6",
-      "link": "https://www.macworld.com/article/3304105/keeprixs-lifetime-streaming-video-downloader-is-just-79-97-through-dec-6.html",
-      "date": "2026-12-04T08:00:50+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Pay just $79.97 for  Keeprix Streaming Downloader  and easily queue up videos before you go offline for life. \n\n\n\n The best time to pick your in-flight entertainment is while you still have decent Wi-Fi. With  Keeprix All-in-One Streaming Video Downloader , you can save videos from supported servic",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3304105-0-95757200-1796371249-Keeprix-2.jpg?quality=50&strip=all",
-      "categories": [
-        "Personal Software",
-        "Personal Software"
-      ],
-      "id": "86f29a46d605d2a1aad231df",
-      "selected_at": "2026-12-04T13:41:40.971142+00:00"
-    },
-    {
-      "title": "Don’t miss GPT, Claude, and Gemini in one lifetime app for only $64.97 through 12/6",
-      "link": "https://www.macworld.com/article/3304091/dont-miss-gpt-claude-and-gemini-in-one-lifetime-app-for-only-64-97-through-12-6.html",
-      "date": "2026-12-04T08:00:00+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  1min.AI’s Advanced Business Plan lets you pay just $64.97 for lifetime GPT, Claude, Gemini, and a suite of AI content tools in one app. \n\n\n\n Launching a new product sounds like one job until you need a blog post, a photo with a clean background, and captions for the demo video. 1min.AI puts tools f",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3304091-0-64982800-1796371258-1minAI.jpg?quality=50&strip=all",
-      "categories": [
-        "AI",
-        "AI"
-      ],
-      "id": "d154552211f6690b68ad4516",
-      "selected_at": "2026-12-04T13:41:40.971142+00:00"
-    },
-    {
-      "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
-      "link": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
-      "date": "2026-12-04T02:03:43+00:00",
-      "summary": " Apple's marketing chief Greg Joswiak today  announced  that more than 400,000 apps are now optimized for the iPhone Duo, up from  200,000 a few weeks ago . This refers to apps built with the iOS 27.1 SDK or later, which fill the full width of the iPhone Duo's inner and outer displays and have vertical controls in the status bar. Related Roundup:  ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Apps-feature.jpg",
-      "categories": [
-        "iPhone Duo",
-        "No Linkback",
-        "App Store"
-      ],
-      "id": "9fbd19bb02b62176dd4624e1",
-      "selected_at": "2026-12-04T13:41:40.971142+00:00"
-    },
-    {
-      "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
-      "link": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/",
-      "date": "2026-12-04T02:00:22+00:00",
-      "summary": "    Just weeks after the debut of “ Snoopy Presents: 12 Days of Snoopy ,” Apple TV is now streaming its second new holiday special of the season with “ Fraggle Rock: A Holiday Gift .” Watch the trailer below. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fraggle-2026.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "04f7fd2f7d10a41db067dd8a",
-      "selected_at": "2026-12-04T13:41:40.971142+00:00"
-    },
-    {
-      "title": "WhatsApp will make it harder for strangers to contact you by username",
-      "link": "https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/",
-      "date": "2026-12-04T01:34:48+00:00",
-      "summary": "    WhatsApp is now testing improvements to a privacy feature that lets users control who can contact them without knowing their phone number. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "da9de696b9f8d15f7419c1d9",
-      "selected_at": "2026-12-04T01:57:55.706999+00:00"
-    },
-    {
-      "title": "Report: Apple’s global shipment share grew across three major product categories in Q3",
-      "link": "https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3/",
-      "date": "2026-12-04T01:05:01+00:00",
-      "summary": "     Counterpoint Research ’s updated breakdown of Apple’s global market share shows the company gained ground in three of the five hardware categories tracked in Q3 2026. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-store-the-Exchange-TRX-launch.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "ad20c79c07e478dd15bf8676",
-      "selected_at": "2026-12-04T01:57:55.706999+00:00"
     }
   ],
   "v02_initialized": true,
