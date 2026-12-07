@@ -1,6 +1,541 @@
 {
   "selected": [
     {
+      "title": "Φιορεντίνα - Κάλιαρι 3-1: Μεγάλη ανατροπή και βαθμολογική ανάσα για τους Βιόλα",
+      "link": "https://www.gazzetta.gr/football/serie/2593259/fiorentina-kaliari-3-1-fiorentina-kaliari-3-1-megali-anatropi-kai",
+      "date": "2026-12-07T22:06:45+00:00",
+      "summary": "Άνετη νίκη της Φιορεντίνα επί της Κάλιαρι, με τους Βιόλα να επικρατούν 3-1 στο «Αρτέμιο Φράνκι», ύστερα από ανατροπή στη 14η αγωνιστική της Serie A.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/fiorentina.jpg?itok=OYeUVmi5",
+      "categories": [
+        "Serie A",
+        "Φιορεντίνα",
+        "Κάλιαρι",
+        "Ποδόσφαιρο"
+      ],
+      "id": "8d939d99269f33b82a0e0d3e",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Η Σεβίλλη διέλυσε με «εξάρα» την Μάλαγα στο ντέρμπι της Ανδαλουσίας - Βασικός ο Βλαχοδήμος",
+      "link": "https://www.athletiko.gr/sevilli-malaga-6-1-diastimiki-i-omada-toy-vlachodimoy-sto-ntermpi-tis-andaloysias-120967",
+      "date": "2026-12-07T22:03:00+00:00",
+      "summary": "    Σε εξαιρετικό βράδυ βρέθηκε η Σεβίλλη, η οποία έδωσε συνέχεια στη σπουδαία εκτός έδρας νίκη της επί της Ρεάλ Σοσιεδάδ, πανηγυρίζοντας ένα ακόμη ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/imago1086606963h.jpg?crop=2048,1152,0,207",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "9a74c018c5ee4db0c896ecbe",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Σεβίλλη - Μάλαγα 6-1: Διέλυσε την ουραγό και φουλάρει για τετράδα",
+      "link": "https://www.gazzetta.gr/football/la-liga/2593258/sebilli-malaga-6-1-dielyse-tin-oyrago-kai-foylarei-gia-tetrada",
+      "date": "2026-12-07T21:57:13+00:00",
+      "summary": "Η Σεβίλλη του Οδυσσέα Βλαχοδήμου έστησε πάρτι απέναντι στην ουραγό Μάλαγα, την οποία διέλυσε με 6-1 και παρέμεινε στο -5 από την πρώτη τετράδα.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/sevilla_malaga.jpg?itok=QGrfrre_",
+      "categories": [
+        "La Liga",
+        "Σεβίλλη",
+        "Μάλαγα",
+        "Ποδόσφαιρο"
+      ],
+      "id": "973bf77e169611aa2688d390",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Η… ασίστ του Μάικλ Τζόρνταν: Δώρισε 20 εκατομμύρια στο «Ταμείο Κληρονομιάς» των παικτών του NBA",
+      "link": "https://www.athletiko.gr/i-asist-toy-maikl-tzorntan-dorise-20-ekatommyria-sto-tameio-klironomias-ton-paikton-toy-nba-120966",
+      "date": "2026-12-07T21:56:00+00:00",
+      "summary": "    Ο Μάικλ Τζόρνταν είναι γνωστός περισσότερο για τις αστρονομικές εισπράξεις του παρά την φιλανθρωπική του δράση. Αυτή τη φορά όμως, επέλεξε να βάλει το... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/32/gettyimages-2177447791.webp?crop=1244,700,24,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "98dd5c75e46bc8f545fe3563",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Μπαρντακτσί: «Πολύ σοβαρός αντίπαλος η ΑΕΚ - Υπάρχει το εθνικό συναίσθημα με πολλούς Τούρκους παίκτες»",
+      "link": "https://www.athletiko.gr/mparntaktsi-poly-sovaros-antipalos-i-aek-yparchei-to-ethniko-synaisthima-me-polloys-toyrkoys-paiktes-120964",
+      "date": "2026-12-07T21:37:00+00:00",
+      "summary": "    Με στόχο να γράψει ιστορία για το τουρκικό ποδόσφαιρο θα παραταχθεί η Γαλατάσαραϊ στην αναμέτρηση με την ΑΕΚ στη Νέα Φιλαδέλφεια (8/12, 22:00), στο ... ",
+      "sources": [
+        "Athletiko",
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7196496.jpg?crop=2048,1151,0,107",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "f4e03122c402d2fa846e5957",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Ολυμπιακός: Γιατί επιμένουν στην Αγγλία για τον Νίκολας Ντομίνγκες και τι μπορεί να δώσει",
+      "link": "https://www.gazzetta.gr/football/superleague/2593189/olympiakos-giati-epimenoyn-stin-agglia-gia-ton-nikolas-ntomingkes-kai",
+      "date": "2026-12-07T21:30:00+00:00",
+      "summary": "Ο Αλέξης Βιρβίλης γράφει στο blog του στο gazzetta.gr για τον Νίκολας Ντομίνγκες της Νότιγχαμ Φόρεστ και πώς θα μπορούσε να «κουμπώσει» στον Ολυμπιακό",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2300403099.jpg?itok=6AeiMGHw",
+      "categories": [
+        "Superleague",
+        "Ολυμπιακός",
+        "Νότιγχαμ Φόρεστ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "a85ecebc580fcb0b6d44e4d3",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Χωρίς τον προπονητή του ο Ολυμπιακός στην Αυστρία για το CEV Challenge Cup",
+      "link": "https://www.athletiko.gr/choris-ton-proponiti-toy-o-olympiakos-stin-aystria-gia-to-cev-challenge-cup-120956",
+      "date": "2026-12-07T21:21:00+00:00",
+      "summary": "    Ο Ολυμπιακός ταξίδεψε το μεσημέρι της Δευτέρας 7/12 από την Αθήνα προς το Μπλάιμπουργκ της Αυστρίας και συγκεκριμένα έφτασαν με αεροπλάνο μέχρι τη ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5480823.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "92555f4c6487a4c305157872",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Η αντιπρόταση της Euroleague, η στάση του ΝΒΑ και η πρόταση για αύξηση των licences",
+      "link": "https://www.athletiko.gr/i-antiprotasi-tis-euroleague-i-stasi-toy-nva-kai-i-protasi-gia-ayxisi-ton-licences-120955",
+      "date": "2026-12-07T21:03:00+00:00",
+      "summary": "    Το σκληρό πόκερ ανάμεσα σε Euroleague και ΝΒΑ συνεχίζεται, με φόντο το φθινόπωρο του 2027, όταν και θα μπει στην ζωή μας η νεοσύστατη λίγκα που θα ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/gettyimages-2267824159.jpg",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "24d498432ac38cae9503302c",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Η Εθνική χάντμπολ ηττήθηκε από τη Δανία κι ολοκλήρωσε την παρουσία της στο EHF Euro",
+      "link": "https://www.athletiko.gr/i-ethniki-chantmpol-ittithike-apo-ti-dania-ki-oloklirose-tin-paroysia-tis-sto-ehf-euro-120952",
+      "date": "2026-12-07T20:47:00+00:00",
+      "summary": "    Η Εθνική χάντμπολ Γυναικών ολοκλήρωσε την παρθενική της παρουσία σε τελική φάση Ευρωπαϊκού Πρωταθλήματος, γνωρίζοντας την ήττα με 41-26 από τη Δανία, ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/6926713.jpg?crop=2049,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "22b83f8c3f5c69f4cf7dc24e",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Παναθηναϊκός: Η κορυφαία αμυντική επίδοση στην Ευρώπη",
+      "link": "https://www.gazzetta.gr/football/superleague/2593130/panathinaikos-i-koryfaia-amyntiki-epidosi-stin-eyropi",
+      "date": "2026-12-07T20:45:18+00:00",
+      "summary": "Τα πέντε γκολ παθητικό στο πρωτάθλημα είναι ευρωπαϊκό ρεκόρ για τον Παναθηναϊκό του Τζέικομπ Νίστρουπ.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_1_1.jpg?itok=5DDNWWnh",
+      "categories": [
+        "Superleague",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "bd0e90fa098db57f760fb061",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Το Football Meets Data προβλέπει πρωτιά της Εθνικής στον όμιλο των προκριματικών του Euro 2028",
+      "link": "https://www.athletiko.gr/to-football-meets-data-provlepei-protia-tis-ethnikis-ston-omilo-ton-prokrimatikon-toy-euro-2028-120945",
+      "date": "2026-12-07T20:32:00+00:00",
+      "summary": "    Τους αντιπάλους της στον όμιλο των προκριματικών του Euro 2028 έμαθε η Εθνική μας ομάδα την Κυριακή (06/12). Το αντιπροσωπευτικό μας συγκρότημα ως ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/42/greece7101080.jpg?crop=2048,1152,0,40",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "4a6c72932840984d92c4cee2",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Τσακίρης: «Μεγάλος ''τελικός'' για την ΑΕΚ το ματς με τη Γαλατάσαραϊ - Τα ερωτηματικά για την 11άδα»",
+      "link": "http://www.sport-fm.gr/article/5166105",
+      "date": "2026-12-07T20:30:00+00:00",
+      "summary": "Για το κρίσιμο παιχνίδι της ΑΕΚ με τη Γαλατάσαραϊ στη Νέα Φιλαδέλφεια μίλησε στον bwinΣΠΟΡ FM 94,6 ο Γιώργος Τσακίρης.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/07/7189853_221157.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "1f7e826e9712fdea5a912608",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Πώς θα καλύψει την απουσία του Φαν Ντρόνγκελεν ο Νίστρουπ: Οι τρεις επιλογές, ο «μικρός» και η μεταγραφή",
+      "link": "https://www.athletiko.gr/pos-tha-kalypsei-tin-apoysia-toy-fan-ntrongkelen-o-nistroyp-oi-treis-epiloges-o-mikros-kai-i-metagrafi-120946",
+      "date": "2026-12-07T20:18:00+00:00",
+      "summary": "    \n    Η ατυχία που έχει «χτυπήσει» τον Παναθηναϊκό το τελευταίο διάστημα με τους τραυματισμούς συνεχίστηκε και κατά τη διάρκεια της αναμέτρησης με τον ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5476502.jpg?crop=2048,1152,0,4",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "3701266e55b64dfd545eb219",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Ο Παναθηναϊκός επιστρέφει στο Champions League για πρώτη φορά μετά το 2011",
+      "link": "https://www.athletiko.gr/o-panathinaikos-epistrefei-sto-champions-league-gia-proti-fora-meta-to-2011-120926",
+      "date": "2026-12-07T19:52:00+00:00",
+      "summary": "    Ο Παναθηναϊκός επιστρέφει για πρώτη φορά μετά από περίπου 16 χρόνια στην κορυφαία ευρωπαϊκή διασυλλογική διοργάνωση, στο CEV Champions League.&nbsp;\n... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5168358.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "7f5e6ba8a7b68c36b5351bb7",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "ΠΑΟΚ: Χριστουγεννιάτικη γιορτή στην Τούμπα πριν από το ντέρμπι",
+      "link": "https://www.gazzetta.gr/football/superleague/2593213/paok-hristoygenniatiki-giorti-stin-toympa-prin-apo-ntermpi",
+      "date": "2026-12-07T19:39:32+00:00",
+      "summary": "Ο ΠΑΟΚ διοργανώνει  την Κυριακή το «PAOK Christmas Fest»  στη Fan Zone της Τούμπας πριν από το ντέρμπι με τον Παναθηναϊκό και καλεί τον κόσμο να προσφέρει λούτρινα.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/7164524rafa.jpg?itok=wEzLtXeW",
+      "categories": [
+        "Superleague",
+        "ΠΑΟΚ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "7e36fa23803ede504c95efb7",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Η προετοιμασία του Παναθηναϊκού για το ντέρμπι με Ολυμπιακό και το σερί νικών (video)",
+      "link": "https://www.athletiko.gr/i-proetoimasia-toy-panathinaikoy-gia-to-ntermpi-me-olympiako-kai-to-seri-nikon-video-120937",
+      "date": "2026-12-07T19:27:00+00:00",
+      "summary": "    Για τον Παναθηναϊκό όλη η συγκέντρωση και η προσήλωση βρίσκεται στο μεγάλο παιχνίδι της Παρασκευής, με αντίπαλο τον Ολυμπιακό στο T-Center, που ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7191911.jpg?crop=2049,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "fe9a109f6bebe58f88656784",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Τα δεδομένα για Ντόρσεϊ και ΜακΚίσικ και η προετοιμασία του Ολυμπιακού για το ντέρμπι με Παναθηναϊκό (video)",
+      "link": "https://www.athletiko.gr/ta-dedomena-gia-ntorsei-kai-makkisik-kai-i-proetoimasia-toy-olympiakoy-gia-to-ntermpi-me-panathinaiko-video-120936",
+      "date": "2026-12-07T19:20:00+00:00",
+      "summary": "    Ο Ολυμπιακός πέρασε από τη Λευκάδα και πλέον στρέφει την προσοχή του στο ντέρμπι της Euroleague κόντρα στον Παναθηναϊκό.\nΤα μεταγραφικά θέματα ωστόσο ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/imago1083997210h.jpg?crop=2048,1152,0,107",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "cf87bffae00c1d4b4d852b86",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Σούπερ ντέρμπι Τσέλσι-Γιουνάιτεντ στο FA Cup - Με ποιους κληρώθηκαν οι Έλληνες της Αγγλίας",
+      "link": "https://www.athletiko.gr/soyper-ntermpi-tselsi-gioynaitent-ston-trito-gyro-toy-fa-cup-me-poioys-klirothikan-oi-ellines-120933",
+      "date": "2026-12-07T19:03:00+00:00",
+      "summary": "    Η αρχαιότερη ποδοσφαιρική διοργάνωση, το FA Cup βρίσκεται βρίσκεται στην καλύτερη της φάση, με τις ομάδες της Premier League να βρίσκονται πλέον στον ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/41/imago1082723346h.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "ed097b619a3cb14406a67ab9",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Το πρόγραμμα της 14ης αγωνιστικής της Stoiximan Super League, με ντέρμπι ΠΑΟΚ - Παναθηναϊκός",
+      "link": "https://www.athletiko.gr/to-programma-tis-14is-agonistikis-tis-stoiximan-super-league-120925",
+      "date": "2026-12-07T18:58:00+00:00",
+      "summary": "    Το τριήμερο 12-14 Δεκεμβρίου θα διεξαχθεί η 14η αγωνιστική της Stoiximan Super League και πρώτη του δευτέρου γύρου του πρωταθλήματος. Από το ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/kiriakopoulos.jpg?crop=2048,1152,0,52",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "d4cfd461d2ab1188ef72b2dc",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Ο Γιώργος Καμπερίδης στο «Τσάλεντζ»: «Δουλεύω καθημερινά για να βρεθώ μια μέρα στην Εθνική» - Η έκπληξη του αδερφού του",
+      "link": "https://www.athletiko.gr/o-giorgos-kamperidis-sto-tsalentz-doyleyo-kathimerina-gia-na-vretho-mia-mera-stin-ethniki-i-ekplixi-toy-aderfoy-toy-120932",
+      "date": "2026-12-07T18:54:00+00:00",
+      "summary": "    Το πρόσωπο της αγωνιστικής στη Stoiximan GBL ήταν ο Γιώργος Καμπερίδης, που ήταν ο μεγάλος πρωταγωνιστής στη μεγάλη νίκη του Κολοσσού απέναντι στην ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/stighmiotipo-othonis-2026-12-07-205229.png",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "974cc9989126a8b17e5a6c71",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Μπουρούκ: «Θέλουν να μετατρέψουν το ματς σε εθνικό αγώνα - Ποιοτική ομάδα η ΑΕΚ με πολύ καλό προπονητή»",
+      "link": "http://www.sport-fm.gr/article/5166091",
+      "date": "2026-12-07T18:45:50.257000+00:00",
+      "summary": "Για τη μεγάλη μάχη ανάμεσα στη Γαλατάσαραϊ και την ΑΕΚ στη Νέα Φιλαδέλφεια (08/12, 22:00) μίλησε στη συνέντευξη Τύπου ο προπονητής των Τούρκων, Οκάν Μπουρούκ.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/07/7196514_204550.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "cc16d129411223a04da3911b",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Μπουρούκ: «Η ατμόσφαιρα στο γήπεδο της ΑΕΚ είναι δύσκολη, θέλουν να μετατρέψουν το ματς σε εθνικό αγώνα»",
+      "link": "https://www.gazzetta.gr/football/champions-league/2593193/okan-mpoyroyk-i-atmosfaira-sto-gipedo-tis-aek-einai-dyskoli",
+      "date": "2026-12-07T18:36:02+00:00",
+      "summary": "Ο τεχνικός της Γαλατάσαραϊ, Οκάν Μπουρούκ αναφέρθηκε στην καυτή ατμόσφαιρα που αναμένει στο αυριανό ματς με την ΑΕΚ στη Νέα Φιλαδέλφεια, μίλησε για τις απουσίες των Οσιμέν και Λεάο, αλλά και για το τι περιμένει στον αγωνιστικό χώρο.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/okan_buruk.jpg?itok=QdfecKUg",
+      "categories": [
+        "Champions League",
+        "ΑΕΚ",
+        "Γαλατάσαραϊ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "d8142575a54014c27e29330f",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Μικροί όπως οι μεγάλοι: Γύρισε από το 0-2 η Ισπανία κόντρα στην Αργεντινή και πέρασε στα ημιτελικά με ήρωα τον Πόνσε!",
+      "link": "http://www.sport-fm.gr/article/5166083",
+      "date": "2026-12-07T18:29:00+00:00",
+      "summary": "Η Ισπανία επέστρεψε από το 0-2 απέναντι στην Αργεντινή, ισοφάρισε σε 2-2 και πήρε επική πρόκριση στα ημιτελικά του Μουντιάλ U17 στα πέναλτι με ήρωα τον Γκιγιέρμο Πόνσε!",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/07/dsdsds_203126.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "6ca2714d3c4683a06db3060e",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Μπουρούκ: «Θέλουν να κάνουν το ΑΕΚ-Γαλατασαράι εθνικό αγώνα, θέλουμε τη νίκη και για τη χώρα μας»",
+      "link": "https://www.athletiko.gr/mpoyroyk-theloyn-na-kanoyn-to-aek-galatasarai-ethniko-agona-theloyme-ti-niki-kai-gia-ti-chora-mas-120923",
+      "date": "2026-12-07T18:25:00+00:00",
+      "summary": "    Την πεποίθησή του ότι η Γαλατασαράι μπορεί να εξασφαλίσει την πρόκρισή της στην επόμενη φάση του Champions League με νίκη απέναντι στην ΑΕΚ εξέφρασε ο... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5485887.jpg?crop=900,506,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "9e7610886c2fd0e536878362",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "«Ο Ολυμπιακός έκανε πρόταση 11 εκατ. ευρώ στην Κορίνθιανς για τον Αντρέ Λουίζ»",
+      "link": "https://www.athletiko.gr/o-olympiakos-ekane-protasi-11-ekat-eyro-stin-korinthians-gia-ton-antre-loyiz-120920",
+      "date": "2026-12-07T18:12:00+00:00",
+      "summary": "    Η μεταγραφική περίοδος του Ιανουαρίου πλησιάζει και στο εξωτερικό συνεχίζονται τα δημοσιεύματα που εμπλέκουν το όνομα του Αντρέ Λουίζ με τον ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/gettyimages-2300548801.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "fcd4e68a6fd6c715dd9890dd",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Αντρέ Λουίζ: Ο Ολυμπιακός έκανε πρόταση που απορρίφθηκε, σύμφωνα με τους Βραζιλιάνους",
+      "link": "https://www.gazzetta.gr/football/superleague/2593177/antre-loyiz-o-olympiakos-ekane-protasi-poy-aporrifthike-symfona-me",
+      "date": "2026-12-07T17:42:07+00:00",
+      "summary": "Η Κορίνθιανς απέρριψε, σύμφωνα με το ESPN της Βραζιλίας πρόταση 11 εκατ. ευρώ για τον διεθνή Βραζιλιάνο αμυντικό μέσο Αντρέ Λουίζ.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/andre_corinthians.jpg?itok=bTNfpzGj",
+      "categories": [
+        "Superleague",
+        "Ολυμπιακός",
+        "Κορίνθιανς",
+        "Ποδόσφαιρο"
+      ],
+      "id": "341864ae42afcb496c6a7240",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Μπήκε στο πρόγραμμα ο Τέιλορ και δήλωσε παρών για το ντέρμπι ΠΑΟΚ - Παναθηναϊκός",
+      "link": "https://www.athletiko.gr/mpike-sto-programma-o-teilor-kai-dilose-paron-gia-to-ntermpi-paok-panathinaikos-120917",
+      "date": "2026-12-07T17:37:00+00:00",
+      "summary": "    Το εντός έδρας ντέρμπι με τον Παναθηναϊκό στην πρεμιέρα του δευτέρου γύρου της Stoiximan Super League&nbsp;είναι το μόνο που σκέφτονται στο ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/38/taylor7052842.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "08028c33f8d58678e4b84d9d",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Ολυμπιακός: Η διαχείριση, η αλλαγή θέσης και η άνοδος του Σα",
+      "link": "https://www.athletiko.gr/olimpiakos-i-diachirisi-i-allaghi-thesis-kai-i-anodos-toy-sa-120870",
+      "date": "2026-12-07T17:34:00+00:00",
+      "summary": "    Ένα μεγάλο ερωτηματικό που υπάρχει στον Ολυμπιακό από τις καλοκαιρινές μεταγραφές που έκανε, είναι ο Γκουστάβο Σα. Ένας ποδοσφαιριστής ο οποίος ήρθε ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/7137035.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "05ff0f440efdb7b860fdb7ea",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Η ιστορική Βαρέζε επιστρέφει στο προσκήνιο και ο Καρντινάλε επενδύει για να μπει στο NBA Europe",
+      "link": "https://www.athletiko.gr/i-istoriki-vareze-epistrefei-sto-proskinio-kai-o-karntinale-ependyei-gia-na-mpei-sto-nba-europe-120916",
+      "date": "2026-12-07T17:30:00+00:00",
+      "summary": "    Ένα βήμα πιο κοντά στην υλοποίηση του φιλόδοξου πρότζεκτ του NBA Europe φέρνει τον Λουίς Σκόλα η νέα επιχειρηματική του κίνηση στην Ιταλία, καθώς ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/gettyimages-2213209813.jpg?crop=2048,1152,0,107",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "e39a1367df6cd2469d2912b5",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Ολα όσα είπαν οι Αγγελόπουλοι για το νέο γήπεδο, την ατάκα του Φουρνιέ και το back-to-back του Ολυμπιακού",
+      "link": "https://www.athletiko.gr/ola-osa-eipan-oi-aggelopoyloi-gia-to-neo-gipedo-tin-ataka-toy-foyrnie-kai-to-back-to-back-toy-olympiakoy-120908",
+      "date": "2026-12-07T16:56:00+00:00",
+      "summary": "    Το «παρών» στην ειδική εκδήλωση του Ολυμπιακού στο Δημοτικό Θέατρο Πειραιά για την πρώτη προβολή του ντοκιμαντέρ της EuroLeague, «13 Years Later», ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7196198.jpg?crop=2049,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "ca5fe0ba7c5a4f28bb4c7cae",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Νίκολιτς: «Να πάρουμε ενέργεια από τη μαγεία της Αγιά Σοφιάς, έχουμε πληρώσει τα... δίδακτρά μας στο Champions League»",
+      "link": "https://www.gazzetta.gr/football/champions-league/2593140/nikolits-na-paroyme-energeia-apo-ti-mageia-tis-agia-sofias-ehoyme",
+      "date": "2026-12-07T15:30:01+00:00",
+      "summary": "Ο  Μάρκο Νίκολιτς αναφέρθηκε για τη δύναμη του γηπέδου της Νέας Φιλαδέλφειας που μπορεί να σπρώξει την ΑΕΚ στο αυριανό ματς με τη Γαλατάσαραϊ και τόνισε πως η ομάδα του είναι ώρα να πάρει και τους βαθμούς και να μην μείνει μόνο στις εντυπώσεις.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nikolic_1.jpg?itok=i71hzYKR",
+      "categories": [
+        "Champions League",
+        "ΑΕΚ",
+        "Γαλατάσαραϊ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "72c57319e6f97fd93fafc7e2",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
+      "title": "Bαθμολογία Ελλάδας: Παναθηναϊκός, Ολυμπιακός, ΑΕΚ, ΟΦΗ ξεπέρασαν την περσινή συγκομιδή",
+      "link": "https://www.gazzetta.gr/football/champions-league/2593135/athmologia-elladas-panathinaikos-olympiakos-aek-ofi-xeperasan-tin",
+      "date": "2026-12-07T15:19:37+00:00",
+      "summary": "Οι τέσσερις ομάδες μας, Παναθηναϊκός, Ολυμπιακός, ΑΕΚ και ΟΦΗ που βρίσκονται στις League Phase ξεπέρασαν ήδη την περσινή συγκομιδή στις ευρωπαϊκές διοργανώσεις.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_-_olympiakos.jpg?itok=uXdJHj4F",
+      "categories": [
+        "Champions League",
+        "Παναθηναϊκός",
+        "Ολυμπιακός",
+        "ΑΕΚ",
+        "ΟΦΗ",
+        "ΠΑΟΚ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "4684eb468fa23d503bd80add",
+      "selected_at": "2026-12-07T22:17:17.207812+00:00"
+    },
+    {
       "title": "Ρίβερ από άλλον πλανήτη, σκόρπισε την Ιντεπεντιέντε με μαγικό Κορέα και προκρίθηκε στον τελικό του Clausura",
       "link": "https://www.athletiko.gr/river-pleit-intepentiente-6-1-me-magiko-korea-ston-teliko-toy-clausura-120777",
       "date": "2026-12-06T23:53:00+00:00",
@@ -1442,534 +1977,6 @@
       ],
       "id": "0d3ecb6d7971d3fabe4b2577",
       "selected_at": "2026-12-05T03:07:36.771302+00:00"
-    },
-    {
-      "title": "Μπαντόσα για Τσιτσιπά: «Νιώθω ότι όταν μιλάει δεν ξέρει καν τι λέει»",
-      "link": "https://www.athletiko.gr/mpantosa-gia-tsitsipa-niotho-oti-otan-milaei-den-xerei-kan-ti-leei-120239",
-      "date": "2026-12-04T22:08:00+00:00",
-      "summary": "    Η Πάουλα Μπαντόσα μίλησε στο Eurosport για τα προβλήματα που την ταλαιπωρούσαν με την πλάτη της και τη δύσκολη περίοδο της αποκατάστασής της, ωστόσο ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/image-6487791.jpg?crop=2048,1152,2,253",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "71adc3e0f18ea8c19d8808b4",
-      "selected_at": "2026-12-05T03:07:36.771302+00:00"
-    },
-    {
-      "title": "Τρελό και παλαβό ματς στο «Μεντιθορόθα», στο 98' ο VAR στέρησε από την Αλαβές τη μαγική ανατροπή!",
-      "link": "http://www.sport-fm.gr/article/5165468",
-      "date": "2026-12-04T22:06:00+00:00",
-      "summary": "Προσπαθείς να το εξηγήσεις και όλα έρχονται μπερδεμένα στο μυαλό! Ο VAR έγινε κεντρικό πρόσωπο, η Αλαβές πείσμωσε, απάντησε στην ανατροπή της Εσπανιόλ και στο φινάλε στερήθηκε μαγικό come-back (2-2)!",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/05/alavesespanyol_000644.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "3aaff0b0acbd81f61b8ae8d3",
-      "selected_at": "2026-12-05T03:07:36.771302+00:00"
-    },
-    {
-      "title": "Τουλούζ - Παρί Σε Ζερμέν 0-2: Ακάθεκτοι οι Παριζιάνοι συνεχίζουν στην κορυφή",
-      "link": "https://www.gazzetta.gr/football/ligue-1/2592415/toyloyz-pari-se-zermen-0-2-akathektoi-i-parizianoi-synehizoyn-stin-koryfi",
-      "date": "2026-12-04T22:02:38+00:00",
-      "summary": "Η Παρί Σεν Ζερμέν συνέχισε νικηφόρα την πορεία της στη Ligue 1, επικρατώντας με 2-0 της Τουλούζ, παρά το γεγονός ότι αγωνίστηκε με αριθμητικό μειονέκτημα από το 64ο λεπτό και αύξησε τη διαφορά της από τη δεύτερη θέση στους εννέα βαθμούς.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2308304526_1.jpg?itok=xrnmJFlD",
-      "categories": [
-        "Ligue 1",
-        "Τουλούζ",
-        "Παρί Σεν Ζερμέν",
-        "Ποδόσφαιρο"
-      ],
-      "id": "281daa296d4d465a773485a9",
-      "selected_at": "2026-12-05T03:07:36.771302+00:00"
-    },
-    {
-      "title": "Κουλούρης: Πέτυχε δύο γκολ, αλλά αυτό δεν έφτανε και η Βιέτζιστα ηττήθηκε με 3-2 από την Κορόνα",
-      "link": "https://www.gazzetta.gr/football/2592414/koyloyris-petyhe-dyo-gkol-alla-ayto-den-eftane-kai-i-bietzista-ittithike-me-3-2",
-      "date": "2026-12-04T22:00:11+00:00",
-      "summary": "Ο Ευθύμης Κουλούρης πέτυχε δύο γκολ μέσα σε έξι λεπτά, το ένα μάλιστα με εντυπωσιακό ψαλιδάκι, αλλά δεν ήταν αρκετά και η Βιέτζιστα Κρακοβίας γνώρισε την ήττα με 3-2 από την Κορόνα Κίελτσε.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gettyimages-2307631266_1.jpg?itok=IuTiLgHk",
-      "categories": [
-        "Ποδόσφαιρο"
-      ],
-      "id": "51f6bdde461bf167c3c52741",
-      "selected_at": "2026-12-05T03:07:36.771302+00:00"
-    },
-    {
-      "title": "Μπαρτζώκας: «Παρά τις απουσίες παίζουμε καλά - Οι απλές νίκες δίνουν τίτλους»",
-      "link": "https://www.athletiko.gr/mpartzokas-syzitisame-me-ton-foyrnie-toy-aresei-na-syneisferei-se-pontoys-kai-asist-120236",
-      "date": "2026-12-04T21:19:00+00:00",
-      "summary": "    Ο Ολυμπιακός κυριάρχησε απόλυτα απέναντι στη Βιλερμπάν, πανηγυρίζοντας με άνεση την πέμπτη διαδοχική νίκη του στη EuroLeague. Πλέον, οι «ερυθρόλευκοι»... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7192088-sL60o.jpg?crop=2049,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "f5abc89b36aa4bb0a0559921",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Πότε είναι το ντέρμπι Παναθηναϊκός-Ολυμπιακός στη Euroleague",
-      "link": "https://www.athletiko.gr/pote-inai-to-epomeno-paichnidi-toy-olimpiakou-sti-euroleague-120135",
-      "date": "2026-12-04T21:07:00+00:00",
-      "summary": "    Ο Ολυμπιακός διατήρησε το νικηφόρο μομέντουμ των τελευταίων αγωνιστικών, εκμεταλλεύτηκε στο έπακρο τις σημαντικές απουσίες της Βιλερμπάν και έφτασε ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/6993991.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "0cbf764fc42868292d1efe9e",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Ο Ολυμπιακός «πάτησε» και τη Βιλερμπάν με νέα παράσταση Φουρνιέ για την πέμπτη σερί νίκη στη Euroleague",
-      "link": "https://www.athletiko.gr/o-olympiakos-patise-kai-ti-vilermpan-me-nea-parastasi-foyrnie-gia-to-5-5-sti-euroleague-120195",
-      "date": "2026-12-04T21:05:00+00:00",
-      "summary": "    Ο Ολυμπιακός έκανε όσα έπρεπε στη Sunel Arena απέναντι στην υποδεέστερη Βιλερμπάν και επικράτησε με το άνετο 97-81 για την 15η αγωνιστική της ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7192062.jpg?crop=2048,1152,0,14",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "e48bb6acb17db539eaa2fa7e",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Γρηγορίου: «Θα έρθουν και τα αποτελέσματα στα ντέρμπι»",
-      "link": "https://www.gazzetta.gr/football/superleague/2592347/grigorioy-tha-erthoyn-kai-ta-apotelesmata-sta-ntermpi",
-      "date": "2026-12-04T20:05:21+00:00",
-      "summary": "Ο Μιχάλης Γρηγορίου αναφέρθηκε στις δυσκολίες της αναμέτρησης με τον Παναθηναϊκό και στην ανάγκη του Άρη να αποβάλει το άγχος για τα αποτελέσματα στα ντέρμπι.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/5471949_1.jpg?itok=qlI98zth",
-      "categories": [
-        "Superleague",
-        "Άρης",
-        "Παναθηναϊκός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "dfec61fa4e890d31184a4b13",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Το μεταγραφικό ψάξιμο σε Αργεντινή και Βραζιλία",
-      "link": "https://www.gazzetta.gr/football/superleague/2592258/olympiakos-metagrafiko-psaximo-se-argentini-kai-brazilia",
-      "date": "2026-12-04T19:49:21+00:00",
-      "summary": "Ο Ολυμπιακός παραμένει ενεργός στο μεταγραφικό παζάρι ενόψει του Γενάρη και με τσεκάρισμα και σε συγκεκριμένες αγορές εκτός της Ευρώπης.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/kordon_oly.jpg?itok=q7j6ivF4",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "9b19647f9cbe8843eba55080",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Παπαδάκης για Εθνική Παίδων: «Ζήσαμε ένα μοναδικό ταξίδι, περήφανος για όλα τα παιδιά»",
-      "link": "https://www.athletiko.gr/papadakis-gia-ethniki-paidon-zisame-ena-monadiko-taxidi-perifanos-gia-ola-ta-paidia-120209",
-      "date": "2026-12-04T19:30:00+00:00",
-      "summary": "    Περήφανος για τους ποδοσφαιριστές του και για όσα πέτυχαν στο Παγκόσμιο Κύπελλο U-17 δήλωσε ο ομοσπονδιακός τεχνικός της Εθνικής Παίδων, Βασίλης ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/papadakid.jpg?crop=1282,721,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "2e78f9decf401f53d3f2113d",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Πανιώνιος: Πήρε 300 εισιτήρια για το ντέρμπι με την ΑΕΛ Novibet",
-      "link": "https://www.gazzetta.gr/football/superleague-2/2592298/panionios-pire-300-eisitiria-gia-ntermpi-me-tin-ael-novibet",
-      "date": "2026-12-04T18:50:07+00:00",
-      "summary": "Ο Πανιώνιος εξασφάλισε 300 εισιτήρια για το εκτός έδρας ντέρμπι με την ΑΕΛ Novibet, για τη 14η αγωνιστική της Super League 2.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panionios-ejedra.jpg?itok=BldVy-c8",
-      "categories": [
-        "Superleague 2",
-        "Πανιώνιος",
-        "ΑΕΛ Novibet",
-        "Ποδόσφαιρο"
-      ],
-      "id": "320934d81d8c44c603868a60",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Μπαρτσελόνα: Ο Ντέκο έδωσε αφοπλιστική απάντηση για μεταγραφές τον Γενάρη",
-      "link": "https://www.gazzetta.gr/football/la-liga/2592294/mpartselona-o-nteko-edose-afoplistiki-apantisi-gia-metagrafes-ton-genari",
-      "date": "2026-12-04T18:36:03+00:00",
-      "summary": "Ο Αθλητικός διευθυντής της Μπαρτσελόνα, Ντέκο, τόνισε πως η ομάδα είναι -σχεδόν-απίθανο να κάνει μεταγραφές τον Ιανουάριο.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/deco.jpg?itok=_2zdNONb",
-      "categories": [
-        "La Liga",
-        "Μπαρτσελόνα",
-        "Ποδόσφαιρο"
-      ],
-      "id": "23413f682b828a7babcfac0e",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Οι σκληρές μονομαχίες στα προημιτελικά του Μουντιάλ Κ17 μετά τον αποκλεισμό της Ελλάδας",
-      "link": "http://www.sport-fm.gr/article/5165416",
-      "date": "2026-12-04T17:55:58.110000+00:00",
-      "summary": "Με την Ελλάδα να έχει αποχωρήσει από το Μουντιάλ Κ17, γνωστές είναι πλέον οι οκτώ κορυφαίες ομάδες της διοργάνωσης, με τα ζευγάρια των προημιτελικών να υπόσχονται δυνατές αναμετρήσεις.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/04/hytnrnbw0aaeljr_195558.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "f63d7be150161a9f6794625c",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "ΕΠΟ για Εθνική Παίδων: «Συγχαρητήρια, η έκβαση θα ήταν διαφορετική αν υπήρχε δίκαιη αξιολόγηση στη φάση του πέναλτι»",
-      "link": "https://www.gazzetta.gr/football/mundial/2592269/epo-gia-ethniki-paidon-sygharitiria-i-ekbasi-tha-itan-diaforetiki-ypirhe",
-      "date": "2026-12-04T17:13:36+00:00",
-      "summary": "Η ΕΠΟ με ανακοίνωσή της συνεχάρη την Εθνική Παίδων και στάθηκε και σε φάση όπου δεν δόθηκε πέναλτι υπέρ της Ελλάδας στον αγώνα με τη Σενεγάλη.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/hff_logo_ow_1920_1080.jpg?itok=J4_vdU_z",
-      "categories": [
-        "Mundial",
-        "Ελλάδα",
-        "Σενεγάλη",
-        "Ποδόσφαιρο"
-      ],
-      "id": "3eeac376bee89eec31f2644f",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "ΕΠΟ για Εθνική Παίδων: «Επιστροφή στο προσκήνιο του διεθνούς ποδοσφαίρου» - Τι αναφέρει για τη διαιτησία",
-      "link": "http://www.sport-fm.gr/article/5165410",
-      "date": "2026-12-04T17:09:06.420000+00:00",
-      "summary": "Για έμπρακτη επιβεβαίωση της δυναμικής που έχουν πλέον οι Εθνικές Ομάδες έκανε λόγο η ΕΠΟ μετά το φινάλε της παρουσίας του τμήματος Παίδων στους «16» του Μουντιάλ Κ17, σχολιάζοντας και τη διαιτησία.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/04/ethnikiapdiwn_190906.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "42a9ac27d6a8cf7663ccfd4a",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Πώς διαμορφώνεται το πρόγραμμα του μετά τον ορισμό του ντέρμπι με την ΑΕΚ",
-      "link": "https://www.gazzetta.gr/football/superleague/2592244/olympiakos-pos-diamorfonetai-programma-toy-meta-ton-orismo-toy-ntermpi",
-      "date": "2026-12-04T15:54:29+00:00",
-      "summary": "Ο Ολυμπιακός μέσα σε διάστημα 13 ημέρων θα δώσει τα 4 τελευταία του παιχνίδια για το 2026, εκ των οποίων τα τρία εντός Αττικής.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/osfp-milan.jpg?itok=FAZO1Je6",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "13dac24d9ff47e225b36027d",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Ρεάλ Μαδρίτης: Επική αντίδραση των παικτών της Άβιλα μόλις έμαθαν ότι θα παίξουν μαζί της στο Κύπελλο",
-      "link": "https://www.gazzetta.gr/football/copa-del-rey/2592232/real-epiki-antidrasi-ton-paikton-tis-abila-molis-emathan-oti-tha",
-      "date": "2026-12-04T15:33:20+00:00",
-      "summary": "Η Ρεάλ Άβιλα ετοιμάζεται για μια ιστορική αναμέτρηση με τη Ρεάλ Μαδρίτης στο Copa del Rey, με τους παίκτες της να ξεσπούν σε πανηγυρισμούς μόλις έμαθαν το αποτέλεσμα της κλήρωσης.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/katagrafi_6.jpg?itok=tETZMn32",
-      "categories": [
-        "Copa del Rey",
-        "Ρεάλ Μαδρίτης",
-        "Ποδόσφαιρο"
-      ],
-      "id": "e8f7db505d6fefac7df65979",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Ολυμπιακός - ΑΕΚ: Η μέρα και η ώρα του εξ αναβολής ντέρμπι",
-      "link": "https://www.gazzetta.gr/football/superleague/2592222/olympiakos-aek-i-mera-kai-i-ora-toy-ex-anabolis-ntermpi",
-      "date": "2026-12-04T14:52:37+00:00",
-      "summary": "Η Super League επισημοποίησε ότι το εξ αναβολής ντέρμπι μεταξύ του Ολυμπιακού και της ΑΕΚ θα γίνει στις 23 Δεκεμβρίου, στις 20:00.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/koita-bryno_0.jpg?itok=wSD2bhv4",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "ΑΕΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "8d095d863d790949c7e33b17",
-      "selected_at": "2026-12-04T21:40:32.477072+00:00"
-    },
-    {
-      "title": "Κύπελλο Ισπανίας: Έμαθαν αντιπάλους οι μεγάλοι - Το ζευγάρι που κανείς δεν ήθελε",
-      "link": "https://www.gazzetta.gr/football/copa-del-rey/2592200/kypello-ispanias-emathan-antipaloys-oi-megaloi-zeygari-poy-kaneis-den",
-      "date": "2026-12-04T13:39:06+00:00",
-      "summary": "Δείτε τι έβγαλε η κληρωτίδα της φάσης των «32» του Κυπέλλου Ισπανίας, με Ρεάλ Μαδρίτης, Μπαρτσελόνα και Ατλέτικο να μαθαίνουν αντιπάλους.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/avila_getty.jpg?itok=UHV_JKxP",
-      "categories": [
-        "Copa del Rey",
-        "Μπαρτσελόνα",
-        "Ρεάλ Μαδρίτης",
-        "Ατλέτικο Μαδρίτης",
-        "Ρεάλ Σοσιεδάδ",
-        "Αθλέτικ Μπιλμπάο",
-        "Ρεάλ Σαραγόσα",
-        "Μπέτις",
-        "Βιγιαρεάλ",
-        "Σεβίλλη",
-        "Τενερίφη",
-        "Ανδόρα",
-        "Ποδόσφαιρο"
-      ],
-      "id": "4b559fbd558ab4f5dca6dcd9",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Μπαίνουν τα μεγαθήρια στο Copa del Rey - Οι κληρώσεις των Μπαρτσελόνα, Ρεάλ και της κυπελλούχου Σοσιεδάδ",
-      "link": "https://www.athletiko.gr/mpainoyn-ta-megathiria-sto-copa-del-rey-oi-kliroseis-ton-mpartselona-real-kai-tis-kypelloychoy-sosiedad-120118",
-      "date": "2026-12-04T13:30:00+00:00",
-      "summary": "    Το&nbsp;Copa Del Rey&nbsp;επιστρέφει στις οθόνες σας,&nbsp;ζωντανά κι αποκλειστικά από το ACTION 24 και το&nbsp;YouTube&nbsp;του Athletiko.\nΗ φάση των... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/30/imago1076303915.jpg?crop=2048,1152,0,87",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "6db478d0c59cfdf5527eb527",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Έλλαδα Κ17 - Σενεγάλη Κ17: Η ενδεκάδα της Εθνικής για το ματς",
-      "link": "https://www.gazzetta.gr/football/2592194/ellada-k17-senegali-k17-i-endekada-tis-ethnikis-gia-ton-megalo-agona-me-stoho-ta",
-      "date": "2026-12-04T13:06:44+00:00",
-      "summary": "Ο προπονητής της Εθνικής Κ17 ανακοίνωσε την ενδεκάδα του για την μεγάλη μάχη με την Σενεγάλη με φόντο την πρόκριση στους «8» του Μουντιάλ Κ17.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/ethniki_paidon_1.jpg?itok=SOo6_Uy-",
-      "categories": [
-        "Ποδόσφαιρο",
-        "Ελλάδα",
-        "Σενεγάλη"
-      ],
-      "id": "e9b244c19efab6f5798b0e04",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Όγδοος ο Βαζαίος στον τελικό των 100μ μεικτή του Παγκοσμίου πρωταθλήματος κολύμβησης 25άρας",
-      "link": "https://www.athletiko.gr/ogdoos-o-vazaios-ston-teliko-ton-100m-meikti-toy-pagkosmioy-protathlimatos-kolymvisis-25aras-120117",
-      "date": "2026-12-04T13:00:00+00:00",
-      "summary": "    Ο Ανδρέας Βαζαίος, έπειτα από την πολύ καλή εμφάνιση στον ημιτελικό, κατέλαβε την όγδοη θέση στον τελικό των 100μ μεικτή ατομική στο Παγκόσμιο ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/20/vazaios-111-09470.jpg",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "6687fa08053bc5e0f3de86cd",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Η 11άδα της Εθνικής Παίδων για τη μάχη με την Σενεγάλη στους «16» του Μουντιάλ U17",
-      "link": "http://www.sport-fm.gr/article/5165369",
-      "date": "2026-12-04T12:56:00+00:00",
-      "summary": "Δείτε πώς παρατάσσεται η Εθνική Παίδων στη μεγάλη αναμέτρηση με την Σενεγάλη (16:00) για τους «16» του Παγκοσμίου Κυπέλλου U17.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/04/1234_145616.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "af69ab107fa191153bd6ed1c",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Η ενδεκάδα της Εθνικής Παίδων για τη μεγάλη «μάχη» με την Σενεγάλη με φόντο τα προημιτελικά του Μουντιάλ U17",
-      "link": "https://www.athletiko.gr/i-endekada-tis-ethnikis-paidon-gia-ti-megali-machi-me-tin-senegali-me-fonto-ta-proimitelika-toy-moyntial-u17-120113",
-      "date": "2026-12-04T12:44:00+00:00",
-      "summary": "    Ενα ακόμα σπουδαίο βήμα στη τρομερή πορεία της στο Μουντιάλ U17 θέλει να κάνει η Εθνική Παίδων, η οποία αντιμετωπίζει την Σενεγάλη (4/12 16:00 ΕΡΤ 2 ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/gettyimages-2305932255.jpg?crop=2048,1152,0,170",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "fccb4de8b65b9444be4f1435",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Λούζα: Διέρρηξαν το σπίτι του το βράδυ του ντέρμπι",
-      "link": "https://www.gazzetta.gr/football/kypello-elladas/2592185/loyza-dierrixan-spiti-toy-tin-ora-toy-ntermpi",
-      "date": "2026-12-04T12:32:35+00:00",
-      "summary": "Ο Ιμράν Λούζα κατήγγειλε μέσω του προσωπικού του λογαριασμού στο Instagram ότι εκείνος και η οικογένειά του έπεσαν θύματα διάρρηξης το ίδιο βράδυ που ο Παναθηναϊκός έπαιζε με τον Ολυμπιακό.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-10/loyza_1.jpg?itok=eAaQNQ8M",
-      "categories": [
-        "Κύπελλο Ελλάδας",
-        "Παναθηναϊκός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "01cf0a59271042aab1bb2a01",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Σοκαριστική αποκάλυψη Λούζα: «Διέρρηξαν το σπίτι μου την ώρα του ντέρμπι»",
-      "link": "https://www.athletiko.gr/sokaristiki-apokalypsi-toy-loyza-dierrixan-to-spiti-moy-tin-ora-toy-ntermpi-i-oikogeneia-moy-einai-kala-120109",
-      "date": "2026-12-04T12:29:00+00:00",
-      "summary": "    Μία δυσάρεστη περιπέτεια βίωσε ο Ιμράν Λούζα τη βραδιά της αναμέτρησης του Παναθηναϊκού με τον Ολυμπιακό για το Superbet Κύπελλο Ελλάδας, στην οποία ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/44/7128591.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "c772c127092333c4065f9dd2",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Μιγκέλ Λαγιούν: «Κοιτούσα έξω από το παράθυρο ενός ξενοδοχείου και σκεφτόμουν, “γιατί να μην πηδήξω;”»",
-      "link": "https://www.gazzetta.gr/football/2592166/migkel-lagioyn-koitoysa-exo-apo-parathyro-enos-xenodoheioy-kai-skeftomoyn-giati-na",
-      "date": "2026-12-04T11:55:00+00:00",
-      "summary": "Ο Μιγκέλ Λαγιούν σε συνέντευξη που παραχώρησε μίλησε για τις αυτοκτονικές τάσεις που είχε και για το πώς έφτασε πολύ κοντά στον θάνατο μετά τη μεταγραφή του στη Σεβίλλη.",
-      "sources": [
-        "Gazzetta Football",
-        "Sport-FM Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/l.jpg?itok=mKZ2x8or",
-      "categories": [
-        "Ποδόσφαιρο"
-      ],
-      "id": "57a2a72154552d7b6714a2a6",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Πείραξε πολύ τους παίκτες του Παναθηναϊκού η ήττα στο ντέρμπι - Οι αντιδράσεις μετά το ματς",
-      "link": "https://www.athletiko.gr/peiraxe-poly-toys-paiktes-toy-panathinaikoy-i-itta-sto-ntermpi-oi-antidraseis-meta-to-mats-120073",
-      "date": "2026-12-04T11:39:00+00:00",
-      "summary": "    Ενα ντέρμπι «αιωνίων» δεν είναι ποτέ αδιάφορο. Εστω κι αν δεν κρίνει κάποιον τίτλο ή δεν έχει βαθμολογικό αντίκρισμα στο πρωτάθλημα. Μπορεί το «βαρύ» ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7189759.jpg?crop=2049,1152,0,89",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "30ea6844211026318077e593",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Μουντιάλ 2030: Το Μαρόκο θέλει ημιτελικό και τελικό",
-      "link": "https://www.gazzetta.gr/football/mundial/2592163/moyntial-2030-maroko-thelei-imiteliko-kai-teliko",
-      "date": "2026-12-04T11:16:57+00:00",
-      "summary": "Άνθρωποι της FIFA βρέθηκαν στο Μαρόκο προκειμένου να επισκεφτούν τα γήπεδα που προορίζονται για το Μουντιάλ του 2030, με τους Μαροκινούς να έχουν υψηλές βλέψεις.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/populous.jpg?itok=jjs-VNAD",
-      "categories": [
-        "Mundial",
-        "Μαρόκο",
-        "Ποδόσφαιρο"
-      ],
-      "id": "d76427c2abe8147b1f37b6ce",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Βρούτσης: «Αναγέννηση του Καυτανζογλείου με έργα 20 εκατ. ευρώ – Η πολιτεία θα στηρίξει απόλυτα τη Νέα Τούμπα»",
-      "link": "http://www.sport-fm.gr/article/5165352",
-      "date": "2026-12-04T11:08:36.433000+00:00",
-      "summary": "O Γιάννης Βρούτσης δεσμεύτηκε πως η κυβέρνηση θα στηρίξει τα έργα σε Καυτανζόγλειο και Ποσειδώνιο, αλλά και το πρότζεκτ της Νέας Τούμπας.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/04/123_130836.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "c12e672ad0c42f542b6b67a5",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
-    },
-    {
-      "title": "Η Μπαρτσελόνα πραγματοποίησε τη δεύτερη καλύτερη εκκίνηση στην ιστορία της La Liga - Ποια ομάδα κατέχει το ρεκόρ",
-      "link": "https://www.athletiko.gr/i-mpartselona-pragmatopoiise-ti-deyteri-kalyteri-ekkinisi-stin-istoria-tis-la-liga-poia-omada-katechei-to-rekor-120082",
-      "date": "2026-12-04T10:54:00+00:00",
-      "summary": "    Με... σπασμένα τα φρένα έχει ξεκινήσει (και) τη φετινή σεζόν η Μπαρτσελόνα. Η πρωταθλήτρια Ισπανίας είναι καταιγιστική στα πρώτα 15 παιχνίδια της La ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/imago1086680198h.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "c0fb0aae35cda6935f23f24a",
-      "selected_at": "2026-12-04T13:41:41.014012+00:00"
     }
   ],
   "v02_initialized": true,
