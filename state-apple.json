@@ -1,6 +1,190 @@
 {
   "selected": [
     {
+      "title": "ChatGPT and Claude could soon join Siri on HomeView",
+      "link": "https://www.cultofmac.com/news/chatgpt-claude-could-soon-join-siri-homeview",
+      "date": "2026-12-08T05:07:12+00:00",
+      "summary": "   \n Siri could soon get some much-needed help from rival AI chatbots on Apple’s smart display. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2026/10/Apple-HomeView-3.jpg",
+      "categories": [
+        "News",
+        "ChatGPT",
+        "Claude",
+        "HomeView",
+        "Siri AI"
+      ],
+      "id": "21cb147a1c2f3d0f001e82d5",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "WhatsApp testing new analytics tools for channel admins",
+      "link": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/",
+      "date": "2026-12-08T02:16:30+00:00",
+      "summary": "    WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how individual posts are performing. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "e5f7e4a05606dc25866be326",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+      "link": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
+      "date": "2026-12-08T01:41:02+00:00",
+      "summary": "      The New York Times   reports (via   Daring Fireball  ) that Lisa Jackson, Apple’s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street Foundation in April. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lisa-jackson.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "5868b7d32d09d6cdefd43135",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "Xbox announces Apple Account support for new account sign-ups",
+      "link": "https://9to5mac.com/2026/12/07/xbox-announces-apple-account-support-for-new-account-sign-ups/",
+      "date": "2026-12-08T00:55:57+00:00",
+      "summary": "    Xbox confirmed today that it is rolling out support for Apple and Google accounts, giving new users two additional ways to create an Xbox profile. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/xbox-signup.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "c6d26d4ae0545f99bb005934",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "Meta Brings Muse AI Agent to CarPlay",
+      "link": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+      "date": "2026-12-08T00:45:10+00:00",
+      "summary": "Meta today added  CarPlay  integration  to its Muse AI app , so Muse users can now talk to the AI agent using their in-car infotainment system.\n \n\n \n \n \nMuse conversations sync from the iPhone to the &zwnj;CarPlay&zwnj; interface, with support for starting a new conversation or continuing an existing one. Muse can answer questions hands-free, but i",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse-carplay.jpg",
+      "categories": [
+        "CarPlay",
+        "Meta"
+      ],
+      "id": "b67e8d078d1e66b410482cb5",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "Google Photos 2026 Recap Now Available With More Editing Options",
+      "link": "https://www.macrumors.com/2026/12/07/google-photos-2026-recap/",
+      "date": "2026-12-07T23:35:33+00:00",
+      "summary": "Google today announced that 2026 Google  Photos  recaps are now available, allowing Google users to relive their favorite moments of the year. \n \n\n \n \n \nRecaps are customized for each Google &zwnj;Photos&zwnj; user, complete with stats like total moments captured, selfie count, and the person featured in the most photos. Users who have Gemini featu",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/google-photos-recap.jpg",
+      "categories": [
+        "Google",
+        "Google Photos",
+        "Photos"
+      ],
+      "id": "eaa14a499f42c970c0e38a73",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+      "link": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+      "date": "2026-12-07T23:18:10+00:00",
+      "summary": "    In an email to users over the weekend, Anything confirmed that it is shutting down its AI-powered app builder and will discontinue its hosting services in January, recommending that users migrate their projects to rival platform Replit. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/anything-vibe-coding.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "7db6382f9cf659af2c3260fa",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+      "link": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
+      "date": "2026-12-07T23:03:59+00:00",
+      "summary": "     Listen to a recap of the top stories of the day from   9to5Mac  . 9to5Mac Daily is available   on iTunes and Apple’s Podcasts app  ,   Stitcher  ,   TuneIn  ,   Google Play  , or through our   dedicated RSS feed   for Overcast and other podcast players.  \n\n\n\n   Sponsored by Backblaze  : Backup you can rely on. Save 20% with code  9to5daily . \n",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "ff99d82c1e6c86e07ea457f6",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+      "link": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+      "date": "2026-12-07T22:36:36+00:00",
+      "summary": "    iOS 27.3 is  full of new features  for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience. \n\n\n\n For iPhone Duo users specifically, the update adds even more. Here’s everything iOS 27.3 adds for the iPhone Duo. \n\n\n\n \n\n\n\n    9to5Mac is supported by Sony  : Save over $100",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-05.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "331a13a1a26fcbddc0a79674",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "The New York Times is buying Letterboxd for $330 million",
+      "link": "https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/",
+      "date": "2026-12-07T22:32:16+00:00",
+      "summary": "     The New York Times  confirmed today that it has reached an agreement to acquire the popular film discovery and social networking platform Letterboxd. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/letterboxd-logo-v-neg-rgb-1000px.png?w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "ad62195961345a455b525991",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence",
+      "link": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
+      "date": "2026-12-07T22:26:06+00:00",
+      "summary": "The  iPadOS 27.3 release candidate  adds a new  Apple Pencil  feature that makes it easier to ask  Siri  about content on your screen.\n \n\n \n \n \nIn the &zwnj;Apple Pencil&zwnj; section of the Settings app under \"Double Tap,\" there's now a  Visual Intelligence  toggle. On by default after updating, the \"Enable Highlighting for &zwnj;Visual Intelligen",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2024/10/apple-pencil-pro-blue.jpeg",
+      "categories": [
+        "Apple Pencil",
+        "Visual Intelligence"
+      ],
+      "id": "f6a92b4c5d1051a52c125037",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
       "title": "New Hampshire reviews Apple Watch AI features over recording consent concerns",
       "link": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
       "date": "2026-12-07T22:01:50+00:00",
@@ -150,6 +334,46 @@
       ],
       "id": "aae49101e79506a1d4a78d1f",
       "selected_at": "2026-12-07T22:17:17.168802+00:00"
+    },
+    {
+      "title": "You call that (RED)?!? [Cult of Mac podcast 44]",
+      "link": "https://www.cultofmac.com/news/apple-red-products-cult-of-mac-podcast-44",
+      "date": "2026-12-07T19:30:59+00:00",
+      "summary": "   \n On this episode: Apple's new (RED) products, iPhone 18e rumors, iPhone Duo availability, Claude for Apple Watch, and Siri AI. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Apple-RED-products-Cult-of-Mac-podcast-44.jpg.webp",
+      "categories": [
+        "News",
+        "AirPods Max 2",
+        "Apple rumors",
+        "Apple Watch",
+        "Claude",
+        "Cult of Mac podcast",
+        "HomePod mini 2",
+        "iPhone 18e",
+        "Siri AI"
+      ],
+      "id": "ac74f19996d583f5d5874869",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
+      "title": "New Apple Managed Financing option lets lenders restrict iPhones over missed payments",
+      "link": "https://www.cultofmac.com/news/apple-managed-restricted-mode",
+      "date": "2026-12-07T19:09:38+00:00",
+      "summary": "   \n Apple Managed Financing lets customers pay for an iPhone in installments, but miss a payment and the lender could block access to apps. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Managed-Financing_Restricted-Mode_01.jpg.webp",
+      "categories": [
+        "News"
+      ],
+      "id": "d8d8904071878839b4e0e03b",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
     },
     {
       "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
@@ -543,6 +767,27 @@
       "selected_at": "2026-12-07T22:17:17.168802+00:00"
     },
     {
+      "title": "Today in Apple history: Apple’s massive glass staircase wows Manhattan",
+      "link": "https://www.cultofmac.com/apple-history/apple-store-west-14th-street-new-york",
+      "date": "2026-12-07T15:55:37+00:00",
+      "summary": "   \n On December 7, 2007, Apple opened a magisterial store on West 14th Street in New York City featuring a stunning, three-story glass staircase. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2025/12/Apple-Store-opens-on-West-14th-Street-in-New-York-City-on-December-7-2007.jpg",
+      "categories": [
+        "Apple history",
+        "Top Stories",
+        "Apple Store",
+        "Ron Johnson",
+        "TIAH: 2000s",
+        "Today in Apple history"
+      ],
+      "id": "9b1cc69a231fece73a9d6d88",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
       "title": "Apple Home Collection: Three More Accessories Now Available to Order",
       "link": "https://www.macrumors.com/2026/12/07/apple-home-collection-orders-expand/",
       "date": "2026-12-07T15:48:22+00:00",
@@ -665,6 +910,25 @@
       "selected_at": "2026-12-07T22:17:17.168802+00:00"
     },
     {
+      "title": "Put a brilliant chess coach on your iPhone, just $39.99 for life",
+      "link": "https://www.cultofmac.com/deals/rookion-chess-coach",
+      "date": "2026-12-07T14:30:55+00:00",
+      "summary": "   \n Pay $39.99 just once for Rookion’s AI chess coach starter plan and use your own games to figure out what went wrong and what to practice next. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Rookion-AI-chess-coach.jpg.webp",
+      "categories": [
+        "Deals",
+        "AI",
+        "chess",
+        "Cult of Mac Deals"
+      ],
+      "id": "ec04734ebae8e6c3b9e12637",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
       "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
       "link": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
       "date": "2026-12-07T14:28:41+00:00",
@@ -735,6 +999,24 @@
       "selected_at": "2026-12-07T22:17:17.168802+00:00"
     },
     {
+      "title": "Wow! AirPods Pro 3 drop to lowest price ever (just $149).",
+      "link": "https://www.cultofmac.com/deals/airpods-pro-deal",
+      "date": "2026-12-07T13:45:10+00:00",
+      "summary": "   \n Apple's high-end, noise-canceling earbuds already provide great value, and this AirPods Pro 3 deal makes them much, much more affordable. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2025/09/AirPods-Pro-3-on-Aluminum-e1781114900783.jpeg",
+      "categories": [
+        "Deals",
+        "AirPods Pro",
+        "Apple deals"
+      ],
+      "id": "673a848c27131b5a4db55fdd",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
       "title": "Apple has discussed creating an ‘App Store for AI agents,’ per new report",
       "link": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
       "date": "2026-12-07T13:28:40+00:00",
@@ -749,6 +1031,23 @@
       ],
       "id": "675f0a4e486e15d8839c62bf",
       "selected_at": "2026-12-07T22:17:17.168802+00:00"
+    },
+    {
+      "title": "The first AirPods 5 sale slashes the price all the way down to $89",
+      "link": "https://www.macworld.com/article/3306502/the-first-airpods-5-sale-slashes-the-price-all-the-way-down-to-99.html",
+      "date": "2026-12-07T11:56:37+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n\t\t \n\t\t\t \n\t\t\t\t \n\t\t\t\t\t\n\t\t\t\t\t  Get AirPods 5 for just $89 ($40 off)  \n\t\t\t\t\t\n\t\t\t\t \n\t\t\t\t  View Deal  \n\t\t\t \n\t\t \n\t\t \n\t\t(function () {\n\t\t\tdocument.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) {\n\t\t\t\tconst debug = document.location.host.search(/lndo.site|go-vip.net/) !== -1;\n\t\t\t\tconst t",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3306502-0-21671200-1796402626-AirPods-5-review-buds-in-case.jpg?quality=50&strip=all",
+      "categories": [
+        "Audio, Headphones",
+        "Audio, Headphones"
+      ],
+      "id": "74ddd9a4e13235510935d3ef",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
     },
     {
       "title": "Apple Weighs an App Store for AI Agents, But Is It Thinking Big Enough?",
@@ -803,6 +1102,25 @@
       "selected_at": "2026-12-07T22:17:17.168802+00:00"
     },
     {
+      "title": "Apple experiments with mushroom-based leather for iPhone cases",
+      "link": "https://www.cultofmac.com/news/apple-experiments-mushroom-based-leather-iphone-cases",
+      "date": "2026-12-07T08:17:28+00:00",
+      "summary": "   \n Apple is experimenting with a mushroom-based material that could give iPhone cases the feel of leather without bringing back animal hides. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2025/09/TechWoven-Detail.jpg",
+      "categories": [
+        "News",
+        "Apple rumors",
+        "FineWoven",
+        "iPhone cases"
+      ],
+      "id": "c37ae29397fb1f83a2443d4e",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
+    },
+    {
       "title": "Tired of Microsoft 365 bills? Office for Mac is $99.97 for life",
       "link": "https://www.macworld.com/article/3305183/tired-of-microsoft-365-bills-office-for-mac-is-99-97-for-life.html",
       "date": "2026-12-07T08:00:35+00:00",
@@ -818,6 +1136,25 @@
       ],
       "id": "ea44d36896d7c25c98e26cc1",
       "selected_at": "2026-12-07T08:47:43.509733+00:00"
+    },
+    {
+      "title": "Apple’s next App Store could put AI agents on your iPhone",
+      "link": "https://www.cultofmac.com/news/apple-next-app-store-could-put-ai-agents-iphone",
+      "date": "2026-12-07T04:32:54+00:00",
+      "summary": "   \n Apple is reportedly exploring an App Store for AI agents as it looks to expand what AI can do on the iPhone. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
+      "sources": [
+        "Cult of Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://www.cultofmac.com/wp-content/uploads/2025/12/App-Store.jpg",
+      "categories": [
+        "News",
+        "AI",
+        "AI assistants",
+        "App Store"
+      ],
+      "id": "cf0e38cb53de1d80f07550c3",
+      "selected_at": "2026-12-08T07:47:14.593174+00:00"
     },
     {
       "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
@@ -1301,87 +1638,6 @@
       ],
       "id": "cd8033c0e9ba4ca007d712de",
       "selected_at": "2026-12-05T12:00:16.293031+00:00"
-    },
-    {
-      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
-      "link": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
-      "date": "2026-12-05T01:29:02+00:00",
-      "summary": "    Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “ Margo’s Got Money Troubles ,” “ Shrinking ,” and “ Widow’s Bay ” accounting for 10 of its 15 nods. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "a76afdb096e927de43f9a920",
-      "selected_at": "2026-12-05T03:07:36.771303+00:00"
-    },
-    {
-      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
-      "link": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
-      "date": "2026-12-05T01:26:27+00:00",
-      "summary": "    Siri AI finally arrives on HomePod mini 2, and  it’s a big upgrade . This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay and Spotify Wrapped results, and look at Apple’s new Product RED lineup. Plus: the upc",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "b41ff5ad80bef6d6a1089d51",
-      "selected_at": "2026-12-05T03:07:36.771303+00:00"
-    },
-    {
-      "title": "15 More iPhone Duo Apps Worth Trying",
-      "link": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
-      "date": "2026-12-04T23:20:06+00:00",
-      "summary": "Apple says more than 400,000 apps  are now optimized  for the  iPhone Duo , and there are clever new experiences coming out regularly. We're still  waiting on many existing apps  to add support, but in the meantime, there's plenty new to try.\n \n\n \n \n \nWe've rounded up some more interesting &zwnj;iPhone Duo&zwnj; apps that either didn't make it onto",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
-      "categories": [
-        "Featured",
-        "iPhone Duo"
-      ],
-      "id": "93fa54e5a4721fb93e6b3e0d",
-      "selected_at": "2026-12-05T03:07:36.771303+00:00"
-    },
-    {
-      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
-      "link": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
-      "date": "2026-12-04T22:58:39+00:00",
-      "summary": "     Listen to a recap of the top stories of the day from   9to5Mac  . 9to5Mac Daily is available   on iTunes and Apple’s Podcasts app  ,   Stitcher  ,   TuneIn  ,   Google Play  , or through our   dedicated RSS feed   for Overcast and other podcast players.  \n\n\n\n   Sponsored by Backblaze  : Backup you can rely on. Save 20% with code  9to5daily . \n",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "cc4a9af3526a4c1e01c58ff7",
-      "selected_at": "2026-12-05T03:07:36.771303+00:00"
-    },
-    {
-      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
-      "link": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
-      "date": "2026-12-04T22:54:59+00:00",
-      "summary": "    Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/m6-mac-mini-lifestyle.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "556f63abff4ca6bb287a7ff2",
-      "selected_at": "2026-12-05T03:07:36.771303+00:00"
     }
   ],
   "v02_initialized": true,
