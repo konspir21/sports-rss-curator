@@ -1,6 +1,119 @@
 {
   "selected": [
     {
+      "title": "ΠΑΟΚ-Παναθηναϊκός: Οι προβλέψεις του Football Meets Data για την νίκη στο ντέρμπι",
+      "link": "https://www.gazzetta.gr/football/superleague/2594777/paok-panathinaikos-oi-problepseis-toy-football-meets-data-gia-tin-niki",
+      "date": "2026-12-13T10:02:49+00:00",
+      "summary": "Το Football Meets Data έκανε προβλέψεις για το αποτέλεσμα του σημερινού ντέρμπι ανάμεσα στον ΠΑΟΚ και τον Παναθηναϊκό.",
+      "sources": [
+        "Gazzetta Football",
+        "Athletiko"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_intime_3.jpg?itok=KIz4cQ59",
+      "categories": [
+        "Superleague",
+        "ΠΑΟΚ",
+        "Παναθηναϊκός",
+        "Ποδόσφαιρο"
+      ],
+      "id": "fecf593fefbbe8449822fcde",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
+      "title": "Λίσι: «Πλησιάζει πολύ σε τελικό το ντέρμπι με τον Παναθηναϊκό - Ο ΠΑΟΚ έχει αλλάξει πολύ»",
+      "link": "https://www.athletiko.gr/lisi-plisiazei-poly-se-teliko-to-ntermpi-me-ton-panathinaiko-o-paok-echei-allaxei-poly-122112",
+      "date": "2026-12-13T09:00:00+00:00",
+      "summary": "    Ενα εντελώς διαφορετικό ντέρμπι σε σχέση με αυτό του πρώτου γύρου στο ΟΑΚΑ θα είναι αυτό μεταξύ του ΠΑΟΚ και του Παναθηναϊκού την Κυριακή (13/12) στην... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/7176900.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "7fdfeeffd6f1deccd9b49f6a",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
+      "title": "Πώς διαχειρίζεται η ΑΕΚ τη μετάβαση από την Ευρώπη στο πρωτάθλημα - Το απόλυτο στη Νέα Φιλαδέλφεια",
+      "link": "https://www.athletiko.gr/pos-diacheirizetai-i-aek-ti-metavasi-apo-tin-eyropi-sto-protathlima-to-apolyto-sti-nea-filadelfeia-121948",
+      "date": "2026-12-13T07:48:00+00:00",
+      "summary": "    Μετά το εντυπωσιακό 3-3 με τη Γαλατασαράι για την έκτη αγωνιστική της League Phase του Champions League, η ΑΕΚ στρέφει εκ νέου την προσοχή της στο ... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/5472675.jpg?crop=2048,1152,0,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "03f6ae87d194cf4e7f451e09",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
+      "title": "Λίσι: «Πλησιάζει σε σημασία έναν τελικό το ντέρμπι με Παναθηναϊκό-Να δείξουμε την πρόοδο του ΠΑΟΚ»",
+      "link": "http://www.sport-fm.gr/article/5167253",
+      "date": "2026-12-13T07:45:00+00:00",
+      "summary": "Τι δήλωσε ο Αλέσιο Λίσι στο Novasports για το ντέρμπι του ΠΑΟΚ με τον Παναθηναϊκό.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/13/7194995_094452.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "abd7d94dc4f6111bf700064f",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
+      "title": "Σπουδαία διάκριση για Γιόβιτς: Δεύτερος κορυφαίος Σέρβος ποδοσφαιριστής του 2026 στην ψηφοφορία της «Mozzart Sport»",
+      "link": "https://www.athletiko.gr/spoydaia-diakrisi-gia-giovits-deyteros-koryfaios-servos-podosfairistis-toy-2026-stin-psifoforia-tis-mozzart-sport-122096",
+      "date": "2026-12-13T06:54:00+00:00",
+      "summary": "    Μία ακόμη σημαντική αναγνώριση για τον Λούκα Γιόβιτς, ο οποίος εξαργυρώνει τις εξαιρετικές εμφανίσεις του με τη φανέλα της ΑΕΚ, βλέποντας τις μετοχές ... ",
+      "sources": [
+        "Sport-FM Football",
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5476975.jpg?crop=2048,1152,2,0",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "fa159701186474791ad93f20",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
+      "title": "Ατρόμητος-Ολυμπιακός: Με στόχο το «διπλό» στο Περιστέρι πριν από το ντέρμπι της Τούμπας!",
+      "link": "http://www.sport-fm.gr/article/5167205",
+      "date": "2026-12-13T06:25:00+00:00",
+      "summary": "Ο Ολυμπιακός δοκιμάζεται στην έδρα του Ατρομήτου (17:00), θέλοντας να επιστρέψει στις νίκες και να παραμείνει σε απόσταση βολής από την κορυφή της Stoiximan Super League.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/13/7189622_081942.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "7795ac629bf34505e2543162",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
+      "title": "Η δύσκολη εξίσωση στον Ολυμπιακό για την εξάδα των ξένων στο ντέρμπι με τον ΠΑΟΚ",
+      "link": "https://www.athletiko.gr/i-dyskoli-exisosi-ston-olympiako-gia-tin-exada-ton-xenon-sto-ntermpi-me-ton-paok-122036",
+      "date": "2026-12-13T06:15:00+00:00",
+      "summary": "    Ο Ολυμπιακός λίγες ώρες μετά την ήττα στο ΟΑΚΑ από τον Παναθηναϊκό για τη Euroleague ετοιμάζεται για το δεύτερο εγχώριο ντέρμπι της σεζόν αυτή τη φορά... ",
+      "sources": [
+        "Athletiko"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7180550.jpg?crop=2048,1152,1,53",
+      "categories": [
+        "athletiko"
+      ],
+      "id": "e071be407232046c58f1f72f",
+      "selected_at": "2026-12-13T10:48:06.507541+00:00"
+    },
+    {
       "title": "Λίσι: «Ο κόσμος μας θα είναι το κλειδί απέναντι στον Παναθηναϊκό, θέλουμε την Τούμπα στην καλύτερη εκδοχή της»",
       "link": "http://www.sport-fm.gr/article/5167186",
       "date": "2026-12-12T22:40:23.857000+00:00",
@@ -2063,150 +2176,6 @@
       ],
       "id": "a0a4da38e3117f156505227a",
       "selected_at": "2026-12-11T00:45:23.998368+00:00"
-    },
-    {
-      "title": "Οι 11 βαθμοί εξασφαλίζουν πρόκριση στα νοκ άουτ στο Champions League – Τι σημαίνει αυτό για την ΑΕΚ",
-      "link": "https://www.athletiko.gr/oi-11-vathmoi-exasfalizoyn-prokrisi-sta-nok-aoyt-sto-champions-league-ti-simainei-ayto-gia-tin-aek-121434",
-      "date": "2026-12-10T07:28:00+00:00",
-      "summary": "    Με εννέα αναμετρήσεις ολοκληρώθηκε την Τετάρτη (09/12) η 6η αγωνιστική της League Phase του&nbsp;Champions League. Μετά&nbsp;από τα αποτελέσματα η ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/7197896.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "3e21dcf9d015c6863b969f98",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "Οι οκτώ ομάδες της Division II που διεκδικούν τα δύο εισιτήρια για το Super Final του World Cup στην Αθήνα",
-      "link": "https://www.athletiko.gr/oi-okto-omades-tis-division-ii-poy-diekdikoyn-ta-dyo-eisitiria-gia-to-super-final-toy-world-cup-stin-athina-121431",
-      "date": "2026-12-10T07:11:00+00:00",
-      "summary": "    Ολοκληρώθηκε η φάση των ομίλων της Division II του World Cup&nbsp;πόλο γυναικών και διαμορφώθηκε το ταμπλό των προημιτελικών, με οκτώ από τις 13 ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/936446913-1157547680256213-1553254257856621238-n.jpg?crop=1425,802,0,51",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "99473a9b5f7154e03515fe53",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "ΑΕΚ: Πώς προκρίνεται στην 24άδα του Champions League",
-      "link": "https://www.gazzetta.gr/football/champions-league/2593883/aek-pos-prokrinetai-stin-24ada-toy-champions-league",
-      "date": "2026-12-10T07:05:00+00:00",
-      "summary": "Διαβάστε στο Gazzetta τι ακριβώς χρειάζεται η ΑΕΚ στο φινάλε της League Phase του Champions League για να συνεχίσει στον θεσμό.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/aek_5.jpg?itok=MdYKjDA9",
-      "categories": [
-        "Champions League",
-        "ΑΕΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "df12830af47c2cc190443db1",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "ΑΕΚ: Ο Νίκολιτς παίρνει το απόλυτο από τον Γκατσίνοβιτς στην Ευρώπη",
-      "link": "https://www.gazzetta.gr/football/champions-league/2593823/aek-o-nikolits-pairnei-apolyto-apo-ton-gkatsinobits-stin-eyropi",
-      "date": "2026-12-10T06:45:04+00:00",
-      "summary": "Όπως επιβεβαιώνουν και οι αριθμοί στο Wyscout, ο Μιγιάτ Γκατσίνοβιτς ανταποκρίνεται εξαιρετικά στον ελεύθερο ρόλο που υπηρετεί στα πλάνα του Μάρκο Νίκολιτς στο Champions League.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/gacinovic_1.jpg?itok=XZYMfXPI",
-      "categories": [
-        "Champions League",
-        "ΑΕΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "b277c420603950d6327bc124",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "Μπενφίκα-ΟΦΗ: Με στόχο την απόλυτη υπέρβαση μέσα στο Ντα Λουζ",
-      "link": "http://www.sport-fm.gr/article/5166446",
-      "date": "2026-12-10T06:15:00+00:00",
-      "summary": "Η Μπενφίκα θα φιλοξενήσει τον ΟΦΗ στο Ντα Λουζ για την 6η αγωνιστική της League Phase του Europa League, με τους Κρητικούς να ψάχνουν ένα ιστορικό αποτέλεσμα.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/10/7199168_075625.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "9d453ab28ccb935766e33f5e",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "Μεγάλη διάκριση για τον Ζίνι: Υποψήφιος για MVP της αγωνιστικής του Champions League",
-      "link": "https://www.athletiko.gr/megali-diakrisi-gia-ton-zini-ypopsifios-gia-mvp-tis-agonistikis-toy-champions-league-121420",
-      "date": "2026-12-10T06:08:00+00:00",
-      "summary": "    Ο Ζίνι αποτέλεσε τον μεγάλο πρωταγωνιστή της ΑΕΚ στη συναρπαστική αναμέτρηση με τη Γαλατασαράι (3-3) στη Νέα Φιλαδέλφεια, ερχόμενος από τον πάγκο για ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/5488427.jpg?crop=2048,1152,0,195",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "6f99bd753af52d7212212c3b",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "Στο ΟΑΚΑ για το Παναθηναϊκός - Ολυμπιακός ο Γιόακιμ Νόα: Το... έργο του για λογαριασμό της EuroLeague",
-      "link": "https://www.athletiko.gr/sto-oaka-gia-to-panathinaikos-olympiakos-o-gioakim-noa-to-ergo-toy-gia-logariasmo-tis-euroleague-121372",
-      "date": "2026-12-10T06:04:00+00:00",
-      "summary": "    Όλη η Ευρώπη κινείται σε ρυθμούς... ελληνικού ντέρμπι, με το πρόγραμμα της 16ης αγωνιστικής της EuroLeague να κορυφώνεται στο glass floor του ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/48/imago1070249652h.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "eb1047b6094e08c41a67ca55",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "Πού θα δείτε το Τσέλιε - Ολυμπιακός για το Europa League",
-      "link": "https://www.athletiko.gr/poy-tha-deite-to-tselie-olympiakos-gia-to-europa-league-121355",
-      "date": "2026-12-10T05:06:00+00:00",
-      "summary": "    Το πλασάρισμα στην 8άδα της League Phase του Europa League είναι ο μεγάλος στόχος του Ολυμπιακού. Για να γίνει αυτό, βέβαια, θα πρέπει οι ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/47/7181204.jpg",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "0e7069a81265d8ef3769bf96",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
-    },
-    {
-      "title": "Παγκόσμιο Κύπελλο Συλλόγων 2029: Οι 12 θέσεις της Ευρώπης και οι ελληνικές ομάδες",
-      "link": "http://www.sport-fm.gr/article/5166536",
-      "date": "2026-12-10T04:37:00+00:00",
-      "summary": "Η ευρωπαϊκή μάχη για το Παγκόσμιο Κύπελλο Συλλόγων 2029 συνεχίζεται. Η κατάταξη μετά τα τελευταία παιχνίδια του Champions League και οι θέσεις Ολυμπιακού και ΑΕΚ.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/10/6927411_064626.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "f69d8368e7cad0c15d584974",
-      "selected_at": "2026-12-10T07:46:22.801930+00:00"
     }
   ],
   "v02_initialized": true,
