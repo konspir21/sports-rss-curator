@@ -1,6 +1,251 @@
 {
   "selected": [
     {
+      "title": "9to5Mac Overtime 094: A proof of concept",
+      "link": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
+      "date": "2026-12-13T21:41:36+00:00",
+      "summary": "    Online shopping used to scare people. Will handing tasks to AI agents feel normal soon too? We talk about where we draw the line with bookings, email, and money. Plus, the iPhone Duo is finally easy to find in stores, and we ask whether anyone really needs a HomeView. \n\n\n\n \n   Sponsored by Memoket  : Memoket Gem is an AI wearable that slots bes",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-094.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "ee6123559d63f5ce5508e019",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "I gave back my iPhone Duo. I already miss it",
+      "link": "https://www.macworld.com/article/3305119/i-gave-back-my-iphone-duo-i-already-miss-it.html",
+      "date": "2026-12-13T21:18:25+00:00",
+      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n I didn’t think I’d get my hands on an iPhone Duo this year. My colleague Jason was lined up to write the review for Macworld (he  did a fantastic job , of course), and the $1,999 price tag put it wildly out of reach for a personal purchase. It looked like I’d have to wait a year to try out the new design",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/10/3268522-0-08868300-1792846564-Apple-iPhone-Duo-MacWorld-24.jpg?quality=50&strip=all",
+      "categories": [
+        "iPhone, Mobile, Smartphones",
+        "iPhone, Mobile, Smartphones"
+      ],
+      "id": "c1f6a67fd4de6606ed4e267d",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Grab the gorgeous (RED) AirPods Max 2 for $120 off",
+      "link": "https://www.macworld.com/article/3311625/grab-the-gorgeous-red-airpods-max-2-for-120-off.html",
+      "date": "2026-12-13T21:06:05+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n\t\t \n\t\t\t \n\t\t\t\t \n\t\t\t\t\t\n\t\t\t\t\t  Apple AirPods Max 2  \n\t\t\t\t\t\n\t\t\t\t \n\t\t\t\t  View Deal  \n\t\t\t \n\t\t \n\t\t \n\t\t(function () {\n\t\t\tdocument.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) {\n\t\t\t\tconst debug = document.location.host.search(/lndo.site|go-vip.net/) !== -1;\n\t\t\t\tconst text = this.closes",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/11/3302052-0-40838600-1796060800-product-red-homepod-mini-airpods-max.jpg?quality=50&strip=all",
+      "categories": [
+        "Audio, Headphones",
+        "Audio, Headphones"
+      ],
+      "id": "ee7f2a1767b1474a6c993e1d",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Missed Beats 360 on Black Friday? The $100 Discount Is Back",
+      "link": "https://www.macrumors.com/2026/12/13/beats-360-black-friday-back/",
+      "date": "2026-12-13T17:01:00+00:00",
+      "summary": " Amazon  and  Best Buy  today have brought back a major discount on the new Beats 360 headphones, now available for   &#36;249.95   in multiple color options, down from &#36;349.99. Both retailers are offering delivery in time for Christmas.\n \n\n \n   Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/beats-360-red.jpeg",
+      "categories": [
+        "Deals",
+        "Featured"
+      ],
+      "id": "5efb7f4de1b4fabe55b8f01b",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179",
+      "link": "https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179/",
+      "date": "2026-12-13T16:55:00+00:00",
+      "summary": "All-time low prices on the Apple Watch SE 3 lineup have returned today, starting at just   &#36;179.00   for the 40mm GPS Apple Watch SE 3. These are a match of the Black Friday lows that we haven't seen in a few weeks, and it could be your last chance to get the cheapest Apple Watch in time for Christmas.\n \n\n \n   Note: MacRumors is an affiliate pa",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-se-3-red.jpeg",
+      "categories": [
+        "Deals",
+        "Featured"
+      ],
+      "id": "f955f5a42e68fa0fb055828d",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Apple Aims to Release These New Macs Next Year",
+      "link": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
+      "date": "2026-12-13T16:50:07+00:00",
+      "summary": "Apple plans to release new MacBook Neo, MacBook Air, and MacBook Pro models next year, according to the latest word  from  Bloomberg 's Mark Gurman .\n \n\n \n \n \nHere is what is expected for these Macs: \n \n  MacBook Neo:  A19 Pro chip, 12GB of RAM, and potentially new color options. \n \n  MacBook Air:  M6 chip. \n \n  MacBook Pro:  An updated 14-inch Mac",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/10/MacBook-Pro-PROLED-Touch-1.jpg",
+      "categories": [
+        "MacBook Neo",
+        "MacBook Pro",
+        "MacBook Air",
+        "Mark Gurman"
+      ],
+      "id": "24b74f3f3e6368a0d05fab62",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Apple Reportedly Plans to Release These New Products by March",
+      "link": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/",
+      "date": "2026-12-13T16:24:49+00:00",
+      "summary": "  Bloomberg 's Mark Gurman  today reiterated that Apple plans to unveil an iPhone 18e, iPhone 18, updated entry-level iPad, and new MacBook Neo and MacBook Air models \"by March\" next year. He said none will be \"particularly significant upgrades.\"\n \n\n \n \n \nHere is what is rumored for these devices: \n \n  iPhone 18e:  A20 chip, 9GB of RAM, and longer ",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/06/MacBook-Neo-on-Yellow-Feature.jpg",
+      "categories": [
+        "iPad (low cost)",
+        "iPhone 18",
+        "MacBook Neo",
+        "MacBook Air",
+        "Mark Gurman"
+      ],
+      "id": "9801a1dfcbfa16c182e1b19b",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
+      "link": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/",
+      "date": "2026-12-13T16:20:00+00:00",
+      "summary": " Next year's iPhone 20 Pro and iPhone 20 Pro Max will represent \"major overhauls\" of the iPhone 18 Pro and iPhone 18 Pro Max,  according to  Bloomberg 's Mark Gurman . He once again reported that the devices will feature \"nearly invisible bezels and glass that curves around all four edges of the devices.\" He did not confirm or deny the rumor that A",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-18-Pro-Pre-Orders-Feature-Sans-Text.jpg",
+      "categories": [
+        "No Linkback",
+        "20th-Anniversary iPhone",
+        "Mark Gurman"
+      ],
+      "id": "a813922d6aa22e036e1aba58",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Two New Apple Pencils Expected Alongside Three New iPads Next Year",
+      "link": "https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/",
+      "date": "2026-12-13T16:11:00+00:00",
+      "summary": "Two new Apple Pencil models will be released alongside  new iPad, iPad Air, and iPad Pro models in the first half of 2027 , according to   Bloomberg 's Mark Gurman .\n \n\n \n \n \nSpecifically, he said new versions of the lower-end  Apple Pencil with a USB-C port  and the  higher-end Apple Pencil Pro  are in the works.\n \n\n \nBack in July, Gurman  reporte",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2023/10/Apple-Pencil-USB-C-sliding-cap-feature.jpg",
+      "categories": [
+        "Apple Pencil",
+        "Mark Gurman"
+      ],
+      "id": "1a23558be506bbf5c4ce5227",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
+      "link": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/",
+      "date": "2026-12-13T15:54:14+00:00",
+      "summary": " Bloomberg 's Mark Gurman today said to expect \"major changes\" to the Apple Watch on both the hardware and software fronts next year.\n \n\n \n \n \nIn his   Power On  newsletter , Gurman wrote that Apple is preparing to \"shake up\" the Apple Watch experience, with \"full redesigns\" possible for the Apple Watch Series 13, Apple Watch Ultra 5, and Apple Wat",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/09/apple-watch-series-12.jpg",
+      "categories": [
+        "Apple Watch",
+        "Apple Watch SE",
+        "Apple Watch Ultra",
+        "Featured",
+        "watchOS",
+        "Mark Gurman"
+      ],
+      "id": "502e230458a5ce4566338d4c",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "link": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+      "date": "2026-12-13T15:26:17+00:00",
+      "summary": " In his   Power On  newsletter today ,  Bloomberg 's Mark Gurman said Apple is working on a \"multitasking rethink\" for iOS 28 next year, but he did not provide any specific details. He said Apple is thinking about how it can \"redesign its multitasking system\" for iPhone models with larger screens, such as the iPhone Duo and next year's rumored iPho",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-App-Switcher-Gradient.jpg",
+      "categories": [
+        "No Linkback",
+        "iOS 28",
+        "Mark Gurman"
+      ],
+      "id": "2565e569ad0fb81cd64eff46",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "iOS 28 could revamp iPhone multitasking, per report",
+      "link": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+      "date": "2026-12-13T15:25:00+00:00",
+      "summary": "    As Apple ramps up work  on iOS 28 , the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year. \n\n\n\n \n\n\n\n   9to5Mac is supported by Sony  : Score Sony’s latest Bravia 6 OLED TVs at  up to $1,600 off . They ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-split-view-reminders.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "c607bb4fbbda118cd9c699a9",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+      "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "date": "2026-12-13T15:24:39+00:00",
+      "summary": "    Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new  thinner design language  we have today. The other Apple Watches in the lineup, the SE and Ultra, have gone quite some time with no redesign.  \n\n\n\n According to the  Power On newsletter , all three of those might undergo some sort of redesign next ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-series-12-band-lineup.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "da48878374f7242b68c2a4ef",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
+      "title": "Twelve South 2026 holiday deals up to 60% off: Airfly Drive CarPlay adapter, MagSafe chargers, more",
+      "link": "https://9to5mac.com/2026/12/13/twelve-south-holiday-deals-carplay-adapter-magsafe-chargers/",
+      "date": "2026-12-13T12:58:00+00:00",
+      "summary": "    Twelve South has been, and remains, among our favorite Apple gear accessory makers. And now, with its  2026 holiday sale officially going live today , we are catching some notable discounts across its lineup of add-ons, from a return all-time low on its super popular new  Airfly Drive wireless CarPlay adapter  at   $32   and its Airfly wireless",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Twelve-South-holiday-deals.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "e95f446dc28eabbe73986fba",
+      "selected_at": "2026-12-14T02:15:44.103133+00:00"
+    },
+    {
       "title": "Clear the clutter off a new iPhone with Cleaner Kit, now $19.97 for life",
       "link": "https://www.macworld.com/article/3309212/clear-the-clutter-off-a-new-iphone-with-cleaner-kit-now-19-97-for-life.html",
       "date": "2026-12-13T08:01:04+00:00",
@@ -1082,905 +1327,6 @@
       ],
       "id": "5a984d89e0fe36a7573df9db",
       "selected_at": "2026-12-12T07:56:37.077183+00:00"
-    },
-    {
-      "title": "Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV",
-      "link": "https://9to5mac.com/2026/12/10/four-part-docuseries-timberlake-premieres-on-apple-tv/",
-      "date": "2026-12-11T02:00:31+00:00",
-      "summary": "    Apple TV subscribers can now stream the first two episodes of “ TIMBERLAKE ,” a four-part documentary by Fisher Stevens ( Succession ) that explores Justin Timberlake’s rise to stardom and the challenges that came with it. Watch the trailer below. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/timberlake-key-art.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "800fdd5e28e84d9f392ec9ae",
-      "selected_at": "2026-12-11T15:52:07.215256+00:00"
-    },
-    {
-      "title": "Grok Bot lands on Apple Watch",
-      "link": "https://www.cultofmac.com/news/grok-bot-apple-watch-app",
-      "date": "2026-12-11T01:51:38+00:00",
-      "summary": "   \n Developer SpaceXSI releases a Grok Bot Apple Watch app, the latest in a string of always-ready AI agents that now work from your wrist. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Grok-Bot-Apple-Watch-app.jpg.webp",
-      "categories": [
-        "News",
-        "AI",
-        "Apple Watch",
-        "Apple Watch apps",
-        "Siri AI"
-      ],
-      "id": "cb220bff79080c5bfa4ff9d0",
-      "selected_at": "2026-12-12T07:56:37.077183+00:00"
-    },
-    {
-      "title": "HomeView 27.3 adds support for new languages and regional variants",
-      "link": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-support-for-new-languages-and-regional-variants/",
-      "date": "2026-12-11T01:26:52+00:00",
-      "summary": "    Though Apple didn’t highlight it in the release notes, today’s  HomeView Software 27.3 update  brings support for Brazilian Portuguese, Japanese, Korean, and more. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/Apple-HomeView-lineup-261013.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "dbefb0409e5fb77cebb8b4e9",
-      "selected_at": "2026-12-11T15:52:07.215256+00:00"
-    },
-    {
-      "title": "You’ll soon be vibe coding too, whether you know it or not",
-      "link": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/",
-      "date": "2026-12-10T23:59:31+00:00",
-      "summary": "    While many vocal critics of vibe coding can’t seem to get past the uninformed “ew, AI slop!” criticism, it is increasingly clear that even they will benefit from it as the underlying process of AI-assisted development becomes further abstracted away. \n\n\n\n \n\n\n\n    9to5Mac is brought to you by Memoket :  Memoket Gem is a 0.4 oz AI wearable that s",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-developer-11.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "2ad5a659e2c5ab083407d64f",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "HomeView 27.3 adds fresh evidence of a major security feature",
-      "link": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/",
-      "date": "2026-12-10T23:50:57+00:00",
-      "summary": "    Prolific leaker  pdfu  notes that with HomeView Software 27.3, released earlier today, Apple has continued to lay the groundwork for the device to double as a HomeKit security camera. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "3b5f74cbb0c70d6120d34167",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple Releases Safari Technology Preview 258 With Bug Fixes and Performance Improvements",
-      "link": "https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/",
-      "date": "2026-12-10T23:41:05+00:00",
-      "summary": "Apple today  released a new update  for  Safari Technology Preview , the experimental browser that was  first introduced  in March 2016. Apple designed &zwnj;Safari Technology Preview&zwnj; to allow users to test features that are planned for future release versions of the Safari browser.\n \n\n \n \n \n&zwnj;Safari Technology Preview&zwnj; 258 includes ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
-      "categories": [
-        "Blurb",
-        "Safari Technology Preview"
-      ],
-      "id": "44e6f386f9748341488ce3bc",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "New Apple TV holiday video is packed with Easter eggs from 30 shows and movies",
-      "link": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/",
-      "date": "2026-12-10T22:58:55+00:00",
-      "summary": "    Apple TV’s YouTube channel published a lovely holiday video today that takes viewers on a tour of a handcrafted miniature winter village filled with nods to some of its most popular series and films. Watch it below. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-miniature.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "f6daac75f06a2dfdc5e80f61",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
-      "link": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
-      "date": "2026-12-10T22:26:50+00:00",
-      "summary": "    YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-premium-app-icon-1.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "a3b0393062f91f3e1729ba2d",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
-      "link": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
-      "date": "2026-12-10T22:20:48+00:00",
-      "summary": "    As a frequent iPhone Mirroring user who’s not quite ready to stomach the hardware trade-offs of the  iPhone Duo  (nor its nearly $3,900 starting price tag in Brazil), I’d love for Apple to bring one particular aspect of the foldable iPhone experience to the Mac. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iphone-mirroring-macOS-27.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "5ca5b26d49729a3a6a176984",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple Commissions Miniature Winter Village Inspired by Apple TV Shows",
-      "link": "https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/",
-      "date": "2026-12-10T22:02:52+00:00",
-      "summary": "Apple  recently commissioned   David Miniatures Studios  to build a tiny winter village featuring details from 30  Apple TV  shows and movies. The diorama was shown off at Apple The Grove in Los Angeles last weekend, and now you can get a close-up look in a new video.\n \n\n \n    \n \nApple's mini village has elements from Widow's Bay, including some of",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-mini-winter-village-5.jpg",
-      "categories": [
-        "Apple",
-        "Rumors",
-        "Mac",
-        "iOS",
-        "iPhone",
-        "iPad"
-      ],
-      "id": "5b43be5eeb193f3325d31eea",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Discord Rolling Out Rebuilt App With Faster Performance",
-      "link": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/",
-      "date": "2026-12-10T21:44:52+00:00",
-      "summary": " Discord today  announced  the early-access launch of Project Phoenix, a rebuilt version of its app that promises faster performance and reduced memory usage. The overhaul uses the Rust programming language, replacing Electron on the Mac and React Native on the iPhone.\n \n\n \nPhoenix will become available to Discord Nitro subscribers over the next fe",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/discord-phoenix.jpg",
-      "categories": [
-        "No Linkback",
-        "Discord"
-      ],
-      "id": "5e95bb7928af980b999724aa",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Bitrig gives you another reason to team up with a Mac mini",
-      "link": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
-      "date": "2026-12-10T21:37:35+00:00",
-      "summary": "    Bitrig, the AI app development tool from co-creators of SwiftUI, is  bringing Bitrig Remote to the Mac , giving the  Mac mini  more work to do. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bTA5dy56ybcJeQNWn9C9MBmZ4Q.jpg.avif?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "4a3027786c111c08b442346c",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
-      "link": "https://9to5mac.com/2026/12/10/happy-hour-620/",
-      "date": "2026-12-10T21:33:20+00:00",
-      "summary": "    Benjamin and Chance talk about the latest round of 27.3 betas, including the latest policy decisions for the app activity indicators on macOS, and how it is still an over-reach. Also, the HomeView might be getting a new Soundscapes app, Mark Gurman questions whether iOS is ready for the AI era, and Apple is reportedly developing a new fake leat",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "9e5d5bb7fbe05dcdb7d0fabf",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "iPhone Duo Hits 1 Million Folds and Still Works",
-      "link": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",
-      "date": "2026-12-10T21:16:53+00:00",
-      "summary": "For over a month,  CNET  has been stress-testing the  iPhone Duo 's hinge on a livestream using a machine that folds it over and over again. Today, the &zwnj;iPhone Duo&zwnj;  surpassed a million folds .\n \n\n \n    \n \nWhen starting the test,  CNET  said it would continue until the &zwnj;iPhone Duo&zwnj;'s display failed, which hasn't happened yet. Ar",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/t/3gVkkZa6iu4DUibOwH7QU2RtMac=/2500x/article-new/2026/11/iphone-duo-cyber-monday.jpeg",
-      "categories": [
-        "iPhone Duo"
-      ],
-      "id": "4087225f9c0c4e3313e5bb38",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
-      "link": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/",
-      "date": "2026-12-10T21:01:41+00:00",
-      "summary": "    Three days after its  EU rollout , Meta’s Muse has climbed to the top of the App Store’s free iPhone apps chart in all 27 member states. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "d2d4ee34dacd8abd105f00fc",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
-      "link": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
-      "date": "2026-12-10T21:01:33+00:00",
-      "summary": "    Apple Watch has picked up another AI app. Grok Bot is now available on Apple Watch ( currently on sale from  $199), bringing voice calls with your bot to your wrist. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "1a208fa07fcc2b405d4e8224",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup",
-      "link": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
-      "date": "2026-12-10T20:49:22+00:00",
-      "summary": "    Earlier today, a  very surprising report  claimed that Apple is developing four new ‘iPhone 20 Pro’ models for iPhone’s 20th anniversary next year. Here’s why that raises a big question about Apple’s broader lineup. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "f34e16c637f1a4a5699ef348",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple releases first major HomeView update with new apps, features",
-      "link": "https://www.macworld.com/article/3310906/apple-releases-first-major-homeview-update-with-new-apps-features.html",
-      "date": "2026-12-10T19:16:52+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n Apple’s HomeView has had a rough launch, with a series of technical problems and seemingly missing features. Folllowing two quick updates, there has been high hopes that the 27.3 software update would greatly improve the situation, but with no beta program we really haven’t known what is it in. \n\n\n\n Now,",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts",
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3310906-0-97777400-1796930211-homeview-software-27.3-update.jpg?quality=50&strip=all",
-      "categories": [
-        "Smart Home",
-        "Smart Home"
-      ],
-      "id": "8a5a0b5dfa35a8fd28a10ff1",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "New Soundscapes app now available with HomeView 27.3",
-      "link": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/",
-      "date": "2026-12-10T19:00:20+00:00",
-      "summary": "    Today Apple  released  a new HomeView 27.3 software update, which adds support for  third-party AI apps  and also introduces a new Soundscapes app. Here’s what it does. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "677ea01d49e8325d12d62d82",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
-      "link": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
-      "date": "2026-12-10T18:54:41+00:00",
-      "summary": "With the HomeView 27.3 software update, the home hub now supports running Anthropic's Claude, OpenAI's ChatGPT, and more.\n \n\n \n \n \nIf you have a HomeView and a connected iPhone running iOS 27.3, you'll see compatible AI apps on the HomeView display after installing the update. AI apps on HomeView use the same interface as  CarPlay , so it's a voice",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/HomeView-27.3-AI-Apps-Feature.jpg",
-      "categories": [
-        "Featured",
-        "HomeView"
-      ],
-      "id": "1aefcc91e0c81c8788077bc0",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
-      "link": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
-      "date": "2026-12-10T18:44:27+00:00",
-      "summary": "    HomeView 27.3  released today  as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "205819720fd89f8563e84539",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
-      "link": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
-      "date": "2026-12-10T18:43:02+00:00",
-      "summary": "Apple this week  detailed  a new \"Managed Financing\" option that is rolling out at participating resellers in some countries, starting with South Africa.\n \n\n \n \n \nNotably, if a customer purchases an iPhone with Managed Financing and then misses a payment, Apple says the lender might restrict access to some iPhone apps and functionality by placing t",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/iPhones-New-Restricted-Mode-Can-Block-Apps-If-You-Miss-a-Payment-Vertical.jpg",
-      "categories": [
-        "iOS 27"
-      ],
-      "id": "6e1acbcf26c149a51c637f49",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Claude Duet drops waitlist, expands to more than 150 countries",
-      "link": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
-      "date": "2026-12-10T18:39:59+00:00",
-      "summary": "    Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries. The company says it is lifting the waitlist for Pro, Max, Ultra, and Team subscribers starting today. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "5bddc891b3bf38a349f57a9b",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple Releases 27.3 HomeView Software Update",
-      "link": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/",
-      "date": "2026-12-10T18:18:30+00:00",
-      "summary": "Apple today released new 27.3 software for the HomeView, just a week after releasing the 27.2.2 software.\n \n\n \n \n \nThere are no on-device notes that mention what's new in the update, but Apple's  HomeView software support document  hasn't been updated yet.\n \n\n \nHomeView updates can be downloaded through the Settings app on the device itself or thro",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/10/homeview_home_screen_feature-2.jpg",
-      "categories": [
-        "HomeView"
-      ],
-      "id": "7d3d1315aba249fb490dfe0e",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple ramps up iPhone Duo marketing as in-store stock arrives",
-      "link": "https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves/",
-      "date": "2026-12-10T18:00:30+00:00",
-      "summary": "    Apple has published the iPhone Duo ad from the September event, touting the device as having the largest iPhone display ever.  \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "6313188234acae0057813b19",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Google Adds Chat-Based Skill Building to Gemini in Chrome",
-      "link": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/",
-      "date": "2026-12-10T18:00:06+00:00",
-      "summary": "Google today made Gemini in Chrome more powerful with new skill creation and automation features.\n \n\n \n \n \nChrome users can now attach files to a skill along with instructions, and Gemini will use the context in the files when running the skill, so the user doesn't have to add an extensive prompt with each request. Examples include style guides, ch",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
-      "categories": [
-        "Chrome",
-        "Gemini",
-        "Google"
-      ],
-      "id": "6c8b892f43285d5f95b4cbeb",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "New iPhone Duo Ad Arrives as Orders Ship Before Christmas",
-      "link": "https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/",
-      "date": "2026-12-10T17:49:47+00:00",
-      "summary": "Apple's latest ad promotes the  iPhone Duo , which is the company's first foldable iPhone.\n \n\n \n    \n \n\n \nThe short spot features the &zwnj;iPhone Duo&zwnj; being opened, closed, used in portrait mode, used in landscape mode, and set up in tent mode. Apple calls it a \"foldable iPhone with the largest iPhone display ever.\"\n \n iPhone Duo is a foldabl",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/t/rlZrbT3LiYGv5ZHqYnHtU7u5iWk=/1600x/article-new/2026/12/apple-iphone-duo-ad.jpg",
-      "categories": [
-        "iPhone Duo",
-        "Apple Ads"
-      ],
-      "id": "c8e4b7fde369fda13c23892e",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more",
-      "link": "https://9to5mac.com/2026/12/10/daily-december-10-2026/",
-      "date": "2026-12-10T17:19:57+00:00",
-      "summary": "     Listen to a recap of the top stories of the day from   9to5Mac  . 9to5Mac Daily is available   on iTunes and Apple’s Podcasts app  ,   Stitcher  ,   TuneIn  ,   Google Play  , or through our   dedicated RSS feed   for Overcast and other podcast players.  \n\n\n\n   Sponsored by Backblaze  : Backup you can rely on. Save 20% with code  9to5daily . \n",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "92815af21ddd3cf83fbb1d58",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Missed out on the $999 M5 MacBook Air? It’s back if you act fast",
-      "link": "https://www.macworld.com/article/3310670/missed-out-on-the-999-m5-macbook-air-its-back-if-you-act-fast.html",
-      "date": "2026-12-10T17:18:56+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n\t\t \n\t\t\t \n\t\t\t\t \n\t\t\t\t\t\n\t\t\t\t\t  M5 MacBook Air for $300 off at Amazon  \n\t\t\t\t\t\n\t\t\t\t \n\t\t\t\t  View Deal  \n\t\t\t \n\t\t \n\t\t \n\t\t(function () {\n\t\t\tdocument.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) {\n\t\t\t\tconst debug = document.location.host.search(/lndo.site|go-vip.net/) !== -1;\n\t\t\t\tconst ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3310670-0-96492700-1796923135-MacbookAirM5-ovanifran.jpg?quality=50&strip=all",
-      "categories": [
-        "Laptops, MacBook",
-        "Laptops, MacBook"
-      ],
-      "id": "9c74becb870b7e1ab5292538",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "CarPlay gets better in iOS 27.3 with convenient new upgrade",
-      "link": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/",
-      "date": "2026-12-10T16:56:31+00:00",
-      "summary": "    CarPlay in iOS 27.3 benefits from a  big expansion  of Siri’s capabilities for popular Apple apps, here’s what’s new. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/carplay-ios-26-liquid-glass.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "339125ee705bf7649a64802c",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Watch to see if this iPhone Duo can reach a million folds without breaking",
-      "link": "https://www.macworld.com/article/3310750/watch-to-see-if-this-iphone-duo-can-reach-a-million-folds-without-breaking.html",
-      "date": "2026-12-10T16:52:10+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n On October 26, about a week after the  iPhone Duo  hit shelves, CNET began its durability test to see how many folds it could withstand before it broke. On Wednesday, it reached fold number 982,105, putting it in sight of a milestone million folds during today’s stream. \n\n\n\n At about 25 folds a day, that’s ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/11/3269038-0-69322700-1793625724-Apple-iPhone-Duo-MacWorld-20.jpg?quality=50&strip=all",
-      "categories": [
-        "iPhone, Mobile, Smartphones",
-        "iPhone, Mobile, Smartphones"
-      ],
-      "id": "3ac8b87933c391f971fdc10d",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Adobe just gave Meta’s Muse a useful new set of skills",
-      "link": "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/",
-      "date": "2026-12-10T16:46:03+00:00",
-      "summary": "    Adobe today announced a new connector for Meta’s Muse personal AI agent, bringing tools from Photoshop, Lightroom, Adobe Express, and Acrobat into conversations. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/media_1c2f1d761c6ab6535b36e0642141b2c7e092854eb.jpg.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "793ed1cae68b018df9ce98a1",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Deals: 24GB M5 MacBook Air $400 off, MacBook Pro $400 off, AirPods $89, iPad Air $150 off, more",
-      "link": "https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/",
-      "date": "2026-12-10T16:34:45+00:00",
-      "summary": "    Amazon’s  2026 Holiday Sale  is having a tough time keeping the  AirPods Pro 3  in stock with the wild   $100 off  , but you can still land  AirPods 5 with ANC  and delivery before Christmas  at the $89 all-time low . It has also brought back the  $400 price drops  on select  24GB M5 MacBook Air models  to join the ongoing  deals at the $999 Bl",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-AirPods-Macbook-Duo-leather-case.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "988b9d82272a2175368b109b",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Should I buy an iPad now or wait? Best time to buy an iPad",
-      "link": "https://www.macworld.com/article/668918/when-is-the-best-time-to-buy-an-ipad.html",
-      "date": "2026-12-10T16:12:06+00:00",
-      "summary": "  Macworld  \n\n \n\n \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n Apple raised iPad prices by $100 to $200 in June 2026, making it harder to justify paying full price. Whether you should buy now or wait depends on which iPad you want, how much you can save, and whether the next model is likely to add something you’ll use. \n\n\n\n Bloomberg’s Mark Gurman reports that Apple",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/668918-0-17484600-1796919135-Should-I-buy-iPad.jpg?quality=50&strip=all",
-      "categories": [
-        "iPad",
-        "iPad"
-      ],
-      "id": "5c9306ce5debfcb69cbf857f",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Philips Hue doorbell and cameras just got more useful with Apple Home",
-      "link": "https://9to5mac.com/2026/12/10/philips-hue-doorbell-and-cameras-just-got-more-useful-with-apple-home/",
-      "date": "2026-12-10T16:04:26+00:00",
-      "summary": "    Philips Hue’s wired Secure  cameras  and video doorbells now work with Apple Home, bringing live video and notifications to Apple’s smart home platform. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hue-apple-home.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "8c98f7650708536af584752e",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Philips Hue Wired Cameras and Doorbell Now Work With Apple Home",
-      "link": "https://www.macrumors.com/2026/12/10/philips-hue-cameras-doorbell-with-apple-home/",
-      "date": "2026-12-10T15:41:55+00:00",
-      "summary": " Philips Hue is rolling out a  firmware update  that brings Apple Home support to its wired Hue Secure cameras and video doorbell. The Home app can show live video and send activity alerts, but HomeKit Secure Video recording doesn't appear to be supported. \n \n\n \nTo pair a camera or doorbell, open Smart Home in the Philips Hue app (version 6.7.0 or ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2025/09/hue-secure-doorbell.jpg",
-      "categories": [
-        "No Linkback",
-        "Apple Home",
-        "Philips Hue"
-      ],
-      "id": "ee899c57543ee5fddc93574b",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "A new Gmail app for iPhone and iPad wants to calm your inbox",
-      "link": "https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox/",
-      "date": "2026-12-10T15:38:42+00:00",
-      "summary": "    It’s been a while since a new email app landed on the iPhone and iPad. The latest is a Gmail client that wants to change how you approach your inbox. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sunflower.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "7d95fc140f1d22e7f2e0a2e1",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple Watch sleep tracking keeps getting better with these features",
-      "link": "https://9to5mac.com/2026/12/10/apple-watch-sleep-tracking-features/",
-      "date": "2026-12-10T15:15:00+00:00",
-      "summary": "    Apple Watch can tell you way more than just how many hours you may have slept. Between sleep stages, sleep score, overnight Vitals, and newer Readiness insights, there’s a growing list of reasons to wear an Apple Watch overnight. \n\n\n\n \n Apple Watch SE 3: $199 (reg. $249) \n\n\n\n   Apple Watch Series 12:  $299  (reg. $399) \n\n\n\n Apple Watch Ultra 4:",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-watch-sleep-tracking.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "35aa59cba3e385588cc6503d",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Get $850 Off M5 Max 16-Inch MacBook Pro With Rare All-Time Low Price [Updated]",
-      "link": "https://www.macrumors.com/2026/12/10/get-850-off-macbook-pro/",
-      "date": "2026-12-10T15:08:16+00:00",
-      "summary": "Amazon today has a match of the all-time low price on Apple's 16-inch MacBook Pro with the M5 Max chip, 48GB RAM, and 2TB SSD. It's available for   &#36;4,149.00  , a massive &#36;850 discount on the 2026 computer and available for Christmas delivery.\n \n\n \n   Note: MacRumors is an affiliate partner with some of these vendors. When you click a link ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/m5-macbook-pro-pink.jpeg",
-      "categories": [
-        "Deals"
-      ],
-      "id": "3bdb72c85e5e61304e4ce414",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "iOS 27.3 adds two new features that should prove instant favorites",
-      "link": "https://9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites/",
-      "date": "2026-12-10T14:52:21+00:00",
-      "summary": "    iOS 27.3 launches in the next few days, and among its  many new features , there are at least two that should prove instant favorites with users. Here’s what’s coming. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-2-apple-music-app-icon-new.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "75ca5499713aa8411974d763",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Amazon Takes $150 Off M4 iPad Air With Return of Record Low Prices",
-      "link": "https://www.macrumors.com/2026/12/10/150-off-m4-ipad-air/",
-      "date": "2026-12-10T14:39:18+00:00",
-      "summary": "Apple's M4 iPad Air has returned to a few all-time low prices on Amazon this week, with as much as &#36;150 off select models. Prices start at   &#36;599.00   for the 128GB Wi-Fi 11-inch iPad Air, down from &#36;749.00, which is &#36;50 cheaper than the deal we saw on Black Friday.\n \n\n \n   Note: MacRumors is an affiliate partner with some of these ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/11/m4-ipad-air-cyber.jpeg",
-      "categories": [
-        "Deals",
-        "Featured"
-      ],
-      "id": "613a7ee3ff1a1210d0b66e3c",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "iPad 12: When Apple’s next budget iPad could arrive and what to expect",
-      "link": "https://www.macworld.com/article/3030272/2027-ipad-a19-rumors-design-display-specs-release-price.html",
-      "date": "2026-12-10T14:36:10+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n Apple’s next entry-level iPad may not be the flashiest iPad update of 2027, but it could be one of the most important. The affordable model is reportedly set to receive a faster chip that will finally bring support for Apple Intelligence. \n\n\n\n The  current iPad , released in March 2025, remains a capable",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/11/3030272-0-66144100-1794848108-Apple-iPad-A16-1.jpg?quality=50&strip=all",
-      "categories": [
-        "iPad",
-        "iPad"
-      ],
-      "id": "f53c1c5a61ce7fb2a1c4c765",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Issues with Facebook, Microsoft 365, Yahoo and more",
-      "link": "https://9to5mac.com/2026/12/10/issues-with-facebook-microsoft-365-yahoo-and-more/",
-      "date": "2026-12-10T14:18:06+00:00",
-      "summary": "    DownDetector is showing issues accessing Facebook, Microsoft 365, Yahoo, and more. Some Facebook users are reporting that profiles aren’t loading …  \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Issues-with-Facebook-Microsoft-365-Yahoo-and-more.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "9508a9d8e11f3176a1682788",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Siri cofounder wants to ensure AI agents get the best deal for us when shopping",
-      "link": "https://9to5mac.com/2026/12/10/siri-cofounder-wants-to-ensure-ai-agents-get-the-best-deal-for-us-when-shopping/",
-      "date": "2026-12-10T14:08:14+00:00",
-      "summary": "    One of the key things people are starting to do with AI agents is to have them handle online shopping. Just tell them what we want and have them find and buy the items for us. \n\n\n\n But one  Siri’s  co-founders says existing agents can’t necessarily be trusted to get the best deal for us, and he’s set up a nonprofit to provide a solution … \n\n\n\n ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Siri-cofounder-wants-to-ensure-AI-agents-get-the-best-deal-for-us-when-shopping.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "c4479033baef9b8480d708d9",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Sonos Adds iPhone Home Screen Widgets for Music Playback",
-      "link": "https://www.macrumors.com/2026/12/10/sonos-adds-iphone-home-screen-widgets/",
-      "date": "2026-12-10T13:27:56+00:00",
-      "summary": " An  update to Sonos's iPhone app  lets users put shortcuts to their music on the  Home Screen  and start listening with a tap. There are widgets for listening history, Sonos Favorites, and presets, each offered in three sizes.\n \n\n \nPlayback can go to a chosen room, while presets apply their stored speaker and volume settings. The shortcuts also wo",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2025/02/sonos-logo.jpg",
-      "categories": [
-        "No Linkback",
-        "Home Screen",
-        "Sonos",
-        "Widgets"
-      ],
-      "id": "8878b1cd08e8caea6dbd7606",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Amazon Planning New Mobile Devices Powered by Alexa for 2027 and Beyond",
-      "link": "https://www.macrumors.com/2026/12/10/amazon-planning-devices-powered-by-alexa/",
-      "date": "2026-12-10T13:13:46+00:00",
-      "summary": "Alexa is set to power a new range of Amazon mobile devices starting in 2027, the company's devices and Alexa chief Panos Panay told  Bloomberg .\n \n\n \n \n \nSpeaking on the  \"Power On\" podcast , Panay said Amazon is developing several types of portable hardware to accommodate different preferences.\n \n\n \nThe effort builds on  Alexa+ , the AI assistant ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2025/02/amazon-alexa-2.jpg",
-      "categories": [
-        "Alexa",
-        "Amazon",
-        "Bloomberg",
-        "Mark Gurman"
-      ],
-      "id": "954409198b59cfa9c1224c18",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Supply chain report claims there will be four iPhone Pro models next year",
-      "link": "https://9to5mac.com/2026/12/10/supply-chain-report-claims-there-will-be-four-iphone-pro-models-next-year/",
-      "date": "2026-12-10T13:06:02+00:00",
-      "summary": "    A new supply chain report claims that there will be four iPhone Pro models next year, with both existing and new form factors. \n\n\n\n We’re expecting to see the launch of one or more  20th anniversary iPhones  next year, taking us closer to the company’s long-term vision of “a single slab of glass” – but one key question hasn’t yet been answered ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "d3cd9c4c43ee89ab87e03a28",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "SmartGym 8.2 rolls out with a completely redesigned Year in Review",
-      "link": "https://9to5mac.com/2026/12/10/smartgym-8-2-rolls-out-with-a-completely-redesigned-year-in-review/",
-      "date": "2026-12-10T13:01:32+00:00",
-      "summary": "    My favorite workout tracking app,  SmartGym , has offered a Year in Review feature for a while. With today’s update, it introduces a new experience featuring 18 chapters covering everything from training habits and strength gains to personalized suggestions for 2027. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/smart-gym-recap.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "726333916a7a887908f13e67",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors",
-      "link": "https://9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors/",
-      "date": "2026-12-10T12:31:00+00:00",
-      "summary": "    A new report says  Amazon  is planning to release a range of mobile devices based around Alexa, with a senior executive hinting that one of them may be a phone. \n\n\n\n This follows a report earlier in the year about an Amazon project to develop an AI-centric phone despite the infamous flop of the Fire Phone … \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Amazon-hints-at-a-possible-Alexa-smartphone.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "0c8776002830425f67887259",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "iOS 27 Runs on Android Phones in New Open-Source Project",
-      "link": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
-      "date": "2026-12-10T12:22:49+00:00",
-      "summary": "While some might call it sacrilege, a new open-source app called  iDroid  has managed to boot iOS 27.2.1 on an Android phone. It basically runs iOS inside an Android app, meaning users can switch back to Android OS without restarting their phone. \n \n\n \n \n \nPublished on  GitHub  by the developer \"tiann,\" the project utilizes the iOS firmware for the",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/idroid.jpeg",
-      "categories": [
-        "iOS 27",
-        "Android"
-      ],
-      "id": "6adbee3d85151f81a5808da0",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "Apple Could Sell Both Curved and Flat iPhone Pro Models in 2027",
-      "link": "https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/",
-      "date": "2026-12-10T11:55:12+00:00",
-      "summary": "Apple is reportedly developing four high-end iPhone models for the second half of 2027, rather than simply replacing the existing iPhone Pro and Pro Max with radically redesigned 20th-anniversary models. \n \n\n \n \n \nCiting industry sources, Korean publication   ETNews   says two of the premium models will feature the  heavily rumored quad-curved disp",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "categories": [
-        "Featured",
-        "20th-Anniversary iPhone",
-        "ETNews"
-      ],
-      "id": "134f8260494b2d86ec936470",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches",
-      "link": "https://9to5mac.com/2026/12/10/t-mobile-lets-you-upgrade-to-a-new-iphone-early-with-some-catches/",
-      "date": "2026-12-10T11:53:37+00:00",
-      "summary": "     T-Mobile  will tomorrow introduce add-on options for some customers, letting them upgrade to a new  iPhone  before they’ve paid off their existing one. Upgrades are available as soon as six months after getting a new phone. \n\n\n\n There are a couple of catches. First, you need to be on a T-Mix plan. Second, there’s (of course) a monthly fee to p",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-siri-ai-orb.jpg?quality=82&strip=all&w=1500",
-      "categories": [
-        "News"
-      ],
-      "id": "1f2b82a9482012a0dab33002",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "What even is an iPad anymore?",
-      "link": "https://www.macworld.com/article/3302208/what-even-is-an-ipad-anymore.html",
-      "date": "2026-12-10T11:30:22+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n Apple products are made to complement each other. An Apple Watch  instantly unlocks  your Mac, while a pair of  AirPods can double as a camera remote  for your iPhone. Thanks to the well-established ecosystem ties, the more Apple devices you own, the more harmonious and elevated the entire system feels. ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3302208-0-70787600-1796902221-Whats-an-iPad-hero.jpg?quality=50&strip=all",
-      "categories": [
-        "iPad, Tablets",
-        "iPad, Tablets"
-      ],
-      "id": "1d3aadba5b0c0143f3ba37e5",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
-    },
-    {
-      "title": "YouTube Adds Support for iPhone and Apple Vision Pro Spatial Videos",
-      "link": "https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/",
-      "date": "2026-12-10T10:48:22+00:00",
-      "summary": "YouTube has quietly added support for uploading spatial videos recorded on iPhone and Apple Vision Pro.\n \n\n \n \n \nAs spotted by a  Reddit user  (via   FlatPanelsHD  ), a YouTube help page titled \" Upload 3D videos \" has been updated to confirm support for Multi-View HEVC (MV-HEVC) videos in a .mov or .mp4 format. \n \n\n \n\"This includes spatial videos ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2023/09/spatial-video-apple-visioin-pro.jpg",
-      "categories": [
-        "Vision Pro",
-        "YouTube"
-      ],
-      "id": "012afdb4abe8901a27e954bf",
-      "selected_at": "2026-12-11T00:45:24.007634+00:00"
     }
   ],
   "v02_initialized": true,
