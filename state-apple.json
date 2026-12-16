@@ -1,6 +1,336 @@
 {
   "selected": [
     {
+      "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+      "link": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
+      "date": "2026-12-16T23:33:23+00:00",
+      "summary": "     Listen to a recap of the top stories of the day from   9to5Mac  . 9to5Mac Daily is available   on iTunes and Apple’s Podcasts app  ,   Stitcher  ,   TuneIn  ,   Google Play  , or through our   dedicated RSS feed   for Overcast and other podcast players.  \n\n\n\n   Sponsored by Lexar :  Meet Lexar Muse, the world’s thinnest portable SSD, featuring",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "8162e7d5d6d043df532c12a8",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+      "link": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+      "date": "2026-12-16T23:24:17+00:00",
+      "summary": "Adobe today added an option to disable generative AI features in Photoshop and Lightroom. The company said the new toggle is in response to feedback from users saying it's hard to tell which tools use generative AI and which don't.\n \n\n \n \n \n As generative AI opens up new capabilities, we're hearing from you about the choices you want to make around",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/adobe-generative-ai-toggle.jpg",
+      "categories": [
+        "Adobe"
+      ],
+      "id": "392302170cabceeb2911dcf0",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
+      "link": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
+      "date": "2026-12-16T22:57:19+00:00",
+      "summary": "    On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more. Included in the update is a handy addition to the Camera app that iPhone users have had access to for a while. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/camera-app-icon-fi-highres.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "8040a8e991e086b38c007845",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "This Apple Podcasts feature is useful even if you use another podcast app",
+      "link": "https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/",
+      "date": "2026-12-16T22:02:57+00:00",
+      "summary": "    Though I’m not even close to ready to switch from Overcast to the Apple Podcasts app, I’ve been finding myself increasingly relying on one of its most underrated new features. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/podcasts.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "9867332881676d7c4391678b",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+      "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+      "date": "2026-12-16T22:01:38+00:00",
+      "summary": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire  today sued  Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models. Apple is not named in the lawsuit. \n \n\n \n \n \nThe states want to stop the training and release of high-risk AI models until companies can show that they're \"reasonably safe.\" They're",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-orange.jpg",
+      "categories": [
+        "Anthropic",
+        "Google",
+        "Meta",
+        "OpenAI"
+      ],
+      "id": "bed173bde158850b53e13cc5",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Is Vision Pro dead? It sure seems like it",
+      "link": "https://www.macworld.com/article/3315364/is-vision-pro-dead-it-sure-seems-like-it.html",
+      "date": "2026-12-16T20:54:38+00:00",
+      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n It wasn’t too long ago that Apple heralded “spatial computing” as the future that would evolve us away from the iPhone and Mac, with its first product working toward that future being Apple Vision Pro. Three years later, and with only one minor update in 2025 (from an M2 to an M5 processor), the Vision P",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3315364-0-29424000-1797454477-Vision-Pro.jpg?quality=50&strip=all",
+      "categories": [
+        "Smart Home, Virtual Reality",
+        "Smart Home, Virtual Reality"
+      ],
+      "id": "b205827781492c266a943ac0",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "iOS 27.3 has three new features I’ve used almost every day",
+      "link": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/",
+      "date": "2026-12-16T20:47:30+00:00",
+      "summary": "    iOS 27.3  launched  this week, and it includes three new features I’ve used almost every day since installing the beta. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-2-apple-music-app-icon-new.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "7019ddb885a084ef07fc41c0",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
+      "link": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+      "date": "2026-12-16T20:41:20+00:00",
+      "summary": "    Following a court order that required Apple to turn over a sample of documents it had deemed irrelevant to the case, Epic Games says its review uncovered hundreds of records that Apple had deliberately withheld. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/epic-games-app-store.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "31abda907e172cbb5459c8d3",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
+      "link": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+      "date": "2026-12-16T20:40:00+00:00",
+      "summary": "    Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users. That includes a feature Apple Music introduced with iOS 26 that’s especially useful with CarPlay. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/plexamp-carplay-gradient.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "e128f81ceda5ddb9dba2336d",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Apple Releases New Firmware for Beats Solo Buds",
+      "link": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
+      "date": "2026-12-16T20:36:09+00:00",
+      "summary": "Apple today released a firmware update for the Beats Solo Buds, marking the first new firmware the earbuds have received  since December 2024 . The firmware has a build number of 3B326, up from 3A130.\n \n\n \n \n \nWe don't know what's included in the new firmware, and Apple doesn't typically share information about Beats firmware updates.\n \n\n \nThe Beat",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2024/04/beats-solo-buds-purple.jpg",
+      "categories": [
+        "Beats"
+      ],
+      "id": "9589d7385bd70b5bb8ed8100",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "X Money expands to free accounts in the US with Apple Pay support",
+      "link": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
+      "date": "2026-12-16T20:19:34+00:00",
+      "summary": "    X announced today that X Money is now available to all US users. That includes folks who don’t pay for X. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "c78ca593ecd881a77bdd5df2",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Brazil signs new digital services tax into law, targeting App Store revenue",
+      "link": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
+      "date": "2026-12-16T19:51:15+00:00",
+      "summary": "    Following its approval by Congress last week, Brazil has now signed into law a new tax that will see tech giants pay up to 5% of their revenue from services such as app stores and digital advertising. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/12/brazil-app-store.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "f2b3fc4f3154e523b852da7b",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
+      "link": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
+      "date": "2026-12-16T19:46:11+00:00",
+      "summary": "    The Christmas delivery window is closing quickly, but there is still time to land  AirPods Pro 3 back down at the crazy $100 off , as well as  AirPods 5 down at the  $89   all-time low, and, for some folks, the  Silver (RED) AirPods Max 2 at $120 off . On the stocking stuffer side of things, Amazon is shipping the latest  AirTag 2 from $19 each",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-holiday-deals-christmas-delivery.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "3cff83a6947b3654245eb511",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins?",
+      "link": "https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/",
+      "date": "2026-12-16T19:29:32+00:00",
+      "summary": "Which is better, the  iPhone Duo  or the  iPhone 18 Pro  paired with an  iPad mini ? That's the question  MacRumors  videographer Dan Barbera aims to answer in our latest YouTube video.\n \n\n \n    \n \nThe &zwnj;iPhone Duo&zwnj; starts at &#36;1,999 for 256GB of storage. The 256GB &zwnj;iPhone 18 Pro&zwnj; is &#36;1,199, and the Wi-Fi  OLED  &zwnj;iPad",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/t/k91XIhtcpT-m2Fw_Yw9FH9Tx0Ls=/2500x/article-new/2026/12/iPad-mini-and-iPhone-18-Pro-vs-iPhone-Duo-Thumb.jpg",
+      "categories": [
+        "Featured",
+        "iPad mini",
+        "iPhone 18 Pro",
+        "iPhone Duo"
+      ],
+      "id": "a3ec4de213fd7802369f6270",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Apple updates firmware for Mac keyboards, mice, and trackpad",
+      "link": "https://www.macworld.com/article/3315308/apple-updates-firmware-for-mac-keyboards-mice-and-trackpad.html",
+      "date": "2026-12-16T19:16:42+00:00",
+      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n Apple has issued firmware updates for most modern Mac input accessories: Magic Keyboards, Magic Mouse, and Magic Trackpad. \n\n\n\n The full list of updated products is: \n\n\n\n \n Magic Keyboard (2nd generation) \n\n\n\n Magic Keyboard (USB-C) \n\n\n\n Magic Keyboard with  Touch ID  (USB-C) \n\n\n\n Magic Keyboard with ‌To",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3315308-0-34879500-1797448602-magic-accessories.jpg?quality=50&strip=all",
+      "categories": [
+        "Accessories, Keyboards, Mice",
+        "Accessories, Keyboards, Mice"
+      ],
+      "id": "3eed1fef3758af7394d82f8e",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
+      "link": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
+      "date": "2026-12-16T19:16:22+00:00",
+      "summary": "     Apple TV  is currently airing new seasons of two hit comedies— Bad Monkey  and  Stick —that have garnered 100% Rotten Tomatoes scores in their returns. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-florida-sunset.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "d95b3b6cdbc71d711ee09f1a",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
+      "link": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
+      "date": "2026-12-16T19:05:33+00:00",
+      "summary": "    I have been using the iPhone Duo for nearly two months now, and as the honeymoon period wears off, I’m starting to see what this device truly is. Even though there was a ton of excitement at launch, I knew it was an expensive first-gen product with a handful of compromises. What has been interesting, though, is watching Apple slowly address man",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-1.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "242b20ce827b1892d4ff28b0",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+      "link": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+      "date": "2026-12-16T18:49:55+00:00",
+      "summary": "Most Apple Stores in the U.S. no longer let customers purchase a Vision Pro for in-store pickup, according to a report from   Bloomberg   that suggests the future of the &#36;3,699 headset is in jeopardy.\n \n\n \n \n \nOnly a few retail locations offer the Vision Pro for in-store pickup, and not until February. Supplies for walk-in purchases are also dw",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg",
+      "categories": [
+        "Vision Pro",
+        "Apple Store"
+      ],
+      "id": "87e03fb4ee09091063f0efc1",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Apple Vision Pro now nearly impossible to buy without long wait",
+      "link": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+      "date": "2026-12-16T18:37:47+00:00",
+      "summary": "    A new report  from  Bloomberg   says that Apple is scaling back Vision Pro sales amid little consumer demand. \n\n\n\n   Bloomberg’s  checks  found that only three of Apple’s 269 US stores, in California, Illinois and New Jersey, offered the headset for in-store pickup. Even at those locations, pickup wasn’t available until February. If you order f",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/john-ternus-apple-vision-pro.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "24b7e1893beace040eefa151",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
+      "title": "Apple is already taking steps to avoid the next memory crisis",
+      "link": "https://www.macworld.com/article/3315168/apple-is-already-taking-steps-to-avoid-the-next-memory-crisis.html",
+      "date": "2026-12-16T17:40:41+00:00",
+      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n Apple is closing out 2026 with an eye on solving future problems. On Tuesday, the company announced that it had begun  assembling the Mac mini in Houston , marking the first time its desktop Mac would ship from the U.S. facility. Tim Cook called it a  proud milestone .  \n\n\n\n However, as Apple notes in th",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3315168-0-47044900-1797442840-old-new-glow-Apple-logo.jpg?quality=50&strip=all",
+      "categories": [
+        "iPhone, Mobile, Smartphones",
+        "iPhone, Mobile, Smartphones"
+      ],
+      "id": "a36afd76d83500bed7645c0d",
+      "selected_at": "2026-12-16T23:35:32.649231+00:00"
+    },
+    {
       "title": "Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one",
       "link": "https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/",
       "date": "2026-12-16T17:00:00+00:00",
@@ -2876,77 +3206,6 @@
       ],
       "id": "fa6d43b8f52b6faefb2c7de7",
       "selected_at": "2026-12-14T17:39:59.338790+00:00"
-    },
-    {
-      "title": "3 new iPads expected in the first half of 2027",
-      "link": "https://www.cultofmac.com/news/ipad-2027-rumors",
-      "date": "2026-12-13T23:22:58+00:00",
-      "summary": "   \n Apple reportedly plans to refresh nearly its entire iPad lineup in the first half of 2027. Rumors can already tell us what's coming.  \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/ipad-2027-rumors_01.jpg.webp",
-      "categories": [
-        "News",
-        "Top Stories",
-        "Apple rumors",
-        "iPad",
-        "iPad Air",
-        "iPad Pro"
-      ],
-      "id": "de30f0de5c8a3a1646b2a0c8",
-      "selected_at": "2026-12-14T17:39:59.338790+00:00"
-    },
-    {
-      "title": "9to5Mac Overtime 094: A proof of concept",
-      "link": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
-      "date": "2026-12-13T21:41:36+00:00",
-      "summary": "    Online shopping used to scare people. Will handing tasks to AI agents feel normal soon too? We talk about where we draw the line with bookings, email, and money. Plus, the iPhone Duo is finally easy to find in stores, and we ask whether anyone really needs a HomeView. \n\n\n\n \n   Sponsored by Memoket  : Memoket Gem is an AI wearable that slots bes",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-094.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "ee6123559d63f5ce5508e019",
-      "selected_at": "2026-12-14T02:15:44.103133+00:00"
-    },
-    {
-      "title": "I gave back my iPhone Duo. I already miss it",
-      "link": "https://www.macworld.com/article/3305119/i-gave-back-my-iphone-duo-i-already-miss-it.html",
-      "date": "2026-12-13T21:18:25+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n I didn’t think I’d get my hands on an iPhone Duo this year. My colleague Jason was lined up to write the review for Macworld (he  did a fantastic job , of course), and the $1,999 price tag put it wildly out of reach for a personal purchase. It looked like I’d have to wait a year to try out the new design",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/10/3268522-0-08868300-1792846564-Apple-iPhone-Duo-MacWorld-24.jpg?quality=50&strip=all",
-      "categories": [
-        "iPhone, Mobile, Smartphones",
-        "iPhone, Mobile, Smartphones"
-      ],
-      "id": "c1f6a67fd4de6606ed4e267d",
-      "selected_at": "2026-12-14T02:15:44.103133+00:00"
-    },
-    {
-      "title": "Grab the gorgeous (RED) AirPods Max 2 for $120 off",
-      "link": "https://www.macworld.com/article/3311625/grab-the-gorgeous-red-airpods-max-2-for-120-off.html",
-      "date": "2026-12-13T21:06:05+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n\t\t \n\t\t\t \n\t\t\t\t \n\t\t\t\t\t\n\t\t\t\t\t  Apple AirPods Max 2  \n\t\t\t\t\t\n\t\t\t\t \n\t\t\t\t  View Deal  \n\t\t\t \n\t\t \n\t\t \n\t\t(function () {\n\t\t\tdocument.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) {\n\t\t\t\tconst debug = document.location.host.search(/lndo.site|go-vip.net/) !== -1;\n\t\t\t\tconst text = this.closes",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/11/3302052-0-40838600-1796060800-product-red-homepod-mini-airpods-max.jpg?quality=50&strip=all",
-      "categories": [
-        "Audio, Headphones",
-        "Audio, Headphones"
-      ],
-      "id": "ee7f2a1767b1474a6c993e1d",
-      "selected_at": "2026-12-14T02:15:44.103133+00:00"
     }
   ],
   "v02_initialized": true,
