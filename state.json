@@ -1,6 +1,91 @@
 {
   "selected": [
     {
+      "title": "Μίλαν: Αποφασισμένη να κάνει τον Έντρικ την ακριβότερη μεταγραφή της ιστορίας της!",
+      "link": "http://www.sport-fm.gr/article/5168214",
+      "date": "2026-12-17T10:19:00+00:00",
+      "summary": "Σύμφωνα με την «AS», η Μίλαν προσφέρει το ποσό των 80 εκατομμυρίων ευρώ στη Ρεάλ Μαδρίτης για την απόκτηση του Έντρικ!",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/17/ap26325794085428-(1)_121905.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "f676cac78de83eea5f6caab5",
+      "selected_at": "2026-12-17T10:27:54.661334+00:00"
+    },
+    {
+      "title": "Μαρίν: «Θέλω να μείνω στην ΑΕΚ, ψάχνω να αγοράσω σπίτι στην Αθήνα»",
+      "link": "https://www.gazzetta.gr/football/superleague/2595905/marin-thelo-na-meino-stin-aek-psahno-na-agoraso-spiti-stin-athina",
+      "date": "2026-12-17T09:14:55+00:00",
+      "summary": "Ο Ραζβάν Μαρίν παραχώρησε συνέντευξη σε ρουμάνικο Μέσο και μίλησε μεταξύ άλλων για τη ζωή του στην Ελλάδα, τη θητεία του στην ΑΕΚ και την επιθυμία του να συνεχίσει να αγωνίζεται με τα κιτρινόμαυρα.",
+      "sources": [
+        "Sport-FM Football",
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/marin_aek.jpg?itok=bFk7AfV0",
+      "categories": [
+        "Superleague",
+        "ΑΕΚ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "8878d991b44e3e7a0af0cf77",
+      "selected_at": "2026-12-17T10:27:54.661334+00:00"
+    },
+    {
+      "title": "Κετσετζόγλου: «Πολύ σοβαρή η ΑΕΚ πια-Οι θέσεις για μεταγραφική ενίσχυση»",
+      "link": "http://www.sport-fm.gr/article/5168198",
+      "date": "2026-12-17T08:57:00+00:00",
+      "summary": "Στη σοβαρότητα της ΑΕΚ στο ανασταλτικό κομμάτι αλλά και τα μεταγραφικά επικεντρώθηκε ο Κώστας Κετσετζόγλου στον bwinΣΠΟΡ FM 94,6.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/17/7210444_105701.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "070c10a53a10cc505b094786",
+      "selected_at": "2026-12-17T10:27:54.661334+00:00"
+    },
+    {
+      "title": "Φονσέκα για Ιωαννίδη: «Πρέπει να βελτιώσει τη σχέση του με την υπόλοιπη ομάδα»",
+      "link": "https://www.gazzetta.gr/football/2595887/fonseka-gia-ioannidi-prepei-na-beltiosei-ti-shesi-toy-me-tin-ypoloipi-omada",
+      "date": "2026-12-17T07:36:53+00:00",
+      "summary": "Ο Πάολο Φονσέκα σχολιάσε την επιστροφή του Φώτη Ιωαννίδη στη δράση, αναφέροντας τα όσα θα πρέπει να βελτιώσει στη συνέχεια ο Έλληνας στράικερ.",
+      "sources": [
+        "Athletiko",
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-08/ioannidis_2.jpg?itok=GgPza4ix",
+      "categories": [
+        "Ποδόσφαιρο",
+        "Σπόρτινγκ"
+      ],
+      "id": "daf00606e8ad594bdeef8018",
+      "selected_at": "2026-12-17T10:27:54.661334+00:00"
+    },
+    {
+      "title": "Παναθηναϊκός - Μπράιτον: Πού θα δείτε το ματς του Conference League",
+      "link": "https://www.gazzetta.gr/football/europa-conference-league/2595872/panathinaikos-mpraiton-poy-tha-deite-mats-toy-conference",
+      "date": "2026-12-17T06:31:19+00:00",
+      "summary": "Δείτε την ώρα και το κανάλι μετάδοσης της αναμέτρησης ανάμεσα σε Παναθηναϊκό και Μπράιτον για τη League Phase του Conference League.",
+      "sources": [
+        "Gazzetta Football",
+        "Athletiko"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pao_proponisi.jpg?itok=mswNebww",
+      "categories": [
+        "Europa Conference League",
+        "Παναθηναϊκός",
+        "Μπράιτον",
+        "Ποδόσφαιρο"
+      ],
+      "id": "f93d75351f0b3568206f4465",
+      "selected_at": "2026-12-17T10:27:54.661334+00:00"
+    },
+    {
       "title": "Άρης: Παρέμβαση των οργανωμένων στον ΑΣ για τη διπλή ανάπλαση",
       "link": "http://www.sport-fm.gr/article/5168117",
       "date": "2026-12-16T23:33:00+00:00",
@@ -1972,100 +2057,6 @@
       "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/14/7206228_141308.jpg?w=880&f=bicubic",
       "categories": [],
       "id": "ccd0e1dc0db79eace318c0cc",
-      "selected_at": "2026-12-14T17:39:59.326010+00:00"
-    },
-    {
-      "title": "Παναθηναϊκός: Προελαύνει για το πρωτάθλημα και σβήνει όλους τους αστερίσκους",
-      "link": "https://www.gazzetta.gr/football/superleague/2595033/panathinaikos-proelaynei-gia-protathlima-kai-sbinei-oloys-toys",
-      "date": "2026-12-14T10:11:00+00:00",
-      "summary": "Ο Σωτήρης Μυκονίου γράφει για το 14ο κεφάλαιο του βιβλίου της πρωταθληματικής κούρσας του Παναθηναϊκού, τους αστερίσκους που «σβήνει» συνεχώς η... αρμάδα του Νίστρουπ εντός κι εκτός αγωνιστικού χώρου και τα ξεσπάσματα του Δανού κόουτς.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_intime_1.jpg?itok=5oJyLdIe",
-      "categories": [
-        "Superleague",
-        "Παναθηναϊκός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "0f89aa9f1094971e2a7c7ded",
-      "selected_at": "2026-12-14T17:39:59.326010+00:00"
-    },
-    {
-      "title": "Football Meets Data: Οι πιθανοί αντίπαλοι του Παναθηναϊκού στο Champions League",
-      "link": "https://www.gazzetta.gr/football/champions-league/2595035/football-meets-data-oi-pithanoi-antipaloi-toy-panathinaikoy-sto",
-      "date": "2026-12-14T08:54:52+00:00",
-      "summary": "Δείτε την πρόβλεψη του Football Meets Data για τα playoffs του Champions League τη σεζόν 2027/28, όπου φιλοδοξεί να βρεθεί ο Παναθηναϊκός.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/pao_intime_2.jpg?itok=wiLebmdr",
-      "categories": [
-        "Champions League",
-        "Παναθηναϊκός",
-        "Μπόντο Γκλιμτ",
-        "Μίντιλαντ",
-        "Ντιναμό Ζάγκρεμπ",
-        "Ερυθρός Αστέρας",
-        "Ρέιντζερς",
-        "Ποδόσφαιρο"
-      ],
-      "id": "bf12c4e174c6adc0c361fe9f",
-      "selected_at": "2026-12-14T17:39:59.326010+00:00"
-    },
-    {
-      "title": "Κώστας Μπακογιάννης στο Gazzetta: «Υπήρχε δυσπιστία στην αρχή για τον Βοτανικό, να μπει ο Παναθηναϊκός με τίτλο στο νέο γήπεδο»",
-      "link": "https://www.gazzetta.gr/football/superleague/2590510/kostas-mpakogiannis-sto-gazzetta-ypirhe-dyspistia-stin-arhi-gia-ton",
-      "date": "2026-12-14T08:30:00+00:00",
-      "summary": "Με φόντο το νέο γήπεδο του Παναθηναϊκού στον Βοτανικό, ο Κώστας Μπακογιάννης μίλησε στο Gazzetta για το συγκεκριμένο έργο αλλά και τη δική του αγάπη για το «τριφύλλι».",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/mpakogiannis_article.jpg?itok=EIYoCIAP",
-      "categories": [
-        "Superleague",
-        "Παναθηναϊκός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "40aba34751ce8644e4407971",
-      "selected_at": "2026-12-14T17:39:59.326010+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Ο προπονητής της Ρίβερ Πλέιτ ζήτησε τον Έσε",
-      "link": "https://www.gazzetta.gr/football/superleague/2595014/olympiakos-o-proponitis-tis-riber-pleit-zitise-ton-ese",
-      "date": "2026-12-14T06:50:23+00:00",
-      "summary": "Ο Λεονάρντο Πόντσιο φαίνεται να ζήτησε από τη διοίκηση της Ρίβερ Πλέιτ την απόκτηση του Σαντιάγο Έσε του Ολυμπιακού και τον έθεσε ως προτεραιότητα για την ενίσχυση της μεσαίας γραμμής.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-11/hezze_oly.jpg?itok=94NY2b_Z",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "d14d3f500fe61a1f2ffff0c7",
-      "selected_at": "2026-12-14T17:39:59.326010+00:00"
-    },
-    {
-      "title": "Μεξικό: Πήρε το πρωτάθλημα η Κρουζ Αζούλ",
-      "link": "https://www.gazzetta.gr/football/2595008/mexiko-pire-protathlima-i-kroyz-azoyl",
-      "date": "2026-12-14T06:30:25+00:00",
-      "summary": "Παρά την ήττα (2-1) από την Τσίβας Γουαδαλαχάρα, η Κρουζ Αζούλ επικράτησε 5-4 στα πέναλτι και στέφθηκε ξανά πρωταθλήτρια στο Μεξικό.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/cruz_azul_getty.jpg?itok=hZMnqqij",
-      "categories": [
-        "Ποδόσφαιρο",
-        "Κρουζ Αζούλ"
-      ],
-      "id": "2aadc535aeaba16661f46de0",
       "selected_at": "2026-12-14T17:39:59.326010+00:00"
     }
   ],
