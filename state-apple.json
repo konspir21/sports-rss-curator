@@ -1,6 +1,90 @@
 {
   "selected": [
     {
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
+      "link": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
+      "date": "2026-12-18T03:18:29+00:00",
+      "summary": "Repair site iFixit today took apart the  OLED   iPad mini  to see how it differs from prior &zwnj;iPad mini&zwnj; models.\n \n\n \n    \n \nAside from an all-new &zwnj;OLED&zwnj; display panel and an acoustic display, the new &zwnj;iPad mini&zwnj; is easier to repair. It uses standard Phillips screws throughout, so one screwdriver works for every screw. ",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/t/CLr1Eh52KdLhYIrNgBd24Ttx82Q=/2500x/article-new/2026/11/ipad-mini-8-black-friday.jpeg",
+      "categories": [
+        "iPad mini",
+        "OLED"
+      ],
+      "id": "7567c63d12f6f14a6a3e0922",
+      "selected_at": "2026-12-18T05:08:59.406182+00:00"
+    },
+    {
+      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "date": "2026-12-18T02:58:07+00:00",
+      "summary": "    OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "ac94efa8668d2308e8cf7fa8",
+      "selected_at": "2026-12-18T05:08:59.406182+00:00"
+    },
+    {
+      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "link": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+      "date": "2026-12-18T01:10:44+00:00",
+      "summary": "Anthropic  today updated Claude  with new voice-based features, including quick write and live translation. The new options are available in beta across the desktop and mobile apps.\n \n\n \n \n \nWith quick write, users can talk to Claude on almost any website or app and have Claude transcribe and edit. Shortcuts activate the feature, with one for direc",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+      "categories": [
+        "Anthropic"
+      ],
+      "id": "67a281f1ed69cd07ec415e0b",
+      "selected_at": "2026-12-18T05:08:59.406182+00:00"
+    },
+    {
+      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
+      "link": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
+      "date": "2026-12-18T00:46:09+00:00",
+      "summary": "The iPhone 18e will have a larger display and a  Dynamic Island  that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the  iPhone 18  and the iPhone 18e, based on the leaked dummies.\n \n\n \n \n \nIt looks like the iPhone 18e will adopt the same 6.3-inch display expected ",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18e-dummy-model-scaled.jpg",
+      "categories": [
+        "Featured",
+        "iPhone 17e",
+        "Dynamic Island"
+      ],
+      "id": "310ab85bf74d754c7aabfece",
+      "selected_at": "2026-12-18T05:08:59.406182+00:00"
+    },
+    {
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "link": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+      "date": "2026-12-18T00:09:50+00:00",
+      "summary": "Apple's upcoming  iPhone 18  could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged &zwnj;iPhone 18&zwnj; dummy model shared by Max Tech's Vadim Yuryev.\n \n\n \n \n \nThe dummy model has the same two vertical camera lenses as the  iPhone 17 , but with no raised area below them for an overall thinner profile. The",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
+      "categories": [
+        "Featured",
+        "iPhone 18"
+      ],
+      "id": "448a80af7881467d5c95fa93",
+      "selected_at": "2026-12-18T05:08:59.406182+00:00"
+    },
+    {
       "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
       "link": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
       "date": "2026-12-17T23:25:09+00:00",
@@ -2721,123 +2805,6 @@
         "PDF Editors"
       ],
       "id": "f695ca210187844e5451392f",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
-      "link": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
-      "date": "2026-12-15T03:01:19+00:00",
-      "summary": "     Update, 11:18 p.m. ET:  Apple has provided additional context on the account suspensions. See the company’s response at the end of the article. \n\n\n\n   Ars Technica   reports that several developers who left Russia years ago have had their Apple Developer accounts suspended as part of the company’s efforts to comply with new European Union sanc",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/Apple-reportedly-broke-the-law-by-ignoring-US-sanctions-on-apps.png?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "78214eaea72ee56af9c0c3c8",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "There are now more than half a million iPhone Duo-ready apps",
-      "link": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/",
-      "date": "2026-12-15T02:30:15+00:00",
-      "summary": "    Apple today revealed that the number of apps optimized for the iPhone Duo has surpassed the 500,000 mark. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "fdc009762c8dcfaa9b69f0d9",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "Apple Intelligence to get more powerful servers in 2027, per report",
-      "link": "https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report/",
-      "date": "2026-12-15T02:09:36+00:00",
-      "summary": "    According to Mark Gurman on his   Power On   newsletter, Apple is planning to upgrade the hardware behind its Private Cloud Compute infrastructure next year, in a move that will enable new and more powerful Apple Intelligence and Siri AI features. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/06/Apple-doesnt-use-your-data-to-train-Apple-Intelligence.jpg?quality=82&strip=all&w=1500",
-      "categories": [
-        "News"
-      ],
-      "id": "6bfe9c8a04b7347a2afdea8f",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "iOS 27.3 Features: Everything New in iOS 27.3",
-      "link": "https://www.macrumors.com/guide/ios-27-3-features/",
-      "date": "2026-12-15T01:18:21+00:00",
-      "summary": "Apple released iOS 27.3, introducing a long list of new features. iOS 27.3 is Apple's second major  iOS 27  update, and it brings new capabilities to  Siri  AI, expands  Apple Intelligence  to the Health app with an entirely revamped interface, and much more.\n \n\n \n \n \n Safari \n \nSafari has a  Vertical Tabs layout option  that can be activated in Sa",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/10/iOS-27.3-Feature.jpg",
-      "categories": [
-        "Featured",
-        "iOS 27"
-      ],
-      "id": "f52386ff908f356362bb593c",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "iOS 27.3 Lets You Buy App Subscriptions for Up to 100 People",
-      "link": "https://www.macrumors.com/2026/12/14/ios-27-3-group-subscriptions/",
-      "date": "2026-12-15T01:12:50+00:00",
-      "summary": "Alongside iOS 27.3, iPadOS 27.3, and macOS 27.3, Apple added a new  App Store  feature. Users can now  purchase subscriptions in bulk  in apps that support it, buying for up to 100 people at once. Apple says it's useful when teams, a group of collaborators, or employees at a small business need to use the same app.\n \n\n \n \n \nGroup Purchases lets a s",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/app-store-group-plan.jpg",
-      "categories": [
-        "iOS 27",
-        "App Store"
-      ],
-      "id": "b7c39738ad4e249b4c62f959",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors",
-      "link": "https://9to5mac.com/2026/12/14/daily-december-14-2026/",
-      "date": "2026-12-15T00:28:43+00:00",
-      "summary": "     Listen to a recap of the top stories of the day from   9to5Mac  . 9to5Mac Daily is available   on iTunes and Apple’s Podcasts app  ,   Stitcher  ,   TuneIn  ,   Google Play  , or through our   dedicated RSS feed   for Overcast and other podcast players.  \n\n\n\n   Sponsored by Lexar :  Meet Lexar Muse, the world’s thinnest portable SSD, featuring",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "ccababebea18888e61662a21",
-      "selected_at": "2026-12-15T13:29:30.627462+00:00"
-    },
-    {
-      "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
-      "link": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-      "date": "2026-12-15T00:23:14+00:00",
-      "summary": "iOS 27.3, iPadOS 27.3, and  macOS Golden Gate  27.3  bring Apple Intelligence features to China  for the first time.\n \n\n \n \n \n Apple Intelligence  launched in the United States with iOS 18.1, but Apple was not able to debut it in China until it partnered with a local AI maker (Alibaba) and got approval from Chinese regulators.\n \n\n \n&zwnj;Apple Inte",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories",
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-intelligence-china.jpg",
-      "categories": [
-        "iOS 27",
-        "Apple Intelligence",
-        "China"
-      ],
-      "id": "43b7bb4b45dd3b13f1b8e6de",
       "selected_at": "2026-12-15T13:29:30.627462+00:00"
     }
   ],
