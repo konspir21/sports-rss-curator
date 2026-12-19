@@ -1,6 +1,40 @@
 {
   "selected": [
     {
+      "title": "Ask ChatGPT and Claude the same question, then merge the answers, for $60",
+      "link": "https://www.macworld.com/article/3314044/ask-chatgpt-and-claude-the-same-question-then-merge-the-answers-for-60.html",
+      "date": "2026-12-19T08:00:49+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  EveryAI Box is an AI workspace that runs  ChatGPT, Claude, Gemini and Grok  side by side, and its Starter lifetime subscription is $59.99 (reg. $499). \n\n\n\n With only one chatbot open, you have nothing to check its answer against. To get a second opinion without paying for a second subscription, use",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314044-0-19962900-1797667249-EveryAI.jpg?quality=50&strip=all",
+      "categories": [
+        "AI",
+        "AI"
+      ],
+      "id": "0977dc30b8bbbcdfca8841a5",
+      "selected_at": "2026-12-19T10:30:12.129796+00:00"
+    },
+    {
+      "title": "PDF Reader Pro lets your Mac rewrite the text inside a PDF, and it’s $27.99",
+      "link": "https://www.macworld.com/article/3314030/pdf-reader-pro-lets-your-mac-rewrite-the-text-inside-a-pdf-and-its-27-99.html",
+      "date": "2026-12-19T08:00:00+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Drop the monthly Adobe Acrobat subscription and get a  PDF Reader Pro lifetime license for Mac for $27.99  (reg. $79.99) with code GIFT30. \n\n\n\n Preview can highlight and sign a PDF on your Mac, but it can’t change the words already on the page.  PDF Reader Pro  can. This Mac PDF editor rewrites tex",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314030-0-32729800-1797667269-PDF-Reader.jpg?quality=50&strip=all",
+      "categories": [
+        "PDF Editors",
+        "PDF Editors"
+      ],
+      "id": "37c053e7322799fcc1b9e945",
+      "selected_at": "2026-12-19T10:30:12.129796+00:00"
+    },
+    {
       "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
       "link": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
       "date": "2026-12-19T04:00:00+00:00",
@@ -2590,40 +2624,6 @@
         "Apple Inc, Desktop PCs, iPhone, Mac, Mobile, Smartphones"
       ],
       "id": "ffc33a0f9060ce6bc66bbb61",
-      "selected_at": "2026-12-16T17:38:13.151487+00:00"
-    },
-    {
-      "title": "AirPods Max 3: Everything to Expect",
-      "link": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/",
-      "date": "2026-12-16T09:00:10+00:00",
-      "summary": "Apple's next-generation AirPods Max could launch as soon as next year, following this year's update focused on the H2 chip and new audio features.\n \n\n \n \n \nApple  announced  the  AirPods Max 2  in March, adding the N2 chip, improved Active Noise Cancellation, a new amplifier, Adaptive Audio, Conversation Awareness, and Live Translation.\n \n\n \nAccord",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/AirPods-Max-3-Feature.jpg",
-      "categories": [
-        "AirPods Max",
-        "Featured"
-      ],
-      "id": "23463cc115ab0b0853452bc7",
-      "selected_at": "2026-12-16T17:38:13.151487+00:00"
-    },
-    {
-      "title": "Cut one subscription in 2027 with this $99.97 Office for Mac license",
-      "link": "https://www.macworld.com/article/3311620/cut-one-subscription-in-2027-with-this-99-97-office-for-mac-license.html",
-      "date": "2026-12-16T08:00:19+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Cancel Microsoft 365 and get Word, Excel, PowerPoint, and Outlook on your Mac with a lifetime  Microsoft Office Home &amp; Business 2021  license for $99.97 (reg. $219). \n\n\n\n Microsoft 365 renews every year whether you open Word once a week or once a month, and the cost doesn’t change based on how ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3311620-0-46562300-1797408018-mso-2021-hb-mac-1.jpg?quality=50&strip=all",
-      "categories": [
-        "Professional Software",
-        "Professional Software"
-      ],
-      "id": "ad826eee31deca6dcb8fb874",
       "selected_at": "2026-12-16T17:38:13.151487+00:00"
     }
   ],
