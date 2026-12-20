@@ -2044,22 +2044,6 @@
       ],
       "id": "39169d3510fd16e8e8f5fef2",
       "selected_at": "2026-12-17T10:27:54.638997+00:00"
-    },
-    {
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "link": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
-      "date": "2026-12-17T03:34:28+00:00",
-      "summary": "    Following the  announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "af1da39c73e3d39f404a629a",
-      "selected_at": "2026-12-17T10:27:54.638997+00:00"
     }
   ],
   "v02_initialized": true,
