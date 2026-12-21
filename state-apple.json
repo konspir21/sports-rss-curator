@@ -1,6 +1,23 @@
 {
   "selected": [
     {
+      "title": "Turn your iPhone into a document scanner for a one-time $24.97",
+      "link": "https://www.macworld.com/article/3314308/turn-your-iphone-into-a-document-scanner-for-a-one-time-24-97.html",
+      "date": "2026-12-21T08:00:38+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Put the flatbed away and get an  iScanner lifetime subscription for $24.97  (reg. $199.90). \n\n\n\n Receipts, signed forms, and handwritten notes all have to be converted to PDFs eventually. A quick phone photo usually comes out crooked, shadowed, and hard to read. Never again with  iScanner, an iPhon",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314308-0-66093500-1797840037-iScanner_24526e.jpg?quality=50&strip=all",
+      "categories": [
+        "PDF Editors",
+        "PDF Editors"
+      ],
+      "id": "e653a6bfb69c0f7731e94300",
+      "selected_at": "2026-12-21T11:07:30.492684+00:00"
+    },
+    {
       "title": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
       "link": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
       "date": "2026-12-20T22:21:43+00:00",
@@ -1148,74 +1165,6 @@
       ],
       "id": "4233657397cb0285907ce9fd",
       "selected_at": "2026-12-18T16:51:53.782020+00:00"
-    },
-    {
-      "title": "Best external SSD for Mac 2027: Top drives tested",
-      "link": "https://www.macworld.com/article/668458/best-external-ssd-for-mac.html",
-      "date": "2026-12-18T09:01:00+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n An external SSD is an easy way to expand your Mac’s storage, carry files between devices and keep backups close at hand. Compared with mechanical hard drives, SSDs generally offer faster transfers in smaller, lighter designs. Most portable models take power directly from your Mac, making them convenient ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/11/668458-0-91051600-1794306555-Best-SSD-for-Mac.jpg?quality=50&strip=all",
-      "categories": [
-        "Storage",
-        "Storage"
-      ],
-      "id": "2371d6de0e952332143d3217",
-      "selected_at": "2026-12-18T11:21:38.379032+00:00"
-    },
-    {
-      "title": "Customize macOS beyond System Settings with MacPilot for $27.99",
-      "link": "https://www.macworld.com/article/3311792/customize-macos-beyond-system-settings-with-macpilot-for-27-99.html",
-      "date": "2026-12-18T08:00:55+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  MacPilot puts more than  1,200 hidden macOS settings in one app , and a lifetime license is $27.99 (reg. $99) with code  GIFT30 . \n\n\n\n Changing a  hidden macOS setting  usually means looking up a Terminal command, pasting it in, and hoping you typed it right. If you’d rather click a checkbox, MacPi",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3311792-0-05990600-1797580855-MacPilot.jpg?quality=50&strip=all",
-      "categories": [
-        "Personal Software",
-        "Personal Software"
-      ],
-      "id": "1dee8408eac99f593696b5b7",
-      "selected_at": "2026-12-18T11:21:38.379032+00:00"
-    },
-    {
-      "title": "Code GIFT30 cuts a lifetime of Office 2024 Professional Plus to $39.97",
-      "link": "https://www.macworld.com/article/3311752/code-gift30-cuts-a-lifetime-of-office-2024-professional-plus-to-49-97.html",
-      "date": "2026-12-18T08:00:23+00:00",
-      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Use code  GIFT30  to  get Word, Excel, Access, and more on one Windows PC  with a lifetime Microsoft Office 2024 Professional Plus license for $39.97 (reg. $249.99). \n\n\n\n Office for Mac has Word, Excel, and PowerPoint, but it has never included  Access, Microsoft’s database app . If you run Windows",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3311752-0-72875900-1797580822-mso-2024-Pro-Plus-2.jpg?quality=50&strip=all",
-      "categories": [
-        "Professional Software",
-        "Professional Software"
-      ],
-      "id": "a97ad4e393717a8f7ea6d3cb",
-      "selected_at": "2026-12-18T11:21:38.379032+00:00"
-    },
-    {
-      "title": "Claude brings free AI-powered dictation to almost every Mac app",
-      "link": "https://www.cultofmac.com/news/claude-brings-free-ai-powered-dictation-almost-every-mac-app",
-      "date": "2026-12-18T04:15:38+00:00",
-      "summary": "   \n Claude is challenging Wispr Flow on Mac with quick write that lets you dictate, edit, and draft polished text in almost any app. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/07/Claude-Code-Desktop-Simulator-.jpg",
-      "categories": [
-        "News",
-        "Claude"
-      ],
-      "id": "87ec0d5ce1ed632ec15d655b",
-      "selected_at": "2026-12-18T11:21:38.379032+00:00"
     }
   ],
   "v02_initialized": true,
