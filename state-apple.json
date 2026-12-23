@@ -1,6 +1,119 @@
 {
   "selected": [
     {
+      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "link": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+      "date": "2026-12-23T00:53:40+00:00",
+      "summary": "    You can now string Christmas lights around the “Control computer” field in  ChatGPT Skydive  on your Mac. Here’s how to turn them on. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-christmas-lights.webp?w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "f2d48e936a23e4b9dcbee202",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
+      "title": "Anyone can buy your home address right now – here’s how to fix that",
+      "link": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
+      "date": "2026-12-22T23:00:00+00:00",
+      "summary": "    You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data. \n\n\n\n There are over 4,000 companies involved in a $200 billion industry bui",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&strip=all&w=1200",
+      "categories": [
+        "News"
+      ],
+      "id": "3a613287b13fa28e5697ea7b",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
+      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "link": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "date": "2026-12-22T22:26:02+00:00",
+      "summary": "    If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "a1da524a88fd892137a5e3cf",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
+      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+      "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+      "date": "2026-12-22T22:24:53+00:00",
+      "summary": "The redesigned Apple Health app in iOS 27.3 has a new option to order a series of blood tests for &#36;119, with the results added to the Health app to influence Health Age. Earlier this month, I paid the fee, scheduled an appointment, and had my blood drawn to see what it was like, exactly what's tested, and how Apple uses the resulting data.\n \n\n ",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
+      "categories": [
+        "Featured",
+        "Apple Health"
+      ],
+      "id": "119bfa60bc6c8bbab30667a3",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
+      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+      "date": "2026-12-22T22:00:35+00:00",
+      "summary": "    Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with  iOS 27.3 . The feature lets Apple warn you about emergencies like earthquakes and floods over Wi-Fi or cellular data. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-enhanced-safety-alerts-canada.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "3eab6a5ef82ebef55a277d63",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
+      "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+      "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+      "date": "2026-12-22T21:48:30+00:00",
+      "summary": "    Two more Apple Arcade games now take advantage of both displays on iPhone Duo. Today’s updates bring our running list to 43 games and counting. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "e7aa52bd3f05b1acf89a473c",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
+      "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+      "date": "2026-12-22T21:43:27+00:00",
+      "summary": "    Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with  iOS 27.3.1  and iPadOS 27.3.1. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-17-pro-pro-max-orange-blue.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "a1931697ebeb3d7312b3941e",
+      "selected_at": "2026-12-23T01:47:00.384687+00:00"
+    },
+    {
       "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
       "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
       "date": "2026-12-22T21:39:27+00:00",
@@ -1737,22 +1850,6 @@
       ],
       "id": "43bdc11bbfa1a2c03b9fb338",
       "selected_at": "2026-12-20T12:48:11.724654+00:00"
-    },
-    {
-      "title": "Apple says its Siri team is building the ‘next generation of agents’",
-      "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
-      "date": "2026-12-19T22:11:01+00:00",
-      "summary": "    Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.” \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "5f3d920d0fd42bf8ea75504a",
-      "selected_at": "2026-12-19T22:18:18.722078+00:00"
     }
   ],
   "v02_initialized": true,
