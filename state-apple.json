@@ -1,6 +1,22 @@
 {
   "selected": [
     {
+      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "link": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+      "date": "2026-12-25T01:33:46+00:00",
+      "summary": "    Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. \n\n\n\n \n\n\n\n   9to5Mac",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "ebd6dcc9815173eb2661600c",
+      "selected_at": "2026-12-25T07:01:55.182174+00:00"
+    },
+    {
       "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
       "link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
       "date": "2026-12-24T21:52:13+00:00",
@@ -2065,40 +2081,6 @@
       ],
       "id": "3d5306bdbb54e2ad35a8b6cf",
       "selected_at": "2026-12-22T08:58:35.525250+00:00"
-    },
-    {
-      "title": "New concept video offers fresh look at next-gen AirPods Pro",
-      "link": "https://www.cultofmac.com/news/airpods-pro-4-concept-video",
-      "date": "2026-12-22T01:26:07+00:00",
-      "summary": "   \n The latest video from Jon Prosser shows how Apple's next-generation AirPods Pro earbuds with cameras might work. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/AirPods-Pro-4-concept-art.jpg.webp",
-      "categories": [
-        "News",
-        "AirPods Pro",
-        "Apple rumors"
-      ],
-      "id": "3e5221dafbe1fad5e0340bc1",
-      "selected_at": "2026-12-22T08:58:35.525250+00:00"
-    },
-    {
-      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
-      "link": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
-      "date": "2026-12-22T00:43:15+00:00",
-      "summary": "Meta  today launched the Muse Network , which allows your Muse AI assistant to talk to the Muse AI assistant of another person, taking over back-and-forth planning tasks like finding out when two people are free for dinner.\n \n\n \n \n \n When you connect with someone, your Muse can work with their Muse to handle the back-and-forth logistics that used t",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse-network.jpg",
-      "categories": [
-        "Meta"
-      ],
-      "id": "34e70a0a586b392079084af7",
-      "selected_at": "2026-12-22T02:12:43.356999+00:00"
     }
   ],
   "v02_initialized": true,

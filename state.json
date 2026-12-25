@@ -1,6 +1,42 @@
 {
   "selected": [
     {
+      "title": "Football Meets Data: Πώς λειτουργεί ο υπερυπολογιστής, τι δεδομένα αναλύει και πώς καταλήγει σε ποσοστά",
+      "link": "https://www.gazzetta.gr/football/superleague/2597604/football-meets-data-pos-leitoyrgei-o-yperypologistis-ti-dedomena",
+      "date": "2026-12-25T06:43:16+00:00",
+      "summary": "Το Gazzetta σας εξηγεί πώς λειτουργεί ο περίφημος υπερυπολογιστής του Football Meets Data, ώστε να δίνει πιθανότητες αποτελεσμάτων, προκρίσεων και κατακτήσεων.",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/nike_ball.jpg?itok=WJ-albl6",
+      "categories": [
+        "Superleague",
+        "Ποδόσφαιρο"
+      ],
+      "id": "8099c51889738c27a693c570",
+      "selected_at": "2026-12-25T07:01:55.229831+00:00"
+    },
+    {
+      "title": "Premier League: Όταν η Μπράιτον έχασε 18-0 από τη Νόριτς, παίζοντας με... θεατές",
+      "link": "https://www.gazzetta.gr/football/premier-league/2598083/premier-league-otan-i-mpraiton-ehase-18-0-apo-ti-norits-paizontas",
+      "date": "2026-12-25T06:26:28+00:00",
+      "summary": "Τα Χριστούγεννα του 1940, Νόριτς και Μπράιτον πρωταγωνίστηαν σε ένα παιχνίδι που έμεινε στην ιστορία, καθώς έληξε με το απίθανο 18-0!",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/norwich_brighton_1940.jpg?itok=u7eGilmR",
+      "categories": [
+        "Premier League",
+        "Μπράιτον",
+        "Νόριτς",
+        "Ποδόσφαιρο"
+      ],
+      "id": "1f7b1462ff299cc9bcc2a344",
+      "selected_at": "2026-12-25T07:01:55.229831+00:00"
+    },
+    {
       "title": "Τουρκία: Όλες οι ομάδες των «16» στο Κύπελλο αγωνίζονται στη Super Lig",
       "link": "https://www.gazzetta.gr/football/super-league-toyrkias/2598057/toyrkia-oles-oi-omades-ton-16-sto-kypello-agonizontai-sti",
       "date": "2026-12-24T20:25:04+00:00",
@@ -1831,20 +1867,6 @@
       ],
       "id": "a99d187ebf75f30eb28aca95",
       "selected_at": "2026-12-22T16:39:15.322361+00:00"
-    },
-    {
-      "title": "Ολυμπιακός: Πρώτα το ντέρμπι με την ΑΕΚ και μετά οι μεταγραφές",
-      "link": "http://www.sport-fm.gr/article/5169301",
-      "date": "2026-12-22T05:27:00+00:00",
-      "summary": "Ο Ολυμπιακός επικεντρώνεται στο ντέρμπι με την ΑΕΚ στο Καραϊσκάκη, με τον Ιμανόλ να καταστρώνει τα πλάνα του και τους Πειραιώτες να εξετάζουν έως πέντε μεταγραφικές κινήσεις.",
-      "sources": [
-        "Sport-FM Football"
-      ],
-      "weight": 1.0,
-      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/22/7189396_073015.jpg?w=880&f=bicubic",
-      "categories": [],
-      "id": "d20373d983e3ec4c36d2e5b5",
-      "selected_at": "2026-12-22T08:58:35.528163+00:00"
     }
   ],
   "v02_initialized": true,
