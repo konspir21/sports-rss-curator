@@ -1,6 +1,43 @@
 {
   "selected": [
     {
+      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+      "date": "2026-12-25T22:28:40+00:00",
+      "summary": "    Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "b110099376d09ac4a3858ef1",
+      "selected_at": "2026-12-26T00:04:59.796498+00:00"
+    },
+    {
+      "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+      "link": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
+      "date": "2026-12-25T21:00:12+00:00",
+      "summary": "If you got a new iPhone or iPad for Christmas and don't have enough iCloud storage to back up your old device, Apple will give you the extra space you need for free.\n \n\n \n \n \nApple  introduced the feature  with iOS 15. It works whether you've filled up your free 5GB of storage or reached the limit of a paid iCloud+ plan.\n \n\n \nTo create a  temporary",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/07/General-iCloud-App-Feature.jpg",
+      "categories": [
+        "Apple",
+        "Rumors",
+        "Mac",
+        "iOS",
+        "iPhone",
+        "iPad"
+      ],
+      "id": "bf6f110536db9ae9deecd684",
+      "selected_at": "2026-12-26T00:04:59.796498+00:00"
+    },
+    {
       "title": "Unwrapped New AirPods? Try These 5 Tips First",
       "link": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips/",
       "date": "2026-12-25T15:00:13+00:00",
@@ -1446,201 +1483,6 @@
       ],
       "id": "f2d48e936a23e4b9dcbee202",
       "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "Anyone can buy your home address right now – here’s how to fix that",
-      "link": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
-      "date": "2026-12-22T23:00:00+00:00",
-      "summary": "    You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data. \n\n\n\n There are over 4,000 companies involved in a $200 billion industry bui",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&strip=all&w=1200",
-      "categories": [
-        "News"
-      ],
-      "id": "3a613287b13fa28e5697ea7b",
-      "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
-      "link": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
-      "date": "2026-12-22T22:26:02+00:00",
-      "summary": "    If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "a1da524a88fd892137a5e3cf",
-      "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
-      "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
-      "date": "2026-12-22T22:24:53+00:00",
-      "summary": "The redesigned Apple Health app in iOS 27.3 has a new option to order a series of blood tests for &#36;119, with the results added to the Health app to influence Health Age. Earlier this month, I paid the fee, scheduled an appointment, and had my blood drawn to see what it was like, exactly what's tested, and how Apple uses the resulting data.\n \n\n ",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
-      "categories": [
-        "Featured",
-        "Apple Health"
-      ],
-      "id": "119bfa60bc6c8bbab30667a3",
-      "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
-      "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
-      "date": "2026-12-22T22:00:35+00:00",
-      "summary": "    Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with  iOS 27.3 . The feature lets Apple warn you about emergencies like earthquakes and floods over Wi-Fi or cellular data. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-enhanced-safety-alerts-canada.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "3eab6a5ef82ebef55a277d63",
-      "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
-      "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
-      "date": "2026-12-22T21:48:30+00:00",
-      "summary": "    Two more Apple Arcade games now take advantage of both displays on iPhone Duo. Today’s updates bring our running list to 43 games and counting. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "e7aa52bd3f05b1acf89a473c",
-      "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
-      "link": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
-      "date": "2026-12-22T21:43:27+00:00",
-      "summary": "    Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with  iOS 27.3.1  and iPadOS 27.3.1. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-17-pro-pro-max-orange-blue.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "a1931697ebeb3d7312b3941e",
-      "selected_at": "2026-12-23T01:47:00.384687+00:00"
-    },
-    {
-      "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
-      "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
-      "date": "2026-12-22T21:39:27+00:00",
-      "summary": "    With macOS 27.3 released last week,  Apple News+  subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-news-app-icon.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "3f3230c3f053de2e4eec1125",
-      "selected_at": "2026-12-22T21:41:35.460465+00:00"
-    },
-    {
-      "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
-      "link": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-      "date": "2026-12-22T21:21:35+00:00",
-      "summary": "    Apple says turning on Siri AI in the Home app could leave some third-party smart home accessories without Siri. The warning comes a week after  HomePod software 27.3  brought Siri AI to HomePod mini 2. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-pink-siri.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "aa4c23a583b3f9adc3c3970d",
-      "selected_at": "2026-12-22T21:41:35.460465+00:00"
-    },
-    {
-      "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
-      "link": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
-      "date": "2026-12-22T20:27:02+00:00",
-      "summary": "    OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac. It also works the other way around. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-microsoft-office-excel-budget.png?w=1366",
-      "categories": [
-        "News"
-      ],
-      "id": "642e76332a544e7468f6a7fc",
-      "selected_at": "2026-12-22T21:41:35.460465+00:00"
-    },
-    {
-      "title": "First iOS 27.4 beta arrives with new features and tweaks",
-      "link": "https://www.macworld.com/article/3314109/first-ios-27-4-beta-arrives-with-new-features-and-tweaks.html",
-      "date": "2026-12-22T20:24:53+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  Update December 22:   Apple has released revised versions of the OS 27.4 betas.   \n\n\n\n As is tradition, Apple began the beta tests of iOS 27.4 the day after iOS 27.3 was released. This update is expected to be relatively small in comparison, but Apple might release the Siri Recap and Live Rewind feature",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts",
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314109-0-31816900-1797366179-ios27-4-hero.jpg?quality=50&strip=all",
-      "categories": [
-        "iOS, Mobile",
-        "iOS, Mobile"
-      ],
-      "id": "9b0a8f2fbf8a220aa4103db8",
-      "selected_at": "2026-12-22T21:41:35.460465+00:00"
-    },
-    {
-      "title": "iOS 27 lets you use two iPhones with the same phone number",
-      "link": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
-      "date": "2026-12-22T20:21:24+00:00",
-      "summary": "     9to5Mac is brought to you by Tello Mobile. Switching to  Tello Mobile  can bring the cost of your plan down to as little as $5 a month, or an unlimited plan for just $25 a month, all on America’s largest 5G network. See all of the available plans at  tello.com .  \n\n\n\n Among iOS 27’s many new features is a great change for anyone with multiple ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iPhone-18-Pro-homescreen.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "45aeb38c041fc1fc99b38ed4",
-      "selected_at": "2026-12-22T21:41:35.460465+00:00"
-    },
-    {
-      "title": "Apple ordered to publicly acknowledge App Store violations in South Korea",
-      "link": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
-      "date": "2026-12-22T20:20:17+00:00",
-      "summary": "    Following a  recent ruling  by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "7083eeed9562e55e962ec4e0",
-      "selected_at": "2026-12-22T21:41:35.460465+00:00"
     }
   ],
   "v02_initialized": true,
