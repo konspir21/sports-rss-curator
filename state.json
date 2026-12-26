@@ -1,6 +1,27 @@
 {
   "selected": [
     {
+      "title": "Super League: Αυτό το Πρωτάθλημα ποιoς θα το πάρει; (poll)",
+      "link": "https://www.gazzetta.gr/football/superleague/2597461/super-league-ayto-protathlima-poios-tha-parei-poll",
+      "date": "2026-12-26T18:15:00+00:00",
+      "summary": "Το Gazzetta ζητά τη ψήφο των αναγνωστών του για την ομάδα που θεωρούν ότι θα βγει φέτος πρωταθλήτρια στη Superleague!",
+      "sources": [
+        "Gazzetta Football"
+      ],
+      "weight": 1.1,
+      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/poll_protathlitis2027_article.jpg?itok=_1raJPM3",
+      "categories": [
+        "Superleague",
+        "Ολυμπιακός",
+        "Παναθηναϊκός",
+        "ΑΕΚ",
+        "ΠΑΟΚ",
+        "Ποδόσφαιρο"
+      ],
+      "id": "4263203a484aa9b173af70d2",
+      "selected_at": "2026-12-26T21:04:21.334212+00:00"
+    },
+    {
       "title": "Παναθηναϊκός: Η θέα μέσα από τον Βοτανικό",
       "link": "https://www.gazzetta.gr/football/superleague/2598308/panathinaikos-i-thea-mesa-apo-ton-botaniko",
       "date": "2026-12-26T17:32:48+00:00",
@@ -2026,136 +2047,6 @@
       ],
       "id": "c2288e6da567ebbe68e82ceb",
       "selected_at": "2026-12-24T01:01:19.573340+00:00"
-    },
-    {
-      "title": "Ολυμπιακός - ΑΕΚ 1-1: Τα highlights του συγκλονιστικού ντέρμπι",
-      "link": "https://www.gazzetta.gr/football/superleague/2597832/olympiakos-aek-1-1-ta-highlights-toy-sygklonistikoy-ntermpi",
-      "date": "2026-12-23T20:35:40+00:00",
-      "summary": "Το γκολ του Ρόκα, η απάντηση του Ρότα στο 98' και οι καλύτερες στιγμές του ντέρμπι Ολυμπιακός - ΑΕΚ 1-1.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/olympiakos_-_aek.jpg?itok=c0-Wxi4i",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "ΑΕΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "73af1073513ec8d533bfc018",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
-    },
-    {
-      "title": "Παναθηναϊκός - Ολυμπιακός: Πιθανά τρία ντέρμπι αιωνίων σε 11-12 μέρες",
-      "link": "https://www.gazzetta.gr/football/superleague/2597805/panathinaikos-olympiakos-pithana-tria-ntermpi-aionion-se-11-12-meres",
-      "date": "2026-12-23T19:15:16+00:00",
-      "summary": "Το διάστημα 31 Γενάρη - 12 Φεβρουαρίου είναι πιθανό να γίνουν τρία ντέρμπι Ολυμπιακός - Παναθηναϊκός.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/olympiakos_-_panathinaikos_1.jpg?itok=pdJVAyKC",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "Παναθηναϊκός",
-        "Ποδόσφαιρο"
-      ],
-      "id": "feea51fa6ba9ecd280ef16a9",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
-    },
-    {
-      "title": "Ο ΠΑΟΚ κόντρα στον Παναθηναϊκό στα προημιτελικά του Superbet Κυπέλλου Ελλάδας",
-      "link": "https://www.athletiko.gr/o-paok-kontra-ston-panathinaiko-sta-proimitelika-toy-superbet-kypelloy-elladas-124563",
-      "date": "2026-12-23T18:57:00+00:00",
-      "summary": "    Τον χαρακτηρισμό του φαβορί απέναντι στην ΑΕΛ επιβεβαίωσε ο ΠΑΟΚ. Επικράτησε 4-0 στο γήπεδο της Τούμπας για τα playoffs του Superbet Κυπέλλου Ελλάδας ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/49/pao5498634.jpg?crop=2048,1152,1,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "7bbebba1a7dca7a52f54a1d5",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
-    },
-    {
-      "title": "Προημιτελικά Κυπέλλου: Παναθηναϊκός - ΠΑΟΚ και στο βάθος Ολυμπιακός",
-      "link": "https://www.gazzetta.gr/football/kypello-elladas/2597795/proimitelika-kypelloy-panathinaikos-paok-kai-sto-bathos-olympiakos",
-      "date": "2026-12-23T18:55:05+00:00",
-      "summary": "Ο ΠΑΟΚ θα αντιμετωπίσει στα προημιτελικά του Κυπέλλου τον Παναθηναϊκό κι ο νικητής στα ημιτελικά τον Ολυμπιακό ή την Καλαμάτα. Οι ημερομηνίες των παιχνιδιών.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/panathinaikos_-_paok_1.jpg?itok=04cF6f82",
-      "categories": [
-        "Κύπελλο Ελλάδας",
-        "Παναθηναϊκός",
-        "Ολυμπιακός",
-        "ΠΑΟΚ",
-        "ΑΕΚ",
-        "Άρης",
-        "Αστέρας Τρίπολης",
-        "Καλαμάτα",
-        "Ατρόμητος Αθηνών",
-        "Ποδόσφαιρο"
-      ],
-      "id": "11c5b10c9c9158e78d8138b6",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
-    },
-    {
-      "title": "Superbet Κύπελλο Ελλάδας: Τα τέσσερα ζευγάρια των προημιτελικών και το μονοπάτι μέχρι τον τελικό",
-      "link": "https://www.athletiko.gr/superbet-kypello-elladas-ta-tessera-zeygaria-ton-proimitelikon-kai-to-monopati-mechri-ton-teliko-124548",
-      "date": "2026-12-23T18:55:00+00:00",
-      "summary": "    Η φάση των playoffs του Superbet Κυπέλλου Ελλάδας ολοκληρώθηκε την Τετάρτη (23/12) και έτσι σχηματίστηκε το μονοπάτι μέχρι και τον τελικό της ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/49/5499144.jpg?crop=2048,1151,0,107",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "f61fce8971828845da5abe5f",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
-    },
-    {
-      "title": "Ολυμπιακός - ΑΕΚ: Οι μεγάλες ευκαιρίες με Ζότα και Ζίνι στο ξεκίνημα του ντέρμπι",
-      "link": "https://www.gazzetta.gr/football/superleague/2597780/olympiakos-aek-oi-megales-eykairies-me-zota-kai-zini-sto-xekinima-toy",
-      "date": "2026-12-23T18:14:44+00:00",
-      "summary": "Τεράστιες ευκαιρίες για Ολυμπιακό και ΑΕΚ στα πρώτα λεπτά του ντέρμπι στο Φάληρο.",
-      "sources": [
-        "Gazzetta Football"
-      ],
-      "weight": 1.1,
-      "image": "https://www.gazzetta.gr/sites/default/files/styles/article_main_image/public/2026-12/zini_2.jpg?itok=iDAvkQ6T",
-      "categories": [
-        "Superleague",
-        "Ολυμπιακός",
-        "ΑΕΚ",
-        "Ποδόσφαιρο"
-      ],
-      "id": "aebdfdef14e0c7e59d71aec9",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
-    },
-    {
-      "title": "Κηφισιά - Καλαμάτα 0-1: Τα highlights από την πρόκριση της «μαύρης θύελλας» στα προημιτελικά Κυπέλλου",
-      "link": "https://www.athletiko.gr/kifisia-kalamata-0-1-ta-highlights-apo-tin-prokrisi-tis-mayris-thyellas-sta-proimitelika-kypelloy-124545",
-      "date": "2026-12-23T17:42:00+00:00",
-      "summary": "    Στους «8» του Κυπέλλου Ελλάδας προκρίθηκε η Καλαμάτα. Οι «ασπρόμαυροι» νίκησαν 1-0 την Κηφισιά στο «Απόστολος Νικολαΐδης» και θα αντιμετωπίσουν τον ... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/49/kifisia-kalamata5518421.jpg?crop=2048,1151,0,107",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "84f729062f4ac4c56dbe5599",
-      "selected_at": "2026-12-23T20:52:30.854851+00:00"
     }
   ],
   "v02_initialized": true,
