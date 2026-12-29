@@ -1,6 +1,48 @@
 {
   "selected": [
     {
+      "title": "Μέσι: Νέα επένδυση στο ποδόσφαιρο με την απόκτηση ομάδας futsal",
+      "link": "http://www.sport-fm.gr/article/5170442",
+      "date": "2026-12-28T23:13:00+00:00",
+      "summary": "Την ομάδα futsal που εδρεύει στο Αλικάντε της Ισπανίας, Νουέβα Έλντα αγόρασε ο Λιονέλ Μέσι.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/29/ap26306111253803_011807.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "ba69ffa8aae7170799b4f9cb",
+      "selected_at": "2026-12-29T03:18:46.931586+00:00"
+    },
+    {
+      "title": "Τριάρα και +6 για την αήττητη Πόρτο!",
+      "link": "http://www.sport-fm.gr/article/5170441",
+      "date": "2026-12-28T22:56:00+00:00",
+      "summary": "Η Πόρτο νίκησε με 3-1 τη Νασιονάλ και συνέχισε την εκπληκτική της πορεία στο φετινό πρωτάθλημα Πορτογαλίας, ενώ πολύτιμο διπλό πήρε η Μπράγκα στην έδρα της Μαρίτιμο.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/29/haqjzl0wyaaaunc_005629.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "6b840d88ac0463ef7d58ff88",
+      "selected_at": "2026-12-29T03:18:46.931586+00:00"
+    },
+    {
+      "title": "Στο κάδρο και ο Έλον Μασκ για το μετοχικό σχήμα της Μάντσεστερ Γιουνάιτεντ",
+      "link": "http://www.sport-fm.gr/article/5170438",
+      "date": "2026-12-28T22:06:00+00:00",
+      "summary": "Η Μάντσεστερ Γιουνάιτεντ αναζητά νέους επενδυτές, με τον Έλον Μασκ να βρίσκεται μεταξύ των προσώπων που θα μπορούσαν να αποκτήσουν μετοχική συμμετοχή στον αγγλικό σύλλογο, σύμφωνα με δημοσιεύματα.",
+      "sources": [
+        "Sport-FM Football"
+      ],
+      "weight": 1.0,
+      "image": "https://resources.sport-fm.gr/supersportFM/images/news/26/12/29/elon-musk-spacex-dimosieumata-_000642.jpg?w=880&f=bicubic",
+      "categories": [],
+      "id": "7bc105b00d63e40a75f71bc1",
+      "selected_at": "2026-12-29T03:18:46.931586+00:00"
+    },
+    {
       "title": "Ολυμπιακός: Προσφέρει 4 εκατ. ευρώ για Ινόχο σύμφωνα με τους Ισπανούς",
       "link": "https://www.gazzetta.gr/football/superleague/2598735/olympiakos-prosferei-4-ekat-eyro-gia-inoho-symfona-me-toys-ispanoys",
       "date": "2026-12-28T20:31:49+00:00",
@@ -2047,22 +2089,6 @@
       "categories": [],
       "id": "f6611c9ed08f36bcb07449f1",
       "selected_at": "2026-12-26T11:57:55.029625+00:00"
-    },
-    {
-      "title": "Δεν τα λες και... χαρούμενα Χριστούγεννα: Οι Χιτ του Αντετοκούνμπο διασύρθηκαν από τους Σέλτικς με 46 πόντους διαφορά",
-      "link": "https://www.athletiko.gr/den-ta-les-kai-charoymena-christoygenna-oi-chit-toy-antetokoynmpo-diasyrthikan-apo-toys-seltiks-me-46-pontoys-diafora-124822",
-      "date": "2026-12-25T22:03:00+00:00",
-      "summary": "    Οι Μπόστον Σέλτικς δεν έδειξαν κανένα έλεος στους Μαϊάμι Χιτ, το βράδυ της Παρασκευής (25/12). Τους έκαναν... μία χαψιά κι απέδειξαν με πειστικό τρόπο... ",
-      "sources": [
-        "Athletiko"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.athletiko.gr/portal-img/feedimage/49/gettyimages-2310748044.jpg?crop=2048,1152,0,0",
-      "categories": [
-        "athletiko"
-      ],
-      "id": "9b2a421eee81b7cb6e02479b",
-      "selected_at": "2026-12-26T00:04:59.772242+00:00"
     }
   ],
   "v02_initialized": true,

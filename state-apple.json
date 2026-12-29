@@ -1,6 +1,77 @@
 {
   "selected": [
     {
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "link": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "date": "2026-12-28T22:15:19+00:00",
+      "summary": "    The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "a41675c83db52f340ceeef59",
+      "selected_at": "2026-12-29T03:18:46.934531+00:00"
+    },
+    {
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "link": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "date": "2026-12-28T21:43:44+00:00",
+      "summary": "There is a bug tied to Apple's latest  AirPods Pro 3 firmware  that is quietly filling up iPhone storage on some devices.\n \n\n \n \n \nApple's firmware catalog has a malformed entry for the  AirPods Pro 3 , causing iPhones to think a new firmware update is continually available. When the &zwnj;AirPods Pro 3&zwnj; are connected to an iPhone, the iPhone ",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
+      "categories": [
+        "AirPods Pro",
+        "Featured",
+        "AirPods Pro 3"
+      ],
+      "id": "40ae3b951b3d9b3d2268385b",
+      "selected_at": "2026-12-29T03:18:46.934531+00:00"
+    },
+    {
+      "title": "How to Return an Apple Christmas Gift Without a Receipt",
+      "link": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
+      "date": "2026-12-28T21:00:12+00:00",
+      "summary": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back.\n \n\n \n  In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the gift came from Amazon, Best Buy, or another retailer, you'll need to return it ther",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
+      "categories": [
+        "Apple",
+        "Rumors",
+        "Mac",
+        "iOS",
+        "iPhone",
+        "iPad"
+      ],
+      "id": "2c7f0e6863189fb3d456ff3e",
+      "selected_at": "2026-12-29T03:18:46.934531+00:00"
+    },
+    {
+      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "link": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+      "date": "2026-12-28T20:50:38+00:00",
+      "summary": "    Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my  MX Master 4  made copying text on my Mac a whole lot easier. Here’s how I set it up. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mx-master-textsniper.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "5b6724a918cc26e4c35cf355",
+      "selected_at": "2026-12-29T03:18:46.934531+00:00"
+    },
+    {
       "title": "Apple wins document order against OpenAI, but must narrow its searches",
       "link": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
       "date": "2026-12-28T19:29:00+00:00",
@@ -760,59 +831,6 @@
       ],
       "id": "0c012c94f914869728f8c55c",
       "selected_at": "2026-12-26T05:42:33.485798+00:00"
-    },
-    {
-      "title": "What the App Store reveals about how people spent Christmas Day",
-      "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-      "date": "2026-12-26T03:14:29+00:00",
-      "summary": "    One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. \n\n\n\n A lot of consumer electronics these days require downloading an app just to get started. This year, the App Store also offers a pretty good indication of how families spent time together ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "fc03360efdc763f71ae3e3a2",
-      "selected_at": "2026-12-26T05:42:33.485798+00:00"
-    },
-    {
-      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
-      "date": "2026-12-25T22:28:40+00:00",
-      "summary": "    Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "b110099376d09ac4a3858ef1",
-      "selected_at": "2026-12-26T00:04:59.796498+00:00"
-    },
-    {
-      "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "link": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
-      "date": "2026-12-25T21:00:12+00:00",
-      "summary": "If you got a new iPhone or iPad for Christmas and don't have enough iCloud storage to back up your old device, Apple will give you the extra space you need for free.\n \n\n \n \n \nApple  introduced the feature  with iOS 15. It works whether you've filled up your free 5GB of storage or reached the limit of a paid iCloud+ plan.\n \n\n \nTo create a  temporary",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/07/General-iCloud-App-Feature.jpg",
-      "categories": [
-        "Apple",
-        "Rumors",
-        "Mac",
-        "iOS",
-        "iPhone",
-        "iPad"
-      ],
-      "id": "bf6f110536db9ae9deecd684",
-      "selected_at": "2026-12-26T00:04:59.796498+00:00"
     }
   ],
   "v02_initialized": true,
