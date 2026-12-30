@@ -1,6 +1,118 @@
 {
   "selected": [
     {
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "date": "2026-12-30T00:14:24+00:00",
+      "summary": "    Earlier this month,  Apple detailed its plans  to comply with new age assurance legislation taking effect in California. In a  new support document  published today, the company has officially revealed more information — and says that changes take effect today. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "361a7975c60441a3c6fdbe43",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
+      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+      "date": "2026-12-29T23:05:08+00:00",
+      "summary": "    Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "86e4a47376af6a4a799e9d19",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
+      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+      "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+      "date": "2026-12-29T21:16:50+00:00",
+      "summary": "    Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-03.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "2055cc562d46f7d60fd990ff",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
+      "title": "HomeView is getting a new wall mount option with one key advantage",
+      "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+      "date": "2026-12-29T20:13:56+00:00",
+      "summary": "    If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "8dd2ced59bff101a14085876",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
+      "title": "watchOS 27 has three new updates for Apple Watch faces",
+      "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
+      "date": "2026-12-29T20:11:12+00:00",
+      "summary": "    watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "a99f6c0099b29ebd64e55ec2",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
+      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
+      "link": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
+      "date": "2026-12-29T20:00:35+00:00",
+      "summary": "    You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-TV-4K-261013.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "93e38a75b6ec2655426b80a3",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "link": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "date": "2026-12-29T19:23:53+00:00",
+      "summary": "Anthropic included an undisclosed fraud detection test in its Claude desktop app that was collecting extensive amounts of device data from users. The  code has been removed  after customer backlash, but some Claude users  described it as spyware  and have lost trust in the company.\n \n\n \n \n \nFrom December 15 to December 27, Anthropic's desktop app r",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+      "categories": [
+        "Anthropic"
+      ],
+      "id": "5fd91c8bcba773536475775a",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
+    },
+    {
       "title": "Apple TV’s latest canceled shows make sense, except for one",
       "link": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
       "date": "2026-12-29T18:39:50+00:00",
@@ -48,6 +160,22 @@
       ],
       "id": "a48e83d84eeeea2b33079f48",
       "selected_at": "2026-12-29T18:59:29.866574+00:00"
+    },
+    {
+      "title": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
+      "link": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
+      "date": "2026-12-29T16:50:00+00:00",
+      "summary": "    Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "74035e0b2e6a547a9b7efac9",
+      "selected_at": "2026-12-30T00:25:51.957247+00:00"
     },
     {
       "title": "New Home Screen changes in the works for iPhone, per leak",
@@ -1002,38 +1130,6 @@
       ],
       "id": "0ed0ba53dac3afaad5decd48",
       "selected_at": "2026-12-27T06:37:17.251240+00:00"
-    },
-    {
-      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-      "link": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
-      "date": "2026-12-26T21:45:50+00:00",
-      "summary": "    If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. \n\n\n\n Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first scor",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ultra-4-siri-modular-apple-watch.webp?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "fa7eeb2df259de25f9217d5e",
-      "selected_at": "2026-12-27T00:38:12.361013+00:00"
-    },
-    {
-      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
-      "link": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
-      "date": "2026-12-26T20:30:00+00:00",
-      "summary": "     Welcome to  Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get  in contact  . \n\n\n\n \n\n\n\n If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "c4b269a612d1102aee7f12f6",
-      "selected_at": "2026-12-27T00:38:12.361013+00:00"
     }
   ],
   "v02_initialized": true,
