@@ -1,6 +1,1400 @@
 {
   "selected": [
     {
+      "title": "Στους 72 οι νεκροί από τη χιονοστιβάδα στο Κασμίρ της Ινδίας",
+      "link": "https://www.skai.gr/news/world/stous-72-oi-nekroi-apo-ti-xionostivada-sto-kasmir?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=mkiassou",
+      "date": "2027-01-01T18:39:05+00:00",
+      "summary": "Ο αριθμός των νεκρών από τις χιονοστιβάδες που έθαψαν απομακρυσμένα χωριά σε βουνά του ινδικού Κασμίρ αυξήθηκε σε 72, ανακοίνωσε σήμερα η αστυνομία",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2022-12/xionostivada_ape.jpg?itok=gFXgcjtK",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "c9fe544cf6c7b71db55f91d4",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ένωση δικαστικών λειτουργών ΣτΕ για υποκλοπές: «Ας επικρατήσουν η σύνεση, η περίσκεψη και η θεσμική αυτοσυγκράτηση»",
+      "link": "https://lawandorder.gr/enosi-dikastikon-leitourgon-ste-gia-ypoklopes-1-1/",
+      "date": "2027-01-01T18:38:26+00:00",
+      "summary": "Η Ένωσης Δικαστικών Λειτουργών του Συμβουλίου της Επικρατείας εξέδωσε ανακοίνωση για τις υποκλοπές. «Το Διοικητικό...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2025/03/dikaiosini-pixabay-12-03-2025-1.jpg",
+      "categories": [],
+      "id": "c4dc9876c9be32093cc84ff4",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Βενεζουέλα: Σε διαδηλώσεις καλεί η Ματσάδο και ζητά εκλογές",
+      "link": "https://www.naftemporiki.gr/kosmos/2210714/venezoyela-se-diadiloseis-kalei-i-matsado-i-opoia-zita-ekloges/?utm_source=rss&utm_medium=rss&utm_campaign=venezoyela-se-diadiloseis-kalei-i-matsado-i-opoia-zita-ekloges",
+      "date": "2027-01-01T18:34:23+00:00",
+      "summary": " Η επικεφαλής της αντιπολίτευσης της Βενεζουέλας Μαρία Κορίνα Ματσάδο, κάλεσε σήμερα σε διαδηλώσεις ζητώντας τη διεξαγωγή εκλογών το 2027 στη χώρα της, έναν χρόνο μετά την απαγωγή του Νικολάς Μαδούρο&#8230; \n  Βενεζουέλα: Σε διαδηλώσεις καλεί η Ματσάδο και ζητά εκλογές  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/matsado.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΒΕΝΕΖΟΥΕΛΑ",
+        "ΜΑΡΙΑ ΚΟΡΙΝΑ ΜΑΤΣΑΔΟ",
+        "ΝΙΚΟΛΑΣ ΜΑΔΟΥΡΟ",
+        "ΝΤΕΛΣΙ ΡΟΝΤΡΙΓΚΕΖ"
+      ],
+      "id": "8a97f256e05e061412cdb18c",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Αλλάζει ο καιρός από την Κυριακή (3/1) – Η πρόγνωση μέχρι τα Θεοφάνια",
+      "link": "https://lawandorder.gr/allazei-o-kairos-apo-tin-kyriaki-1-1/",
+      "date": "2027-01-01T18:25:51+00:00",
+      "summary": "Με δύο διαφορετικά πρόσωπα αναμένεται να εξελιχθεί ο καιρός τις επόμενες ημέρες, καθώς η πρώτη...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2024/11/kairos-synnefa-5-11-24.jpg",
+      "categories": [],
+      "id": "8c21ad296cb03e9b2588d425",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Κάλυμνος: Συνελήφθησαν δύο αλλοδαποί που έφτασαν στο νησί με πλαστά ταξιδιωτικά έγγραφα",
+      "link": "https://lawandorder.gr/kalymnos-synelifthisan-dyo-allodapoi-1-1/",
+      "date": "2027-01-01T18:11:08+00:00",
+      "summary": "Στελέχη της Λιμενικής Αρχής της Καλύμνου συνέλαβαν δύο αλλοδαπούς με καταγωγή από το Μπαγκλαντές, ηλικίας...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/kalymnos-1-1-2027.jpg",
+      "categories": [],
+      "id": "9c81c4a740b7da33b5916f62",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Έκρηξη οχήματος στη Νέα Υόρκη - Τουλάχιστον τρεις τραυματίες (Βίντεο)",
+      "link": "https://www.skai.gr/news/world/ekriksi-oxiamtos-sti-nea-yorki-toulaxiston-treis-traymaties",
+      "date": "2027-01-01T18:08:31+00:00",
+      "summary": "Φορτηγό όχημα εξερράγη στην περιοχή East Village της Νέας Υόρκης, με αποτέλεσμα να τραυματιστούν τουλάχιστον τρία άτομα, τα οποία δέχονται τις πρώτες βοήθειες",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/ekriksineayorki_fototwitter.png?itok=BR8S4RiO",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "b59cbc1063000cff1bf05bc4",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Σύσκεψη απόψε στο Μαρ-α-Λάγκο υπό τον Τραμπ για το Ιράν - Τηλεφωνική επικοινωνία με Άιζενκοτ είχε χθες ο Αμερικανός πρόεδρος",
+      "link": "https://www.skai.gr/news/world/axios-tilefoniki-epikoinonia-tramp-aizenkot-gia-to-iran",
+      "date": "2027-01-01T18:06:36+00:00",
+      "summary": "Τραμπ και Άιζενκοτ συζήτησαν το Ιράν, ενώ εντείνονται οι προετοιμασίες για ενδεχόμενα αμερικανοϊσραηλινά πλήγματα και διπλωματικές προσπάθειες αποκλιμάκωσης",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/eisenkot_trump_ap.jpg?itok=K_xiVXDm",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "211fdc77c504d8304351931b",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Πύργος: Αίσιο τέλος στην περιπέτεια του 93χρονου που αγνοούνταν εδώ και δύο ημέρες – Τον εντόπισε drone",
+      "link": "https://lawandorder.gr/pyrgos-aisio-telos-peripeteia-tou-93chronou-1-1/",
+      "date": "2027-01-01T17:58:46+00:00",
+      "summary": "Αίσιο τέλος είχε η περιπέτεια του 93χρονου Κώστα Κουστένη, τα ίχνη του οποίου είχαν χαθεί...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2025/06/emak-xania-diasosi-30-6-25.jpg",
+      "categories": [],
+      "id": "f50f2e57a544e4a16c0cc8f1",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Νέα Υόρκη: Έκρηξη σε όχημα στο Μανχάταν – Τρεις τραυματίες",
+      "link": "https://www.naftemporiki.gr/kosmos/2210707/nea-yorki-ekrixi-se-ochima-sto-manchatan-treis-traymaties/?utm_source=rss&utm_medium=rss&utm_campaign=nea-yorki-ekrixi-se-ochima-sto-manchatan-treis-traymaties",
+      "date": "2027-01-01T17:57:54+00:00",
+      "summary": " Τρία άτομα μεταφέρθηκαν στο νοσοκομείο Bellevue σήμερα Πρωτοχρονιά μετά από έκρηξη οχήματος στο Μανχάταν. \nΑσθενοφόρα που κατέφθασαν στο σημείο με την αστυνομία παρέλαβαν τους τρεις τραυματίες. \nΗ αρχική εκτίμηση των&#8230; \n  Νέα Υόρκη: Έκρηξη σε όχημα στο Μανχάταν &#8211; Τρεις τραυματίες  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/video.webp",
+      "categories": [
+        "Κόσμος",
+        "ΗΠΑ",
+        "ΝΕΑ ΥΟΡΚΗ"
+      ],
+      "id": "5ed03e32c920c60769d4d642",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Αγορές: Το καμπανάκι του 5% που χτύπησε για το νέο έτος – «Κάποια στιγμή κάτι θα σπάσει»",
+      "link": "https://www.naftemporiki.gr/finance/markets/2210628/agores-to-kampanaki-toy-5-poy-chtypise-gia-to-neo-etos-kapoia-stigmi-kati-tha-spasei/?utm_source=rss&utm_medium=rss&utm_campaign=agores-to-kampanaki-toy-5-poy-chtypise-gia-to-neo-etos-kapoia-stigmi-kati-tha-spasei",
+      "date": "2027-01-01T17:57:22+00:00",
+      "summary": " Η Wall Street αποχαιρέτησε το 2026 με το χειρότερο φινάλε εδώ και περισσότερο από μία δεκαετία. Το πιο ανησυχητικό μήνυμα για τη χρονιά που μόλις ανέτειλε, ωστόσο, έρχεται από μία&#8230; \n  Αγορές: Το καμπανάκι του 5% που χτύπησε για το νέο έτος – «Κάποια στιγμή κάτι θα σπάσει»  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2022/11/deiktes.jpg",
+      "categories": [
+        "Αγορές",
+        "FEDERAL RESERVE",
+        "ΔΑΣΜΟΙ",
+        "ΝΤΟΝΑΛΝΤ ΤΡΑΜΠ",
+        "ΟΜΟΛΟΓΑ",
+        "ΧΡΗΜΑΤΙΣΤΗΡΙΑ"
+      ],
+      "id": "5310126f9b1f7bf402ea6b09",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Πυρκαγιά σε σπίτι στον Πυργετό Λάρισας- Πληροφορίες για εγκλωβισμένη γυναίκα",
+      "link": "https://www.skai.gr/news/greece/pyrkagia-se-spiti-ston-pyrgeto-larisas",
+      "date": "2027-01-01T17:53:25+00:00",
+      "summary": "Σύμφωνα με την πυροσβεστική, υπάρχουν πληροφορίες για ένα εγκλωβισμένο άτομο ωστόσο οι δυνάμεις που επιχειρούν στο σημείο δεν εντόπισαν ακόμα κάποιον",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-09/eurokinissi_pirosvestiki.jpg?itok=oVUJ84Cf",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "79862b2fb410f4f97599ff04",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ένωση δικαστών ΣτΕ για δημόσιες παρεμβάσεις σε εκκρεμείς δικαστικές υποθέσεις: Η δικαστική ανεξαρτησία δεν αποτελεί προνόμιο των δικαστικών λειτουργών",
+      "link": "https://www.skai.gr/news/greece/ste-apofeygei-na-sxoliasei-tin-apofasi-gia-tis-katatheseis-ypourgon-empistosyni-stin-krisi",
+      "date": "2027-01-01T17:53:00+00:00",
+      "summary": "Κρατά αποστάσεις από την αντιπαράθεση, στέλνοντας μήνυμα θεσμικής αυτοσυγκράτησης προς όλες τις πλευρές",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/articles/2015m/ste-simvoulio-tis-epikrateias-20181114_4.jpg?itok=ji6WiT5p",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "01373b2f5e5af1e3b40a5739",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Η αλλαγή του χρόνου στη Θεσσαλονίκη στο BBC – Οι εικόνες από τον Λευκό Πύργο ταξίδεψαν σε όλον τον κόσμο",
+      "link": "https://www.skai.gr/news/greece/i-allagi-tou-xronou-sti-thessaloniki-sto-bbc-oi-eikones-apo-ton-leyko-pyrgo-taksidepsan-se?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=sketitzian",
+      "date": "2027-01-01T17:49:02+00:00",
+      "summary": "Η υποδοχή του 2027 στη Θεσσαλονίκη με τον Λευκό Πύργο έγινε διεθνώς γνωστή, προβάλλοντας την πόλη στο BBC News ανάμεσα σε σημαντικές παγκόσμιες μητροπόλεις",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/feedelio/thessaloniki-bbc-ape.jpg?itok=i7wez3al",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "5cfcde6ac3d40053dd155ee9",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Λάρισα: Θαμώνες πιάστηκαν στα χέρια σε μαγαζί – Εκκενώθηκε ο χώρος και συνέχισαν τον καβγά στον δρόμο",
+      "link": "https://lawandorder.gr/larisa-thamones-piastikan-sta-cheria-se-magazi-1-1/",
+      "date": "2027-01-01T17:43:16+00:00",
+      "summary": "Ένας επεισοδιακός καβγάς σημειώθηκε τα ξημερώματα της Κυριακής (27/12) σε κατάστημα εστίασης στο κέντρο της Λάρισας....",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2025/12/peripoliko-16-12-25-1.jpg",
+      "categories": [],
+      "id": "1bc44a7f54cdc5243a662a09",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Κρήτη: Το Λιμενικό διέσωσε 57 μετανάστες νοτιοδυτικά της Παλαιόχωρας",
+      "link": "https://lawandorder.gr/kriti-to-limeniko-diesose-57-metanastes-1-1/",
+      "date": "2027-01-01T17:29:16+00:00",
+      "summary": "Επιχείρηση εντοπισμού και διάσωσης περίπου 57 μεταναστών που επέβαιναν σε λέμβο πραγματοποιήθηκε στη θαλάσσια περιοχή...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2025/09/limeniko-xalkidiki-4-9-25.jpg",
+      "categories": [],
+      "id": "e80a69519cc278a432c8cdd7",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσκέλια και ετοιμάζει νέες προτάσεις",
+      "link": "https://www.naftemporiki.gr/sports/2210703/i-pari-thelei-na-desei-ntempele-kai-kvaratskelia-kai-etoimazei-nees-protaseis/?utm_source=rss&utm_medium=rss&utm_campaign=i-pari-thelei-na-desei-ntempele-kai-kvaratskelia-kai-etoimazei-nees-protaseis",
+      "date": "2027-01-01T17:26:48+00:00",
+      "summary": " H Παρί Ζεν Ζερμέν θέλει να επεκτείνει τα συμβόλαια του Ουσμάν Ντεμπελέ και του Χβίτσα Κβαρατσκέλια, προσφέροντάς τους παράλληλα σημαντικά βελτιωμένους οικονομικούς όρους. \nΣύμφωνα με δημοσιεύματα, η διοίκηση των πρωταθλητών&#8230; \n  Η Παρί θέλει να «δέσει» Ντεμπελέ και Κβαρατσκέλια και ετοιμάζει νέες προτάσεις  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/dembele.jpg",
+      "categories": [
+        "Αθλητικά",
+        "ΟΥΣΜΑΝ ΝΤΕΜΠΕΛΕ",
+        "ΠΑΡΙ ΣΕΝ ΖΕΡΜΕΝ",
+        "ΠΟΔΟΣΦΑΙΡΟ"
+      ],
+      "id": "ce742b407e3a833d65f304c3",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Κούβα και Νικαράγουα εξαρτώνται από την Κίνα για συστήματα drones, σύμφωνα με τις αμερικανικές υπηρεσίες πληροφοριών:",
+      "link": "https://www.skai.gr/news/world/kouva-kai-nikaragoua-eksartontai-apo-tin-kina-gia-systimata-drones-symfona-me-tis-amerikan?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=sketitzian",
+      "date": "2027-01-01T17:20:30+00:00",
+      "summary": "Οι δύο χώρες λαμβάνουν επίσης τεχνική υποστήριξη, εξειδικευμένα εξαρτήματα και εκπαίδευση από τη Ρωσία",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/kouva-abana-drones-3.jpg?itok=pnTfjAKJ",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "bb8204e36c29490b5715471b",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Υπό έλεγχο τέθηκε πυρκαγιά σε διαμέρισμα στον Πειραιά - Απομακρύνθηκε γυναίκα με αναπνευστικά προβλήματα",
+      "link": "https://www.skai.gr/news/greece/ypo-elegxo-tethike-pyrkagia-se-diamerisma-ston-peiraia-apomakrynthike-gynaika-meanapneysti",
+      "date": "2027-01-01T17:09:59+00:00",
+      "summary": "Για τη διερεύνηση των αιτιών εκδήλωσης της πυρκαγιάς κινητοποιήθηκε το Ανακριτικό Κλιμάκιο Αντιμετώπισης Εγκλημάτων Εμπρησμού Πειραιά",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2025-05/pirosvestiki_eurokinissi.gr_.jpg?itok=BTKfB3Yc",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "282c05f11d751432903e7816",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Στον Πόντο η Πρωτοχρονιά αργεί 13 μέρες – Το έθιμο που δεν έσβησε ο ξεριζωμός",
+      "link": "https://www.naftemporiki.gr/society/2210699/ston-ponto-i-protochronia-argei-13-meres-to-ethimo-poy-den-esvise-o-xerizomos/?utm_source=rss&utm_medium=rss&utm_campaign=ston-ponto-i-protochronia-argei-13-meres-to-ethimo-poy-den-esvise-o-xerizomos",
+      "date": "2027-01-01T17:05:57+00:00",
+      "summary": " Στην πόρτα ακούγεται ένα κουδούνι. Ο νοικοκύρης ανοίγει και βλέπει ένα δισάκι δεμένο με σκοινί. Στην άλλη άκρη του, κάποιος κρυμμένος στο σκοτάδι περιμένει να το νιώσει να βαραίνει από&#8230; \n  Στον Πόντο η Πρωτοχρονιά αργεί 13 μέρες – Το έθιμο που δεν έσβησε ο ξεριζωμός  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/kalantar-toyrkia-750x482-1.webp",
+      "categories": [
+        "Κοινωνία",
+        "PONTOS NEWS",
+        "ΠΟΝΤΟΣ",
+        "ΠΡΩΤΟΧΡΟΝΙΑ"
+      ],
+      "id": "02d1fed55d1bbe3a2dcc59cc",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Με αντιδράσεις για τον Ρώσο μαέστρο η Πρωτοχρονιάτικη Συναυλία της Φιλαρμονικής της Βιέννης",
+      "link": "https://www.skai.gr/news/culture/bienni-me-antidraseis-gia-ton-roso-maestro-i-protoxroniatiki-synaylia?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=mkiassou",
+      "date": "2027-01-01T17:04:36+00:00",
+      "summary": "Ο Ρώσος μαέστρος Τουγκάν Σοχίεφ διηύθυνε για πρώτη φορά την Πρωτοχρονιάτικη Συναυλία της Φιλαρμονικής Ορχήστρας Βιέννης, εκφράζοντας ευχές για ειρήνη",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/feedelio/ap-filarmoniki.jpg?itok=b697p4fm",
+      "categories": [
+        "Πολιτισμός"
+      ],
+      "id": "94ecfceffa1ff3cfc2b57dd5",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Μητσοτάκης στο A Haber: «Πρέπει πάντα να είμαστε αισιόδοξοι για την ελληνοτουρκική φιλία»",
+      "link": "https://lawandorder.gr/mitsotakis-aisiodoxoi-ellinotourkiki-filia-1-1/",
+      "date": "2027-01-01T17:01:52+00:00",
+      "summary": "Ο πρωθυπουργός Κυριάκος Μητσοτάκης, σε συνέντευξή του στο τουρκικό τηλεοπτικό δίκτυο A Haber, με αφορμή...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/mitsotakis-1-1-2027.jpg",
+      "categories": [],
+      "id": "b12f664a05e660ebc179359b",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Μπουρλέ: «Παναθηναϊκός και ακόμα μία ομάδα για Μπιέρκεμπο»",
+      "link": "https://www.skai.gr/news/sports/mpourle-panathinaikos-kai-akoma-mia-omada-gia-mpierkempo",
+      "date": "2027-01-01T16:58:26+00:00",
+      "summary": "Σύμφωνα με δημοσιεύματα από το εξωτερικό ο Παναθηναϊκός και η Σεβίλλη παρακολουθούν την περίπτωση του Ισάκ Μπιέρκεμπο",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/eurokinissi_pao_opadoi.jpg?itok=scrG-23R",
+      "categories": [
+        "Αθλητικά"
+      ],
+      "id": "7fca71806ea47d01fb255e50",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "ΚΠΙΣΝ: Φαντασμαγορική υποδοχή του 2027 με πυροτεχνήματα, μουσική και χιλιάδες επισκέπτες",
+      "link": "https://www.naftemporiki.gr/culture/ekdiloseis/2210684/kpisn-fantasmagoriki-ypodochi-toy-2027-me-pyrotechnimata-moysiki-kai-chiliades-episkeptes/?utm_source=rss&utm_medium=rss&utm_campaign=kpisn-fantasmagoriki-ypodochi-toy-2027-me-pyrotechnimata-moysiki-kai-chiliades-episkeptes",
+      "date": "2027-01-01T16:53:16+00:00",
+      "summary": " Για ακόμη μια χρονιά, πλήθος κόσμου επέλεξε να υποδεχθεί τη νέα χρονιά στο Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ),που έχει πλέον καθιερωθεί ως ένας από τους πιο αγαπημένους προορισμούς της&#8230; \n  ΚΠΙΣΝ: Φαντασμαγορική υποδοχή του 2027 με πυροτεχνήματα, μουσική και χιλιάδες επισκέπτες  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/Kpisn.jpg",
+      "categories": [
+        "Εκδηλώσεις",
+        "YOUTUBE",
+        "ΕΟΡΤΑΣΤΙΚΕΣ ΕΚΔΗΛΩΣΕΙΣ",
+        "ΙΔΡΥΜΑ ΣΤΑΥΡΟΣ ΝΙΑΡΧΟΣ",
+        "ΠΡΩΤΟΧΡΟΝΙΑ"
+      ],
+      "id": "0c4a3f3f0c43ec4282fba622",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Φωτιά σε διαμέρισμα στην Καλλιθέα: Απεγκλωβίστηκαν 7 άτομα από το κτίριο- Δείτε βίντεο",
+      "link": "https://www.skai.gr/news/greece/fotia-se-diamerisma-5ou-orofou-stin-kallithea",
+      "date": "2027-01-01T16:53:07+00:00",
+      "summary": "Φωτιά εκδηλώθηκε σε διαμέρισμα στην Καλλιθέα, επί της οδού Λασκαρίδου 118. Εξι άνθρωποι συνολικά έχουν απεγκλωβιστεί, από τον πρώτο και τον δεύτερο όροφο",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+        "Law & Order",
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/pirosvestiki_eurokinissi_2.jpg?itok=ntEVMRLz",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "9ab5b2cfa684f753e1ddae47",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Εκθεση CIA για Κούβα χωρίς τεκμήρια «θανάσιμης απειλής»: O φόβος ανατροπής α λα Μαδούρο «όπλισε» την Αβάνα",
+      "link": "https://www.naftemporiki.gr/kosmos/2210683/ekthesi-tis-cia-gia-koyva-polla-drones-elachista-tekmiria-thanasimis-apeilis/?utm_source=rss&utm_medium=rss&utm_campaign=ekthesi-tis-cia-gia-koyva-polla-drones-elachista-tekmiria-thanasimis-apeilis",
+      "date": "2027-01-01T16:51:28+00:00",
+      "summary": " Να προσδώσουν εκ των υστέρων τεκμηρίωση στα επιχειρήματα της κυβέρνησης Τραμπ για την αναγκαιότητα της στρατιωτικής επέμβασης στην Κούβα επιχειρούν οι επικεφαλής τεσσάρων αμερικανικών υπηρεσιών πληροφοριών, με αποχαρακτηρισμένο έγγραφο που&#8230; \n  Εκθεση CIA για Κούβα χωρίς τεκμήρια «θανάσιμης απειλής»: O φόβος ανατροπής α λα Μαδούρο «όπλισε» τη",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/havana12.jpg",
+      "categories": [
+        "Κόσμος",
+        "CIA",
+        "DRONES",
+        "KOYBA",
+        "ΗΠΑ",
+        "ΚΟΓΚΡΕΣΟ",
+        "ΝΙΚΟΛΑΣ ΜΑΔΟΥΡΟ"
+      ],
+      "id": "f6f4df4a6707964dae52a5ac",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Η κακοκαιρία Ερίκ σαρώνει Βρετανία και Γαλλία με θυελλώδεις ανέμους – 400.000 νοικοκυριά χωρίς ρεύμα (φωτογραφίες, βίντεο)",
+      "link": "https://www.naftemporiki.gr/kosmos/2210677/i-kakokairia-erik-saronei-vretania-kai-gallia-me-thyellodeis-anemoys-400-000-noikokyria-choris-reyma-fotografies-vinteo/?utm_source=rss&utm_medium=rss&utm_campaign=i-kakokairia-erik-saronei-vretania-kai-gallia-me-thyellodeis-anemoys-400-000-noikokyria-choris-reyma-fotografies-vinteo",
+      "date": "2027-01-01T16:48:46+00:00",
+      "summary": " Η καταιγίδα Ερίκ σάρωσε τη Γαλλία την Παρασκευή 1η Ιανουαρίου, διαταράσσοντας τα ταξίδια ανήμερα της Πρωτοχρονιάς, καθώς οι μετεωρολόγοι προειδοποίησαν για ισχυρούς ανέμους, έντονες βροχοπτώσεις και χιόνια. \nΤα έντονα καιρικά&#8230; \n  Η κακοκαιρία Ερίκ σαρώνει Βρετανία και Γαλλία με θυελλώδεις ανέμους &#8211; 400.000 νοικοκυριά χωρίς ρεύμα (φωτογ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/storm.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΒΡΕΤΑΝΙΑ",
+        "ΓΑΛΛΙΑ",
+        "ΚΑΚΟΚΑΙΡΙΑ",
+        "ΠΡΩΤΟΧΡΟΝΙΑ",
+        "ΧΙΟΝΙΑ"
+      ],
+      "id": "422495fc64acb466c518e2e0",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Φάρσαλα: Έκλεβαν ρεύμα συνδέοντας τα σπίτια τους στο εναέριο δίκτυο – Χειροπέδες σε δύο άτομα",
+      "link": "https://lawandorder.gr/farsala-eklevan-revma-syndeontas-se-dyo-atoma-1-1/",
+      "date": "2027-01-01T16:47:48+00:00",
+      "summary": "Αστυνομικοί του Αστυνομικού Τμήματος Φαρσάλων συνέλαβαν στα Φάρσαλα το πρωί της Πέμπτης (31/12) δύο ημεδαπούς...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/04/peripoliko-dorea-elas-xalandri-2-4.jpg",
+      "categories": [],
+      "id": "6afb1b3560ae2721f8e0e42e",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Σοκ στο ποδόσφαιρο: Πέθανε στα 24 του ο Άρθουρ Σέιλς της Μαμελόντι μετά τον τραυματισμό του στην προπόνηση",
+      "link": "https://www.skai.gr/news/world/tragodia-sti-notia-afriki-efyge-apo-ti-zoi-o-24xronos-podosfairistis-arthour-seils",
+      "date": "2027-01-01T16:40:49+00:00",
+      "summary": "Θρήνος στο παγκόσμιο ποδόσφαιρο για τον θάνατο του Άρθουρ Σέιλς. Ο 24χρονος Βραζιλιάνος της Μαμελόντι Σάνταουνς υπέκυψε μετά από σοβαρό τραυματισμό στο κεφάλι.",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/arthursales.png?itok=qxzsy4uQ",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "ae541adf92956ca46f9a54a3",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "«Δεν κατάφερα να πιάσω τον γιο μου»: Συγκλονίζει η σύζυγος του Ντιόγκενες – Τι υποστηρίζει ο κυβερνήτης του σκάφους",
+      "link": "https://www.skai.gr/news/world/den-katafera-na-piaso-ton-gio-mou-sygklonizei-i-syzygos-tou-ntiogkenes-ti-ypostirizei-o-ky",
+      "date": "2027-01-01T16:37:20+00:00",
+      "summary": "Ο 41χρονος υποστηρίζει ότι οι δύο γυναίκες σηκώθηκαν για να ηρεμήσουν το μωρό, με αποτέλεσμα το σκάφος να χάσει την ισορροπία του - Τι καταγγέλλει η χήρα του τερματοφύλακα",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/x_nauagio_diogenes.jpg?itok=b3adnUwo",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "9c65c5376022912312ac781c",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Παναγιώτης Κουνάδης: Πέθανε ο πολιτικός μηχανικός που έσωσε το ρεμπέτικο από τη λήθη",
+      "link": "https://www.naftemporiki.gr/culture/music/2210675/panagiotis-koynadis-pethane-o-politikos-michanikos-poy-esose-to-rempetiko-apo-ti-lithi/?utm_source=rss&utm_medium=rss&utm_campaign=panagiotis-koynadis-pethane-o-politikos-michanikos-poy-esose-to-rempetiko-apo-ti-lithi",
+      "date": "2027-01-01T16:35:25+00:00",
+      "summary": " Φτωχότερος είναι από σήμερα ο ελληνικός πολιτισμός, καθώς έφυγε ξαφνικά από τη ζωή σήμερα το πρωί, σε ηλικία 83 ετών, ο Παναγιώτης Κουνάδης, πολιτικός μηχανικός, πολεοδόμος και εμβληματικός ερευνητής του&#8230; \n  Παναγιώτης Κουνάδης: Πέθανε ο πολιτικός μηχανικός που έσωσε το ρεμπέτικο από τη λήθη  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/panagiotis_kounadis.webp",
+      "categories": [
+        "Μουσική",
+        "SOCIAL MEDIA",
+        "ΕΛΛΗΝΙΚΗ ΜΟΥΣΙΚΗ",
+        "ΕΡΤ",
+        "ΘΕΑΤΡΟ",
+        "ΚΕΦΑΛΟΝΙΑ",
+        "ΛΑΟΓΡΑΦΙΑ & ΠΑΡΑΔΟΣΗ",
+        "ΤΗΛΕΟΡΑΣΗ / ΡΑΔΙΟΦΩΝΟ"
+      ],
+      "id": "4b51ef4867f5dd3223cdffe9",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Kούβα: Τα drones που κατασκευάζονταν στις εγκαταστάσεις που βομβάρδισαν οι ΗΠΑ προορίζονταν για αμυντικούς σκοπούς",
+      "link": "https://www.skai.gr/news/world/kouva-ta-drones-pou-kataskeyazontan-stis-egkatastaseis-pou-vomvardisan-oi-ipa-proorizontan?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=sketitzian",
+      "date": "2027-01-01T16:34:41+00:00",
+      "summary": "Κουβανός στρατιωτικός αξιωματικός παραδέχτηκε την κατασκευή αμυντικών εναέριων και ναυτικών drones σε εγκαταστάσεις που βομβαρδίστηκαν από τις ΗΠΑ",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/esff.jpg?itok=Ky8VBjC7",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "d8264c8a618c0541facb37a9",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Συνελήφθη αλλοδαπός στο συνοριακό σημείο ελέγχου Κακαβιάς – Καταζητούνταν από την Interpol Αλβανίας",
+      "link": "https://lawandorder.gr/allodapos-synoriako-simeio-elegchou-kakavias-1-1/",
+      "date": "2027-01-01T16:34:01+00:00",
+      "summary": "Συνελήφθη χθες (31/12) το πρωί στο συνοριακό σημείο ελέγχου Κακαβιάς διεθνώς διωκόμενος αλλοδαπός. Ειδικότερα, κατά...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/04/peripoliko-22-4-26.jpg",
+      "categories": [],
+      "id": "6b276ec0f37ed0ffaebe5d9a",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ολένκα, η 23χρονη Ρωσίδα που χάκαρε εκατοντάδες ψυγεία με τρόφιμα και φιάλες αίματος στην Ευρώπη - Η διαβόητη ομάδα «NoName057», η σύνδεση με Μόσχα",
+      "link": "https://www.skai.gr/news/world/olenka-i-23xroni-rosida-pou-xakare-ekatontades-psygeia-me-trofima-kai-fiales-aimatos-stin",
+      "date": "2027-01-01T16:31:35+00:00",
+      "summary": "Η 23χρονη Ρωσίδα χάκερ Όλγα Εβστράτοβα αναζητείται από τις γερμανικές αρχές για φερόμενη εμπλοκή σε κυβερνοεπιθέσεις σε επιχειρήσεις και υποδομές της Ευρώπης",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/estranova_germania_astunomia.png?itok=HWQWBCx_",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "53225e43369172864928c589",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Google – Απολογισμός 2026: Από τις απαντήσεις στην ανάληψη εργασιών – Πώς αλλάζει η καθημερινότητα",
+      "link": "https://www.skai.gr/news/business/google-apologismos-2026-apo-tis-apantiseis-stin-analipsi-ergasion?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=mkiassou",
+      "date": "2027-01-01T16:22:58+00:00",
+      "summary": "Ο ετήσιος απολογισμός της Google ανέδειξε αλλαγές και την ενσωμάτωση της τεχνητής νοημοσύνης σε υπηρεσίες καθημερινής χρήσης, στην εργασία και στην έρευνα",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-07/google_ap_3.jpg?itok=LeARJBcQ",
+      "categories": [
+        "BUSINESS"
+      ],
+      "id": "220bac3fea26298bc028f30c",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Διασώθηκαν 38 μετανάστες ανοιχτά της Γαύδου",
+      "link": "https://lawandorder.gr/diasothikan-38-metanastes-anoichta-tis-gavdou-1-1/",
+      "date": "2027-01-01T16:19:11+00:00",
+      "summary": "Στον εντοπισμό και τη διάσωση περίπου 38 μεταναστών που επέβαιναν σε λέμβο, στη θαλάσσια περιοχή 13...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/limeniko-skafos-2-9-26.jpg",
+      "categories": [],
+      "id": "7f0c7eb7b77a24e1c073ef6b",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Πρωτοχρονιά με έξαρση μεταναστευτικών ροών στην Κρήτη- «Ασφυξία» στις δομές φιλοξενίας",
+      "link": "https://www.skai.gr/news/greece/protoxronia-me-eksarsi-metanasteytikon-roon-stin-kriti",
+      "date": "2027-01-01T16:06:01+00:00",
+      "summary": "Με περισσότερες από 32.000 αφίξεις σε τρία χρόνια, η Κρήτη αντιμετωπίζει σταθερά αυξημένες μεταναστευτικές ροές και σοβαρές ελλείψεις σε υποδομές φιλοξενίας",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-02/metanastes_ap_2.jpg?itok=vaQ49kQo",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "3dc9cd0f26a728e2193094bc",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Επιστρέφει ο Ερντογάν στο Νταβός;",
+      "link": "https://www.skai.gr/news/world/epistrefei-o-erntogan-sto-ntavos?utm_source=Feedelio&utm_medium=news&utm_campaign=deutsche-welle&utm_content=auto",
+      "date": "2027-01-01T16:05:27+00:00",
+      "summary": "Ο  Ερντογάν έλαβε πρόσκληση να εμφανιστεί στο Νταβός για το WEF, για πρώτη φορά μετά το επεισοδιακό περιστατικό του 2009, σύμφωνα με τον CEO του φόρουμ",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/aperdogan.jpg?itok=W1GTOULn",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "74874f68331154b2d1790dec",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Σαλαμίνα: Αποκαλυπτικό βίντεο από το τροχαίο με θύμα την 20χρονη που υπηρετούσε στο Πολεμικό Ναυτικό – Η μοιραία διαδρομή της μοτοσικλέτας",
+      "link": "https://lawandorder.gr/salamina-vinteo-trochaio-thyma-tin-20chroni-1-1/",
+      "date": "2027-01-01T16:05:00+00:00",
+      "summary": "Βίντεο-ντοκουμέντο ήρθε στη δημοσιότητα από το θανατηφόρο τροχαίο δυστύχημα που στοίχισε τη ζωή σε μια 20χρονη...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/troxaio-salamina-1-1-2027.jpg",
+      "categories": [],
+      "id": "e824e3efd4b64b39e2e39e8e",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Πέθανε ο Παναγιώτης Κουνάδης: Αφήνει πίσω του μια κιβωτό γνώσης για το ρεμπέτικο",
+      "link": "https://www.naftemporiki.gr/society/2210672/pethane-o-panagiotis-koynadis-afinei-piso-toy-tin-kivoto-toy-rempetikoy/?utm_source=rss&utm_medium=rss&utm_campaign=pethane-o-panagiotis-koynadis-afinei-piso-toy-tin-kivoto-toy-rempetikoy",
+      "date": "2027-01-01T16:03:30+00:00",
+      "summary": " Ένας από τους σημαντικότερους ερευνητές και μελετητές του ελληνικού λαϊκού και ρεμπέτικου τραγουδιού, ο Παναγιώτης Κουνάδης, έφυγε από τη ζωή ανήμερα της Πρωτοχρονιάς, σε ηλικία 84 ετών. \nΠολιτικός μηχανικός στο&#8230; \n  Πέθανε ο Παναγιώτης Κουνάδης: Αφήνει πίσω του μια κιβωτό γνώσης για το ρεμπέτικο  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/kounadis.jpg",
+      "categories": [
+        "Κοινωνία"
+      ],
+      "id": "b1a598853329c666c2710997",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Λίβανος: Αποχωρούν οι κυανόκρανοι του ΟΗΕ έπειτα από 50 χρόνια",
+      "link": "https://www.naftemporiki.gr/kosmos/2210674/livanos-apochoroyn-oi-kyanokranoi-toy-oie-epeita-apo-50-chronia/?utm_source=rss&utm_medium=rss&utm_campaign=livanos-apochoroyn-oi-kyanokranoi-toy-oie-epeita-apo-50-chronia",
+      "date": "2027-01-01T15:57:15+00:00",
+      "summary": " Ξεκινά να αποχωρεί από τον νότιο Λίβανο η Προσωρινή Δύναμη των Ηνωμένων Εθνών στον Λίβανο (UNIFIL), μετά από σχεδόν πέντε δεκαετίες παρουσίας στην περιοχή. Η διαδικασία αναμένεται να ολοκληρωθεί έως&#8230; \n  Λίβανος: Αποχωρούν οι κυανόκρανοι του ΟΗΕ έπειτα από 50 χρόνια  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2024/11/libanos_kyanokranoi_nekroi_israil.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΙΣΡΑΗΛ",
+        "ΛΙΒΑΝΟΣ",
+        "ΟΗΕ"
+      ],
+      "id": "42839056606f4bf590ba6263",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ισραήλ: Ο Άιζενκοτ ακολουθεί σκληρή στρατιωτική γραμμή ελπίζοντας να αρχίσει να κλείνει μέτωπα;",
+      "link": "https://www.skai.gr/news/world/israil-o-aizenkot-akolouthei-skliri-stratiotiki-grammi-elpizontas-na-arxisei-na-kleinei-me?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=sketitzian",
+      "date": "2027-01-01T15:52:04+00:00",
+      "summary": "Η στρατηγική της κυβέρνησης Άιζενκοτ εστιάζει σε ισχυρή στρατιωτική πίεση για την επιβολή πολιτικής διευθέτησης με ισραηλινούς όρους, στα μέτωπα της Γάζας, του Λιβάνου, της Συρίας και του Ιράν",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/gadi_eisenkot_4.jpg?itok=YPktmmb4",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "411c3d67774000be93fb11d6",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Θύμα απάτης γυναίκα στη Βόνιτσα – Δήθεν τεχνικός του ΔΕΔΔΗΕ της απέσπασε χρήματα και κοσμήματα αξίας 24.000 ευρώ",
+      "link": "https://lawandorder.gr/thyma-apatis-gynaika-sti-vonitsa-1-1/",
+      "date": "2027-01-01T15:51:19+00:00",
+      "summary": "Θύμα τηλεφωνικής απάτης έπεσε μία γυναίκα στην περιοχή της Βόνιτσας και έχασε περιουσία που ξεπερνά...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/peripoliko-10-11-2026.jpg",
+      "categories": [],
+      "id": "ef6741699309325b7bd94093",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Καιρός: Αλλαγή σκηνικού από την Κυριακή με βροχές, καταιγίδες και νοτιάδες έως 8 μποφόρ",
+      "link": "https://www.skai.gr/news/greece/vroxes-kai-kataigides-apo-kyriaki-i-prognosi-tou-panagioti-giannopoulou",
+      "date": "2027-01-01T15:49:01+00:00",
+      "summary": "Πότε θα βρέξει στην Αττική, ποιες περιοχές θα δεχθούν τον μεγαλύτερο όγκο βροχής και πότε θα υποχωρήσει η θερμοκρασία, σύμφωνα με τον μετεωρολόγο του ΣΚΑΪ",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/71844301.jpg?itok=gd97ktJx",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "6ac943253bce40819e9455be",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "«Μαύρες χήρες» και εκατομμύρια ρούβλια: Το μυθιστόρημα που αποκαλύπτει τη σκοτεινή πλευρά του πολέμου στη Ρωσία",
+      "link": "https://www.skai.gr/news/world/mayres-xires-kai-ekatommyria-rouvlia-to-mythistorima-pou-apokalyptei-ti-skoteini-pleyra-to",
+      "date": "2027-01-01T15:41:16+00:00",
+      "summary": "Τα τελευταία χρόνια, τα ρωσικά μέσα ενημέρωσης έχουν δημοσιεύσει σειρά ρεπορτάζ για τις λεγόμενες «μαύρες χήρες»",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/rosia_xira_ap.jpg?itok=faxJajpE",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "02724275b7f8139dca3003fa",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Συνελήφθησαν δύο κρατούμενοι στις φυλακές Ναυπλίου για κατοχή κάνναβης",
+      "link": "https://lawandorder.gr/synelifthisan-kratoumenoi-fylakes-nafpliou-1-1/",
+      "date": "2027-01-01T15:38:51+00:00",
+      "summary": "Αστυνομικοί της  Υποδιεύθυνσης Δίωξης και Εξιχνίασης Εγκλημάτων συνέλαβαν δύο έγκλειστους στις φυλακές Ναυπλίου το μεσημέρι...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/03/fylakes-prison-30-3-2026.jpg",
+      "categories": [],
+      "id": "6aa378d46eaa79814f0ad9e5",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Η Flurona δοκιμάζει τις αντοχές των νοσοκομείων: Πάνω από 1.000 εισαγωγές ασθενών με γρίπη σε μία εβδομάδα- Πότε αναμένεται κορύφωση",
+      "link": "https://www.skai.gr/news/health/gripi-kai-koronoios-pano-apo-1000-eisagoges-se-nosokomeia-se-mia-evdomada",
+      "date": "2027-01-01T15:36:05+00:00",
+      "summary": "Περισσότερες από 1.000 εισαγωγές ασθενών με γρίπη σε μία εβδομάδα, ενώ η έξαρση γρίπης και κορωνοϊού αυξάνει την πίεση στα νοσοκομεία",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/eurokinissi_covid.jpg?itok=tEvyS6Qo",
+      "categories": [
+        "Υγεία"
+      ],
+      "id": "e3d19c810805341e6b180721",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Οικουμενικός Πατριάρχης Βαρθολομαίος: Διαχρονικοί δεσμοί της ελληνικής Πολιτείας με το Οικουμενικό Πατριαρχείο",
+      "link": "https://www.naftemporiki.gr/politics/2210666/oikoymenikos-patriarchis-vartholomaios-diachronikoi-desmoi-tis-ellinikis-politeias-me-to-oikoymeniko-patriarcheio/?utm_source=rss&utm_medium=rss&utm_campaign=oikoymenikos-patriarchis-vartholomaios-diachronikoi-desmoi-tis-ellinikis-politeias-me-to-oikoymeniko-patriarcheio",
+      "date": "2027-01-01T15:28:25+00:00",
+      "summary": " Τους διαχρονικούς δεσμούς της ελληνικής Πολιτείας με το Οικουμενικό Πατριαρχείο υπογράμμισε ο Οικουμενικός Πατριάρχης Βαρθολομαίος κατά τη συνάντησή του με τον πρωθυπουργό Κυριάκο Μητσοτάκη στο Φανάρι. \nΟ Οικουμενικός Πατριάρχης Βαρθολομαίος&#8230; \n  Οικουμενικός Πατριάρχης Βαρθολομαίος: Διαχρονικοί δεσμοί της ελληνικής Πολιτείας με το Οικουμενικ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/mitsotakis_fanari-7.jpg",
+      "categories": [
+        "Πολιτική",
+        "ΚΥΡΙΑΚΟΣ ΜΗΤΣΟΤΑΚΗΣ",
+        "ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΗ",
+        "ΟΙΚΟΥΜΕΝΙΚΟΣ ΠΑΤΡΙΑΡΧΗΣ ΒΑΡΘΟΛΟΜΑΙΟΣ"
+      ],
+      "id": "81f69b0e998da8ecc71c892f",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Λουτσέσκου: Το 2026 ήταν η χειρότερη χρονιά, υπέφερα όταν έφυγα από τον ΠΑΟΚ",
+      "link": "https://www.naftemporiki.gr/sports/2210668/loytseskoy-to-2026-itan-i-cheiroteri-chronia-ypefera-otan-efyga-apo-ton-paok/?utm_source=rss&utm_medium=rss&utm_campaign=loytseskoy-to-2026-itan-i-cheiroteri-chronia-ypefera-otan-efyga-apo-ton-paok",
+      "date": "2027-01-01T15:27:21+00:00",
+      "summary": " Σε μία συνέντευξη με έντονα προσωπικό χαρακτήρα, ο Ράζβαν Λουτσέσκου μίλησε για τις δύσκολες στιγμές που σημάδεψαν το 2026, με κυρίαρχη την απώλεια του πατέρα του, Μιρτσέα, αλλά και για&#8230; \n  Λουτσέσκου: Το 2026 ήταν η χειρότερη χρονιά, υπέφερα όταν έφυγα από τον ΠΑΟΚ  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2024/08/paok-2.jpg",
+      "categories": [
+        "Αθλητικά",
+        "ΠΑΟΚ",
+        "ΡΑΖΒΑΝ ΛΟΥΤΣΕΣΚΟΥ"
+      ],
+      "id": "d77634e399eb61d1c708cf3e",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Οικουμενικός Πατριάρχης: Ο Κυριάκος Μητσοτάκης βρίσκεται στο Φανάρι ως συνεχιστής αξιών και παραδόσεων",
+      "link": "https://www.skai.gr/news/greece/oikoumenikos-patriarxis-o-kyriakos-mitsotakis-vrisketai-sto-fanari-os-synexistis-aksion-ka",
+      "date": "2027-01-01T15:19:38+00:00",
+      "summary": "Τους διαχρονικούς δεσμούς της ελληνικής Πολιτείας με το Οικουμενικό Πατριαρχείο υπογράμμισε ο Οικουμενικός Πατριάρχης Βαρθολομαίος στην συνάντησή του με τον πρωθυπουργό",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/oikoumenikos_mitsotakis_eurokinisi.png?itok=8FFSX4IJ",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "61c591a589e332debef94de0",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Χανιά: 47χρονος κατέληξε στο νοσοκομείο μετά από επίθεση στο κέντρο της πόλης",
+      "link": "https://lawandorder.gr/chania-47chronos-nosokomeio-meta-apo-epithesi-1-1/",
+      "date": "2027-01-01T15:09:32+00:00",
+      "summary": "Περιστατικό ξυλοδαρμού σημειώθηκε το απόγευμα της Πέμπτης (31/12) στο κέντρο των Χανίων, με θύμα έναν...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2024/03/chania-kriti.jpg",
+      "categories": [],
+      "id": "b936cae542d33e12f5360914",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ακυβέρνητο φορτηγό πλοίο λόγω μηχανικής βλάβης νότια της Πύλου",
+      "link": "https://www.skai.gr/news/greece/akyvernito-ploio-logo-mixanikis-vlavis-notia-tis-pylou",
+      "date": "2027-01-01T15:06:16+00:00",
+      "summary": "Ακυβέρνητο λόγω μηχανικής βλάβης πλέει φορτηγό πλοίο με δέκα νατικούς και σημαία Κομορών νότια της Πύλου. Στο σημείο σπεύδει ρυμουλκό",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/eurokinissi_limeniko.jpg?itok=Oy40qksy",
+      "categories": [
+        "Ελλάδα"
+      ],
+      "id": "fd1ce032a3defba7779d39e8",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Η κακοκαιρία «Έρικ» σαρώνει τη Γαλλία: Προβλήματα σε τρένα και πτήσεις, διακοπές ρεύματος σε χιλιάδες νοικοκυριά - Άνεμοι έως 140 χλμ./ώρα",
+      "link": "https://www.skai.gr/news/world/i-kakokairia-erik-saronei-ti-gallia-provlimata-se-trena-kai-ptiseis-diakopes-reymatos-se-x",
+      "date": "2027-01-01T15:02:41+00:00",
+      "summary": "Η κακοκαιρία «Έρικ» έπληξε τη Γαλλία την Παρασκευή, προκαλώντας σοβαρά προβλήματα στις μετακινήσεις ανήμερα της Πρωτοχρονιάς",
+      "sources": [
+        "Skai.gr: Ροή Ειδήσεων"
+      ],
+      "weight": 1.0,
+      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2027-01/gallia_kakokairia_ap.jpg?itok=OGTN8AnI",
+      "categories": [
+        "Κόσμος"
+      ],
+      "id": "c2806744a4b61cb57757af11",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Λαμία: Άνδρας εγκατέλειψε το δύο μηνών βρέφος του και απείλησε με μαχαίρι πιστούς σε εκκλησία",
+      "link": "https://lawandorder.gr/lamia-andras-egkateleipse-to-dyo-minon-vrefos-1-1/",
+      "date": "2027-01-01T14:56:59+00:00",
+      "summary": "Ένα σοβαρό περιστατικό σημειώθηκε στη Λαμία, όπου ένας άνδρας εγκατέλειψε σε εγκαταλελειμμένο χώρο το μόλις...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/xalkidiki-exafanisi-peripoliko-elas.jpg",
+      "categories": [],
+      "id": "11a7db2fdb382cabf629b877",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Λουτρό αίματος στη Γάζα ανήμερα της Πρωτοχρονιάς – Στους 18 οι νεκροί από τα πλήγματα του Ισραήλ",
+      "link": "https://www.naftemporiki.gr/kosmos/2210660/loytro-aimatos-sti-gaza-animera-tis-protochronias-stoys-18-oi-nekroi-apo-ta-pligmata-toy-israil/?utm_source=rss&utm_medium=rss&utm_campaign=loytro-aimatos-sti-gaza-animera-tis-protochronias-stoys-18-oi-nekroi-apo-ta-pligmata-toy-israil",
+      "date": "2027-01-01T14:49:46+00:00",
+      "summary": " Τραγικός ο απολογισμός των επιθέσεων του Ισραήλ του Γκάντι Άιζενκοτ στη Λωρίδα της Γάζας, την πρώτη ημέρα του νέου έτους, με τους νεκρούς να ανέρχονται πλέον στους 18. \nΠρόκειται για&#8230; \n  Λουτρό αίματος στη Γάζα ανήμερα της Πρωτοχρονιάς &#8211; Στους 18 οι νεκροί από τα πλήγματα του Ισραήλ  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/gaza-2.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΓΚΑΝΤΙ ΑΙΖΕΝΚΟΤ",
+        "ΙΣΡΑΗΛ",
+        "ΛΩΡΙΔΑ ΓΑΖΑΣ"
+      ],
+      "id": "3345bb399949ab1a5f600112",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "ΑΑΔΕ: Ποιες πλατφόρμες κατεβάζουν ρολά από σήμερα έως τις 11 Ιανουαρίου – Τι ισχύει για πληρωμές και δηλώσεις",
+      "link": "https://lawandorder.gr/aade-poies-platformes-katevazoun-rola-simera-1-1/",
+      "date": "2027-01-01T14:42:57+00:00",
+      "summary": "Κλειστές παραμένουν από σήμερα, 1η Ιανουαρίου 2027, οι περισσότερες ψηφιακές εφαρμογές και διαδικασίες της ΑΑΔΕ...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/aade-17-11.jpg",
+      "categories": [],
+      "id": "0e4f00d5c5e50686aea9a06d",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ποια είναι η 23χρονη Ρωσίδα χάκερ που καταζητείται για κυβερνοεπιθέσεις σε ολόκληρη την Ευρώπη",
+      "link": "https://www.naftemporiki.gr/kosmos/2210658/poia-einai-i-23chroni-rosida-chaker-poy-kataziteitai-gia-kyvernoepitheseis-se-olokliri-tin-eyropi/?utm_source=rss&utm_medium=rss&utm_campaign=poia-einai-i-23chroni-rosida-chaker-poy-kataziteitai-gia-kyvernoepitheseis-se-olokliri-tin-eyropi",
+      "date": "2027-01-01T14:39:12+00:00",
+      "summary": " Μόλις 23 ετών, η φωτογραφία της φιγουράρει πλέον στις διεθνείς αναζητήσεις των γερμανικών διωκτικών αρχών. Η νεαρή Ρωσίδα Όλγα Εφστράτοβα (Olga Evstratova) βρίσκεται στο επίκεντρο μιας έρευνας για τη δράση&#8230; \n  Ποια είναι η 23χρονη Ρωσίδα χάκερ που καταζητείται για κυβερνοεπιθέσεις σε ολόκληρη την Ευρώπη  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/olga1.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΚΥΒΕΡΝΟΕΠΙΘΕΣΕΙΣ",
+        "ΡΩΣΙΑ",
+        "ΧΑΚΕΡ"
+      ],
+      "id": "b0c7a8659414ee2297a47c81",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Συναγερμός στην Πάτρα μετά από άγριο επεισόδιο έξω από τη Veso Mare – Άφαντος ένας εμπλεκόμενος",
+      "link": "https://lawandorder.gr/synagermos-stin-patra-meta-apo-agrio-epeisodio-exo-apo-ti-veso-mare-afantos-enas-eblekomenos/",
+      "date": "2027-01-01T14:29:13+00:00",
+      "summary": "Αναστάτωση προκλήθηκε το απόγευμα της παραμονής της Πρωτοχρονιάς έξω από τον πολυχώρο Veso Mare, στην...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2023/04/amesi-drasi.jpg",
+      "categories": [],
+      "id": "99613f5598fda7b1479faac8",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Γαύδος: Διάσωση 38 μεταναστών από τις δυνάμεις της Frontex",
+      "link": "https://www.naftemporiki.gr/society/2210657/gaydos-diasosi-38-allodapon-apo-tis-dynameis-tis-frontex/?utm_source=rss&utm_medium=rss&utm_campaign=gaydos-diasosi-38-allodapon-apo-tis-dynameis-tis-frontex",
+      "date": "2027-01-01T14:28:05+00:00",
+      "summary": " 38 αλλοδαπούς που επέβαιναν σε λέμβο, στη θαλάσσια περιοχή 13 ναυτικά μίλια νότια της Γαύδου, εντόπισαν και διέσωσαν δυνάμεις της Frontex, υπό τον συντονισμό του Ενιαίου Κέντρου Συντονισμού Έρευνας και&#8230; \n  Γαύδος: Διάσωση 38 μεταναστών από τις δυνάμεις της Frontex  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2025/12/frontex.jpg",
+      "categories": [
+        "Κοινωνία",
+        "FRONTEX",
+        "ΚΡΗΤΗ",
+        "ΛΙΜΕΝΙΚΟ",
+        "ΜΕΤΑΝΑΣΤΕΥΤΙΚΟ/ΠΡΟΣΦΥΓΙΚΟ"
+      ],
+      "id": "e4e7f05d9c3ec275996df9a1",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Συναγερμός από ερευνητές για κενά ασφαλείας στο iOS: Χάκερ αναπτύσσουν malware που δεν απαιτεί ούτε ένα κλικ – Πώς να προστατευτείτε",
+      "link": "https://lawandorder.gr/synagermos-erevnites-kena-asfaleias-ios-chaker-1-1/",
+      "date": "2027-01-01T14:17:01+00:00",
+      "summary": "Χάκερ αναπτύσσουν με ταχύτατους ρυθμούς κακόβουλο λογισμικό που θα μπορούσε να θέσει σε κίνδυνο την...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/iphone-1-1-2027.jpg",
+      "categories": [],
+      "id": "08062631ccdeacd59f92bfdb",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ινδονησία: 4 νεκροί, 14 αγνοούμενοι μετά από αιφνιδιαστικές πλημμύρες",
+      "link": "https://www.naftemporiki.gr/kosmos/2210655/indonisia-4-nekroi-14-agnooymenoi-meta-apo-aifnidiastikes-plimmyres/?utm_source=rss&utm_medium=rss&utm_campaign=indonisia-4-nekroi-14-agnooymenoi-meta-apo-aifnidiastikes-plimmyres",
+      "date": "2027-01-01T14:07:03+00:00",
+      "summary": " Τουλάχιστον τέσσερις άνθρωποι έχασαν τη ζωή τους και 14 αγνοούνται μετά από ξαφνικές πλημμύρες που σάρωσαν χωριά στην κεντρική επαρχία της νήσου Σουλαουέζι της Ινδονησίας. \nΗ επαρχία βίωσε την Πέμπτη&#8230; \n  Ινδονησία: 4 νεκροί, 14 αγνοούμενοι μετά από αιφνιδιαστικές πλημμύρες  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/indonesia.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΙΝΔΟΝΗΣΙΑ",
+        "ΠΛΗΜΜΥΡΕΣ"
+      ],
+      "id": "b1e7006081b46e3c93646bce",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Άρτα: Συνελήφθη ανήλικος που οδηγούσε μηχανή χωρίς δίπλωμα – Χειροπέδες και στον πατέρας του",
+      "link": "https://lawandorder.gr/arta-anilikos-odigouse-michani-choris-diploma-1-1/",
+      "date": "2027-01-01T14:04:25+00:00",
+      "summary": "Αστυνομικοί συνέλαβαν έναν ανήλικο που οδηγούσε δίκυκλη μοτοσικλέτα στην Άρτα, χωρίς να διαθέτει άδεια οδήγησης....",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2025/10/peripoliko-elas-8-10.jpg",
+      "categories": [],
+      "id": "ea58b59f5f9f777ef156cc39",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "ΕΕ: Αναλαμβάνει την προεδρία η Λιθουανία – Το Πολυετές Δημοσιονομικό Πλαίσιο το πρώτο τεστ",
+      "link": "https://www.naftemporiki.gr/kosmos/2210653/ee-analamvanei-tin-proedria-i-lithoyania-to-polyetes-dimosionomiko-plaisio-to-proto-test/?utm_source=rss&utm_medium=rss&utm_campaign=ee-analamvanei-tin-proedria-i-lithoyania-to-polyetes-dimosionomiko-plaisio-to-proto-test",
+      "date": "2027-01-01T13:51:41+00:00",
+      "summary": " Η Λιθουανία αναλαμβάνει από σήμερα 1η Ιανουαρίου την εκ περιτροπής προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης, δεσμευόμενη να ενισχύσει την ενότητα, την ασφάλεια και την οικονομική ανταγωνιστικότητα του μπλοκ, προωθώντας&#8230; \n  ΕΕ: Αναλαμβάνει την προεδρία η Λιθουανία &#8211; Το Πολυετές Δημοσιονομικό Πλαίσιο το πρώτο τεστ  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/lithuania.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΕΥΡΩΠΑΙΚΗ ΕΝΩΣΗ",
+        "ΛΙΘΟΥΑΝΙΑ",
+        "ΠΡΟΥΠΟΛΟΓΙΣΜΟΣ Ε.Ε."
+      ],
+      "id": "824d46b9248dd85fc911f659",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Η ΕΑΣΥ Ιωαννίνων βρέθηκε στο πλευρό των αστυνομικών που υποδέχθηκαν το 2027 εν ώρα εργασίας",
+      "link": "https://lawandorder.gr/easy-ioanninon-plevro-astynomikon-2027-1-1/",
+      "date": "2027-01-01T13:51:36+00:00",
+      "summary": "Η ΕΑΣΥ Ιωαννίνων βρέθηκε στο πλευρό των αστυνομικών που υποδέχθηκαν το 2027, ενώ βρισκόντουσαν σε...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/astynomikoi-ioannina-1-1-2027.jpg",
+      "categories": [],
+      "id": "1eaf5a6472086a5ff33fc482",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Economist: Γιατί ένα «Τσερνόμπιλ» της Τεχνητής Νοημοσύνης μοιάζει φέτος τρομακτικά πιθανό",
+      "link": "https://www.naftemporiki.gr/finance/world/2210640/economist-giati-ena-tsernompil-tis-technitis-noimosynis-moiazei-fetos-tromaktika-pithano/?utm_source=rss&utm_medium=rss&utm_campaign=economist-giati-ena-tsernompil-tis-technitis-noimosynis-moiazei-fetos-tromaktika-pithano",
+      "date": "2027-01-01T13:29:29+00:00",
+      "summary": " Πώς θα θυμούνται οι άνθρωποι το 2027 σε έναν αιώνα από σήμερα; Ως τη χρονιά που ο Ντόναλντ Τραμπ άνοιξε ένα νέο μέτωπο στην Κούβα; Ως εκείνη κατά την οποία&#8230; \n  Economist: Γιατί ένα «Τσερνόμπιλ» της Τεχνητής Νοημοσύνης μοιάζει φέτος τρομακτικά πιθανό  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/texniti-noimosyni-tsernobil.jpg",
+      "categories": [
+        "Διεθνή",
+        "2027",
+        "ANTHROPIC",
+        "OPENAI",
+        "TEXNHTH ΝΟΗΜΟΣΥΝΗ",
+        "ΚΥΒΕΡΝΟΕΠΙΘΕΣΕΙΣ"
+      ],
+      "id": "4596f6405e6029dc1cf7111b",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ρωσίδα χάκερ καταζητείται για τις κυβερνοεπιθέσεις σε ψυγεία σούπερ μάρκετ σε όλη την Ευρώπη",
+      "link": "https://lawandorder.gr/rosida-chaker-kyvernoepitheseis-evropi-1-1/",
+      "date": "2027-01-01T13:26:57+00:00",
+      "summary": "Μία 23χρονη Ρωσίδα χάκερ βρίσκεται στο επίκεντρο μεγάλης έρευνας των γερμανικών αρχών για σειρά κυβερνοεπιθέσεων...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/laptop-xaker-hacker-1-1-2027.jpg",
+      "categories": [],
+      "id": "610351d138aee41791cc25bf",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ο Πειραιάς υποδέχθηκε το 2027 με ένα εντυπωσιακό υπερθέαμα φωτός, χρωμάτων και πυροτεχνημάτων",
+      "link": "https://www.naftemporiki.gr/culture/ekdiloseis/2210641/o-peiraias-ypodechthike-to-2027-me-ena-entyposiako-ypertheama-fotos-chromaton-kai-pyrotechnimaton/?utm_source=rss&utm_medium=rss&utm_campaign=o-peiraias-ypodechthike-to-2027-me-ena-entyposiako-ypertheama-fotos-chromaton-kai-pyrotechnimaton",
+      "date": "2027-01-01T13:14:01+00:00",
+      "summary": " Με ένα μοναδικό οπτικοακουστικό υπερθέαμα, γεμάτο φως, μουσική και εντυπωσιακά εφέ, ο Πειραιάς υποδέχθηκε το 2027, γιορτάζοντας με ξεχωριστή λάμψη την έλευση της νέας χρονιάς. \nΤη στιγμή της αλλαγής του&#8230; \n  Ο Πειραιάς υποδέχθηκε το 2027 με ένα εντυπωσιακό υπερθέαμα φωτός, χρωμάτων και πυροτεχνημάτων  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/Piraeus_b.jpeg",
+      "categories": [
+        "Εκδηλώσεις",
+        "2027",
+        "ΕΟΡΤΑΣΤΙΚΕΣ ΕΚΔΗΛΩΣΕΙΣ",
+        "ΛΙΜΑΝΙ ΠΕΙΡΑΙΑ",
+        "ΠΕΙΡΑΙΑΣ",
+        "ΠΡΩΤΟΧΡΟΝΙΑ"
+      ],
+      "id": "10f9c94fba69bf287f82986d",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ε.Ε.: Τέλος από σήμερα στις εισαγωγές ρωσικού LNG",
+      "link": "https://www.naftemporiki.gr/finance/world/2210639/e-e-telos-apo-simera-stis-eisagoges-rosikoy-lng/?utm_source=rss&utm_medium=rss&utm_campaign=e-e-telos-apo-simera-stis-eisagoges-rosikoy-lng",
+      "date": "2027-01-01T13:13:59+00:00",
+      "summary": " Την προμήθεια υγροποιημένου φυσικού αερίου (LNG) από τη Ρωσία σταματά από σήμερα η Ευρωπαϊκή Ένωση. Το μέτρο έχει ως στόχο να στερήσει το Κρεμλίνο από μία σημαντική πηγή χρηματοδότησης του&#8230; \n  Ε.Ε.: Τέλος από σήμερα στις εισαγωγές ρωσικού LNG  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2025/01/fysiko-aerio.jpg",
+      "categories": [
+        "Διεθνή",
+        "LNG",
+        "ΕΥΡΩΠΑΙΚΗ ΕΝΩΣΗ",
+        "ΠΟΛΕΜΟΣ ΣΤΗΝ ΟΥΚΡΑΝΙΑ",
+        "ΡΩΣΙΑ"
+      ],
+      "id": "8c875c771bd46cfa971e92ca",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Βόλος: Χωρίς τις αισθήσεις του ανασύρθηκε 50χρονος από ΙΧ μετά από εκτροπή στην Περιφερειακή Οδό",
+      "link": "https://lawandorder.gr/volos-choris-tis-aisthiseis-tou-anasyrthike-50chronos-apo-ich-meta-apo-ektropi-stin-perifereiaki-odo/",
+      "date": "2027-01-01T13:12:39+00:00",
+      "summary": "Σοβαρό τροχαίο σημειώθηκε το πρωί της Πρωτοχρονιάς στην Περιφερειακή Οδό του Βόλου, στο ύψος της...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/pyrosvestiki-25-11.jpg",
+      "categories": [],
+      "id": "e66ba7b6a83dc779e41da8a9",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Αιγιάλεια: Συνελήφθη άνδρας που πυροβολούσε με αεροβόλο σε αυτοσχέδιο στόχο στον παραλιακό δρόμο της Πούντας",
+      "link": "https://lawandorder.gr/aigialeia-synelifthi-andras-pou-pyrovolouse-me-aerovolo-se-aftoschedio-stocho-ston-paraliako-dromo-tis-pountas/",
+      "date": "2027-01-01T13:01:35+00:00",
+      "summary": "Στη σύλληψη ενός άνδρα προχώρησαν αστυνομικοί σε περιοχή της Αιγιάλειας, καθώς τον εντόπισαν να πυροβολεί...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/ierapetra-peripoliko-xylodarmos-23-2.jpg",
+      "categories": [],
+      "id": "f5e6b49ed9588b4824118ba3",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Το μεγάλο κόλπο με το ροζ αλάτι Ιμαλαΐων – Ο θρύλος με τον Μέγα Αλέξανδρο και πώς έκανε δύο εχθρούς συνεταίρους",
+      "link": "https://www.naftemporiki.gr/kosmos/2210635/to-megalo-kolpo-me-to-roz-alati-imalaion-o-thrylos-me-ton-mega-alexandro-kai-pos-ekane-dyo-echthroys-synetairoys/?utm_source=rss&utm_medium=rss&utm_campaign=to-megalo-kolpo-me-to-roz-alati-imalaion-o-thrylos-me-ton-mega-alexandro-kai-pos-ekane-dyo-echthroys-synetairoys",
+      "date": "2027-01-01T12:54:14+00:00",
+      "summary": " Δύο χιλιόμετρα μέσα στα σπλάχνα ενός βουνού από αλάτι, στην επαρχία Παντζάμπ του Πακιστάν, ο Ουμάρ Περβέζ φωτίζει με τον φακό του έναν στενό, ολισθηρό διάδρομο. \nΟ αέρας είναι δροσερός,&#8230; \n  Το μεγάλο κόλπο με το ροζ αλάτι Ιμαλαΐων – Ο θρύλος με τον Μέγα Αλέξανδρο και πώς έκανε δύο εχθρούς συνεταίρους  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/rozimalaia.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΙΝΔΙΑ",
+        "ΠΑΚΙΣΤΑΝ"
+      ],
+      "id": "d1adf76aac612cd7b1efd3a1",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Κ. Μητσοτάκης στο Φανάρι: Η γεωγραφία δεν αλλάζει – Επιθυμούμε τη συνεργασία με όλους τους γείτονες",
+      "link": "https://www.naftemporiki.gr/politics/2210632/k-mitsotakis-sto-fanari-i-geografia-den-allazei-epithymoyme-ti-synergasia-me-oloys-toys-geitones/?utm_source=rss&utm_medium=rss&utm_campaign=k-mitsotakis-sto-fanari-i-geografia-den-allazei-epithymoyme-ti-synergasia-me-oloys-toys-geitones",
+      "date": "2027-01-01T12:40:31+00:00",
+      "summary": " Την αμέριστη στήριξη της ελληνικής Πολιτείας στο έργο του Οικουμενικού Πατριαρχείου και στους Ρωμιούς της Πολής εξέφρασε ο πρωθυπουργός Κυριάκος Μητσοτάκης, κατά τον χαιρετισμό του στη δεξίωση για την Πρωτοχρονιά&#8230; \n  Κ. Μητσοτάκης στο Φανάρι: Η γεωγραφία δεν αλλάζει &#8211; Επιθυμούμε τη συνεργασία με όλους τους γείτονες  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/mitsotakis_fanari-8.jpg",
+      "categories": [
+        "Πολιτική",
+        "ΚΥΡΙΑΚΟΣ ΜΗΤΣΟΤΑΚΗΣ",
+        "ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΗ",
+        "ΟΙΚΟΥΜΕΝΙΚΟΣ ΠΑΤΡΙΑΡΧΗΣ ΒΑΡΘΟΛΟΜΑΙΟΣ",
+        "ΟΜΟΓΕΝΕΙΑ"
+      ],
+      "id": "709576d8b34745d378a705a4",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Θεσσαλονίκη: Τρεις συλλήψεις για παράνομη μεταφορά μεταναστών – Εντόπισαν τρεις στο πορτ μπαγκάζ αυτοκινήτου",
+      "link": "https://lawandorder.gr/thessaloniki-treis-syllipseis-gia-paranomi-metafora-metanaston-entopisan-treis-sto-port-bagkaz-aftokinitou/",
+      "date": "2027-01-01T12:35:14+00:00",
+      "summary": "Τρεις συλλήψεις για υποθέσεις παράνομης μεταφοράς αλλοδαπών πραγματοποιήθηκαν τις τελευταίες ώρες στη Θεσσαλονίκη, έπειτα από...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/allodapoi-diakinites-1-1.jpg",
+      "categories": [],
+      "id": "c20a5c762d74c5c64ce66e27",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Τουλάχιστον 4.400 νεκροί ή αγνοούμενοι πρόσφυγες και μετανάστες στις θαλάσσιες διαδρομές το 2026",
+      "link": "https://lawandorder.gr/toulachiston-4-400-nekroi-i-agnooumenoi-prosfyges-kai-metanastes-stis-thalassies-diadromes-to-2026/",
+      "date": "2027-01-01T12:23:14+00:00",
+      "summary": "Τουλάχιστον 4.400 πρόσφυγες και μετανάστες έχασαν τη ζωή τους ή αγνοούνται στις έξι βασικές θαλάσσιες...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/metanasteutiko-1-1.jpg",
+      "categories": [],
+      "id": "2e814987544a6b7474b99c85",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Δ. Κουτσούμπας: «Να μη μας νικήσει ο φόβος!» – Η ευχή για το 2027 και το μήνυμα για την Κούβα",
+      "link": "https://www.naftemporiki.gr/politics/2210634/d-koytsoympas-na-mi-mas-nikisei-o-fovos-i-eychi-gia-to-2027-kai-to-minyma-gia-tin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=d-koytsoympas-na-mi-mas-nikisei-o-fovos-i-eychi-gia-to-2027-kai-to-minyma-gia-tin-koyva",
+      "date": "2027-01-01T12:19:47+00:00",
+      "summary": " Με αναφορά στην Κούβα, λίγες ημέρες μετά την αμερικανική στρατιωτική επίθεση στην Αβάνα, επέλεξε να υποδεχθεί το 2027 ο γενικός γραμματέας της ΚΕ του ΚΚΕ, Δημήτρης Κουτσούμπας. \nΜε αφορμή τη&#8230; \n  Δ. Κουτσούμπας: «Να μη μας νικήσει ο φόβος!» – Η ευχή για το 2027 και το μήνυμα για την Κούβα  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/koutsoympas_ypoklopes.jpg",
+      "categories": [
+        "Πολιτική",
+        "ΔΗΜΗΤΡΗΣ ΚΟΥΤΣΟΥΜΠΑΣ",
+        "ΚΟΥΒΑ",
+        "ΠΡΩΤΟΧΡΟΝΙΑ"
+      ],
+      "id": "ab5bf0217d975e952def5ac0",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ν. Χαρδαλιάς: «Κανένας συνάνθρωπός μας δεν γεννιέται μόνο για να αντέχει. Γεννιέται για να ελπίζει και να ονειρεύεται»",
+      "link": "https://www.naftemporiki.gr/politics/2210630/chardalias-kanenas-synanthropos-mas-den-gennietai-mono-gia-na-antechei-gennietai-gia-na-elpizei-kai-na-oneireyetai/?utm_source=rss&utm_medium=rss&utm_campaign=chardalias-kanenas-synanthropos-mas-den-gennietai-mono-gia-na-antechei-gennietai-gia-na-elpizei-kai-na-oneireyetai",
+      "date": "2027-01-01T12:15:26+00:00",
+      "summary": " Ένα μήνυμα ελπίδας, ανθρωπιάς και αξιοπρέπειας έστειλε για το 2027 ο περιφερειάρχης Αττικής, Νίκος Χαρδαλιάς, λίγα λεπτά πριν από την αλλαγή του χρόνου, απευθύνοντας ιδιαίτερες ευχαριστίες σε όσους η Πρωτοχρονιά&#8230; \n  Ν. Χαρδαλιάς: «Κανένας συνάνθρωπός μας δεν γεννιέται μόνο για να αντέχει. Γεννιέται για να ελπίζει και να ονειρεύεται»  -  Η ΝΑ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/chardalias.jpg",
+      "categories": [
+        "Πολιτική",
+        "ΝΙΚΟΣ ΧΑΡΔΑΛΙΑΣ",
+        "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+        "πρωτοχρονι"
+      ],
+      "id": "da32e69b7733f1cfc23b9a9a",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ιεράπετρα: Τρεις συλλήψεις για κλοπές χαλκού από οικοδομές – Με ηλεκτρικά πατίνια κινούνταν οι δράστες",
+      "link": "https://lawandorder.gr/ierapetra-treis-syllipseis-gia-klopes-chalkou-apo-oikodomes-me-ilektrika-patinia-kinountan-oi-drastes/",
+      "date": "2027-01-01T12:10:10+00:00",
+      "summary": "Τρεις νεαροί συνελήφθησαν στην Ιεράπετρα Λασιθίου για κλοπές χαλκού από οικοδομές, ενώ σύμφωνα με τις...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/astynomikoi-16-12.jpg",
+      "categories": [],
+      "id": "f71b34b2b759131872fd8d6f",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Θεσσαλονίκη: Χειροπέδες σε 3 άτομα για παράνομη μεταφορά αλλοδαπών",
+      "link": "https://www.naftemporiki.gr/society/2210629/thessaloniki-cheiropedes-se-3-atoma-gia-paranomi-metafora-allodapon/?utm_source=rss&utm_medium=rss&utm_campaign=thessaloniki-cheiropedes-se-3-atoma-gia-paranomi-metafora-allodapon",
+      "date": "2027-01-01T12:08:12+00:00",
+      "summary": " Τρία άτομα που ενέχονται σε περιπτώσεις παράνομης μεταφοράς αλλοδαπών συνελήφθησαν τις τελευταίες ώρες από αστυνομικούς του Τμήματος Διαχείρισης Μετανάστευσης της Διεύθυνσης Αλλοδαπών Θεσσαλονίκης. \nΣυγκεκριμένα, την παραμονή της Πρωτοχρονιάς, στο πλαίσιο&#8230; \n  Θεσσαλονίκη: Χειροπέδες σε 3 άτομα για παράνομη μεταφορά αλλοδαπών  -  Η ΝΑΥΤΕΜΠΟΡΙ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2022/12/5748150.jpg",
+      "categories": [
+        "Κοινωνία",
+        "ΑΣΤΥΝΟΜΙΚΟ ΔΕΛΤΙΟ",
+        "ΘΕΣΣΑΛΟΝΙΚΗ",
+        "ΜΕΤΑΝΑΣΤΕΥΤΙΚΟ"
+      ],
+      "id": "b861d916eb94b246c2bb1fb7",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Νέα ηλεκτρονική απάτη με το πρόσχημα του επιδόματος θέρμανσης – Πώς παγιδεύουν τους δικαιούχους",
+      "link": "https://lawandorder.gr/nea-ilektroniki-apati-me-to-proschima-tou-epidomatos-thermansis-pos-pagidevoun-tous-dikaiouchous/",
+      "date": "2027-01-01T11:57:04+00:00",
+      "summary": "Με «δόλωμα» το επίδομα θέρμανσης επιχειρούν επιτήδειοι να εξαπατήσουν πολίτες, στέλνοντας παραπλανητικά ηλεκτρονικά μηνύματα και...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/scam-aade1-1.jpg",
+      "categories": [],
+      "id": "11e6b479a4d6d97cc451fa5e",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Μήνυση κατά Καλλιακμάνη από τη γιατρό του Κέντρου Υγείας Αστακού – Τα αδικήματα που επικαλείται",
+      "link": "https://lawandorder.gr/minysi-kata-kalliakmani-apo-ti-giatro-tou-kentrou-ygeias-astakou-ta-adikimata-pou-epikaleitai/",
+      "date": "2027-01-01T11:45:18+00:00",
+      "summary": "Μήνυση σε βάρος του Γιώργου Καλλιακμάνη υπέβαλε η γιατρός του Κέντρου Υγείας Αστακού, μετά την...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/kentro-ygeias-astakos-1-1.jpg",
+      "categories": [],
+      "id": "bdb313152ba8f8d836c1de0e",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Ζελένσκι: «Λαβωμένη λέαινα που συνεχίζει να μάχεται» η Ουκρανία – 6 άμαχοι νεκροί από την έναρξη της εκεχειρίας",
+      "link": "https://www.naftemporiki.gr/kosmos/2210624/zelenski-lavomeni-leaina-poy-synechizei-na-machetai-i-oykrania-6-amachoi-nekroi-apo-tin-enarxi-tis-ekecheirias/?utm_source=rss&utm_medium=rss&utm_campaign=zelenski-lavomeni-leaina-poy-synechizei-na-machetai-i-oykrania-6-amachoi-nekroi-apo-tin-enarxi-tis-ekecheirias",
+      "date": "2027-01-01T11:38:11+00:00",
+      "summary": " Με ένα μήνυμα μαχητικότητας υποδέχθηκε το 2027 ο πρόεδρος της Ουκρανίας Βολοντίμιρ Ζελένσκι, καλώντας τους συμπατριώτες του να είναι περήφανοι για τα επιτεύγματα της χώρας τους, στο μήνυμά του για&#8230; \n  Ζελένσκι: «Λαβωμένη λέαινα που συνεχίζει να μάχεται» η Ουκρανία &#8211; 6 άμαχοι νεκροί από την έναρξη της εκεχειρίας  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/oukrania-2.jpg",
+      "categories": [
+        "Κόσμος",
+        "ΒΟΛΟΝΤΙΜΙΡ ΖΕΛΕΝΣΚΙ",
+        "ΟΥΚΡΑΝΙΑ",
+        "ΠΟΛΕΜΟΣ ΣΤΗΝ ΟΥΚΡΑΝΙΑ"
+      ],
+      "id": "09c0ef1b23664c766bfbe02c",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Περισσότερο χρόνο με την οικογένεια ζητά από τους αστυνομικούς ο π. Αλέξιος Κουρτέσης",
+      "link": "https://lawandorder.gr/perissotero-chrono-me-tin-oikogeneia-zita-apo-tous-astynomikous-o-p-alexios-kourtesis/",
+      "date": "2027-01-01T11:32:23+00:00",
+      "summary": "Στις επιπτώσεις που μπορεί να έχει η πίεση της υπηρεσίας στην προσωπική και οικογενειακή ζωή...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/p.aleksios-1-1.jpg",
+      "categories": [],
+      "id": "783026b47534b8fc522bf205",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Εύβοια: Με τις σειρήνες των πυροσβεστικών οχημάτων υποδέχθηκαν το 2027 οι πυροσβέστες – Το συγκινητικό βίντεο",
+      "link": "https://lawandorder.gr/evvoia-me-tis-seirines-ton-pyrosvestikon-ochimaton-ypodechthikan-to-2027-oi-pyrosvestes-to-sygkinitiko-vinteo/",
+      "date": "2027-01-01T11:19:43+00:00",
+      "summary": "Με έναν ξεχωριστό και συγκινητικό τρόπο υποδέχθηκαν το 2027 οι πυροσβέστες στην Εύβοια, οι οποίοι...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/pyrosbestiki-xmas-1-1.jpg",
+      "categories": [],
+      "id": "5950894189bd61b1345a5d70",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Κύκλωμα με πλαστές διαθήκες και εταιρείες-φαντάσματα μέσω ηλεκτρονικών πλειστηριασμών – Ελέγχονται έξι εταιρείες σε Ελλάδα και Βουλγαρία",
+      "link": "https://lawandorder.gr/kykloma-me-plastes-diathikes-kai-etaireies-fantasmata-meso-ilektronikon-pleistiriasmon-elegchontai-exi-etaireies-se-ellada-kai-voulgaria/",
+      "date": "2027-01-01T11:07:10+00:00",
+      "summary": "Στη δέσμευση περιουσιακών στοιχείων τεσσάρων φυσικών προσώπων και έξι εταιρειών, με έδρα την Ελλάδα και...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/apates-ellada-voulgaria-1-1.jpg",
+      "categories": [],
+      "id": "55a615c0858a08a07f18dc7f",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Γιατί δεν πρέπει να αφήσουμε ποτέ την τεχνητή νοημοσύνη να μπει στην κουζίνα μας",
+      "link": "https://www.naftemporiki.gr/society/2210613/giati-den-prepei-na-afisoyme-pote-tin-techniti-noimosyni-na-mpei-stin-koyzina-mas/?utm_source=rss&utm_medium=rss&utm_campaign=giati-den-prepei-na-afisoyme-pote-tin-techniti-noimosyni-na-mpei-stin-koyzina-mas",
+      "date": "2027-01-01T10:59:54+00:00",
+      "summary": " Σκεφτείτε για λίγο πώς μάθαμε να μαγειρεύουμε. Τους ανθρώπους που είχαμε δίπλα μας και τα πόσα μοιραστήκαμε &#8211; πέρα από το φαγητό. \n-Πόσο αλεύρι βάζεις; \n-Όσο πάρει. \n-Και πόσο νερό;&#8230; \n  Γιατί δεν πρέπει να αφήσουμε ποτέ την τεχνητή νοημοσύνη να μπει στην κουζίνα μας  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
+      "sources": [
+        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+      ],
+      "weight": 1.0,
+      "image": "https://www.naftemporiki.gr/wp-content/uploads/2027/01/mageiriki-mitera-kori-koyzina.jpg",
+      "categories": [
+        "Κοινωνία",
+        "ΑΝΘΡΩΠΙΝΕΣ ΣΧΕΣΕΙΣ",
+        "ΤΕΧΝΗΤΗ ΝΟΗΜΟΣΥΝΗ"
+      ],
+      "id": "eabd1a8e7eea1a5aea519773",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
+      "title": "Χρυσοχοΐδης: Υποδέχθηκε το 2027 στο Κέντρο Επιχειρήσεων της Άμεσης Δράσης – «Δίπλα στους αστυνομικούς που είναι πάντα στο καθήκον»",
+      "link": "https://lawandorder.gr/chrysochoidis-ypodechthike-to-2027-sto-kentro-epicheiriseon-tis-amesis-drasis-dipla-stous-astynomikous-pou-einai-panta-sto-kathikon/",
+      "date": "2027-01-01T10:55:33+00:00",
+      "summary": "Στο Κέντρο Επιχειρήσεων της Άμεσης Δράσης Αττικής βρέθηκε την Πρωτοχρονιά ο υπουργός Προστασίας του Πολίτη,...",
+      "sources": [
+        "Law & Order"
+      ],
+      "weight": 1.0,
+      "image": "https://lawandorder.gr/wp-content/uploads/2027/01/kentro-epixeiriseon-xrisoxoidis-1-1.jpg",
+      "categories": [],
+      "id": "bf448929dbe82b2153aabe21",
+      "selected_at": "2027-01-01T18:42:52.098654+00:00"
+    },
+    {
       "title": "Πάτρα: Συναγερμός σε ΑΤΜ μόλις εννέα λεπτά μετά την αλλαγή του χρόνου",
       "link": "https://lawandorder.gr/patra-synagermos-se-atm-molis-ennea-lepta-meta-tin-allagi-tou-chronou/",
       "date": "2027-01-01T10:41:09+00:00",
@@ -9345,1667 +10739,6 @@
       "categories": [],
       "id": "fc3445b84bf3b163d15159ee",
       "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Politico: «Δεν τεκμηριώνεται» από τις μυστικές υπηρεσίες ο ισχυρισμός Τραμπ περί «πιθανής απειλής» από την Κούβα",
-      "link": "https://www.naftemporiki.gr/kosmos/2209733/politico-den-tekmirionetai-apo-tis-mystikes-ypiresies-o-ischyrismos-tramp-peri-pithanis-apeilis-apo-tin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=politico-den-tekmirionetai-apo-tis-mystikes-ypiresies-o-ischyrismos-tramp-peri-pithanis-apeilis-apo-tin-koyva",
-      "date": "2026-12-29T18:39:15+00:00",
-      "summary": " Η προσπάθεια του Προέδρου Ντόναλντ Τραμπ να πείσει τους Αμερικανούς ότι η Κούβα συνιστά απειλή για την εθνική ασφάλεια προσκρούει σε ένα εμπόδιο: στις εκτιμήσεις των ίδιων των υπηρεσιών του,&#8230; \n  Politico: «Δεν τεκμηριώνεται» από τις μυστικές υπηρεσίες ο ισχυρισμός Τραμπ περί «πιθανής απειλής» από την Κούβα  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/politico_kouba_tramp_apeili.jpg",
-      "categories": [
-        "Κόσμος",
-        "CIA",
-        "ΗΠΑ",
-        "ΚΟΥΒΑ",
-        "ΝΤΟΝΑΛΝΤ ΤΡΑΜΠ"
-      ],
-      "id": "302fd033f2fe148d2c4bba6b",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πρέσβης της Κούβας στην Αθήνα: Οι ΗΠΑ δεν συγχωρούν σε μια μικρή χώρα να ορίζει την τύχη της",
-      "link": "https://www.skai.gr/news/world/presvis-tis-kouvas-stin-athina-oi-ipa-den-sygxoroun-se-mia-mikri-xora-na-orizei-tin-tyxi-t",
-      "date": "2026-12-29T18:36:45+00:00",
-      "summary": "Για μία «αδικαιολόγητη» επιθετική ενέργεια και μία «κατάφωρη παραβίαση του Διεθνούς Δικαίου και του Χάρτη των Ηνωμένων Εθνών» έκανε λόγο ο πρέσβης της Κούβας στην Αθήνα",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/presviskouvas_orangepress.png?itok=M3haAoMj",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "797fd4a6375250dad4d79d25",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κυνηγοί: Στο μικροσκόπιο φωτογραφίες και βίντεο στα social media – Ποιες αναρτήσεις προκαλούν ελέγχους",
-      "link": "https://lawandorder.gr/kynigoi-sto-mikroskopio-fotografies-kai-vinteo-sta-social-media-poies-anartiseis-prokaloun-elegchous/",
-      "date": "2026-12-29T18:33:02+00:00",
-      "summary": "Αυστηρότερους ελέγχους σε φωτογραφίες και βίντεο στα μέσα κοινωνικής δικτύωσης, θα έχουν οι κυνηγοί, μετά...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2025/03/kinigi-15-3.jpg",
-      "categories": [],
-      "id": "7ff5dd7706b4ad7c7bf95091",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Θεσσαλονίκη: 62χρονος υπέστη καρδιακή ανακοπή εν ώρα εργασίας – Οι συνάδελφοί του τον κράτησαν στη ζωή με ΚΑΡΠΑ",
-      "link": "https://lawandorder.gr/thessaloniki-62chronos-ypesti-kardiaki-anakopi-en-ora-ergasias-oi-synadelfoi-tou-ton-kratisan-sti-zoi-me-karpa/",
-      "date": "2026-12-29T18:30:38+00:00",
-      "summary": "Ένας 62χρονος υπέστη καρδιακή ανακοπή ενώ βρισκόταν στον χώρο εργασίας του στην ανατολική Θεσσαλονίκη. Σύμφωνα...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/ekav-20-9-1-1.jpg",
-      "categories": [],
-      "id": "3d5603b2e6b0b552b7256988",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κούβα: Τουλάχιστον επτά συλλήψεις πολιτικών της αντιπολίτευσης μετά τον αμερικανικό βομβαρδισμό",
-      "link": "https://www.naftemporiki.gr/kosmos/2209734/koyva-toylachiston-epta-syllipseis-politikon-tis-antipoliteysis-meta-ton-amerikaniko-vomvardismo/?utm_source=rss&utm_medium=rss&utm_campaign=koyva-toylachiston-epta-syllipseis-politikon-tis-antipoliteysis-meta-ton-amerikaniko-vomvardismo",
-      "date": "2026-12-29T18:29:40+00:00",
-      "summary": " Οι κουβανικές αρχές έχουν προχωρήσει στην κράτηση τουλάχιστον επτά προσώπων της αντιπολίτευσης, μετά τον αμερικανικό βομβαρδισμό ναυπηγείου στην Αβάνα, σύμφωνα με αναφορές οργανώσεων ανθρωπίνων δικαιωμάτων την Τρίτη. \nΗ Μη Κυβερνητική&#8230; \n  Κούβα: Τουλάχιστον επτά συλλήψεις πολιτικών της αντιπολίτευσης μετά τον αμερικανικό βομβαρδισμό  -  Η ΝΑ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/kouba_kori_fintel_kastro.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΚΟΥΒΑ"
-      ],
-      "id": "0f5a270f90eb31d2f3b6ed76",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κωνσταντοπούλου: Στεκόμαστε στο πλευρό της Κούβας - Ντροπή που η κυβέρνηση δεν έχει καταδικάσει τις επιθέσεις",
-      "link": "https://www.skai.gr/news/politics/konstantopoulou-ntropi-pou-i-kyvernisi-den-exei-katadikasei-tis-epitheseis-stin-kouva",
-      "date": "2026-12-29T18:27:10+00:00",
-      "summary": "Η πρόεδρος της Πλεύσης Ελευθερίας τάχθηκε κατά της στρατιωτικής επίθεσης των Ηνωμένων Πολιτειών, ενώ άσκησε και δριμεία κριτική στην κυβέρνηση",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-04/konstantopoulou-eurokinissi.jpg?itok=AhFyjzNL",
-      "categories": [
-        "Πολιτική"
-      ],
-      "id": "1db4d4df99e2a371fcc7a5a2",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ο νέος πρωθυπουργός του Ισραήλ, Αϊζενκοτ, μένει στο ξενοδοχείο γιατί ο Νετανιάχου αρνείται να φύγει από την πρωθυπουργική κατοικία",
-      "link": "https://www.skai.gr/news/world/den-apoxorei-apo-tin-prothypourgiki-katoikia-o-netaniaxou-se-ksenodoxeio-o-aizenkot",
-      "date": "2026-12-29T18:19:55+00:00",
-      "summary": "Το είχε ξανακάνει και το 2021! Η δικαιολογία που επικαλείται",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/aizenkot-netaniaxou.jpg?itok=DlxOYVif",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "18c1a927c88942b41e73bcef",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "BgGPT:  Η Βουλγαρία στις χώρες που αναπτύσσουν και λειτουργούν τα δικά τους συστήματα Τεχνητής Νοημοσύνης",
-      "link": "https://www.naftemporiki.gr/kosmos/2209730/bggpt-i-voylgaria-stis-chores-poy-anaptyssoyn-kai-leitoyrgoyn-ta-dika-toys-systimata-technitis-noimosynis/?utm_source=rss&utm_medium=rss&utm_campaign=bggpt-i-voylgaria-stis-chores-poy-anaptyssoyn-kai-leitoyrgoyn-ta-dika-toys-systimata-technitis-noimosynis",
-      "date": "2026-12-29T18:19:50+00:00",
-      "summary": " Το Ινστιτούτο Επιστήμης Υπολογιστών, Τεχνητής Νοημοσύνης και Τεχνολογίας (INSAIT) του Πανεπιστημίου Σόφιας παρουσίασε το BgGPT το 2024. Μέσα σε λιγότερο από τρία χρόνια, το έργο κατέταξε τη Βουλγαρία μεταξύ των&#8230; \n  BgGPT:  Η Βουλγαρία στις χώρες που αναπτύσσουν και λειτουργούν τα δικά τους συστήματα Τεχνητής Νοημοσύνης  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/BgGPT.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΒΟΥΛΓΑΡΙΑ",
-        "ΤΕΧΝΗΤΗ ΝΟΗΜΟΣΥΝΗ"
-      ],
-      "id": "50b0cbce5a74f7f70a31d9ec",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Για τους περισσότερους Κουβανούς, η καθημερινή επιβίωση παραμένει η προτεραιότητα",
-      "link": "https://www.naftemporiki.gr/kosmos/2209728/gia-toys-perissoteroys-koyvanoys-i-kathimerini-epiviosi-paramenei-i-proteraiotita/?utm_source=rss&utm_medium=rss&utm_campaign=gia-toys-perissoteroys-koyvanoys-i-kathimerini-epiviosi-paramenei-i-proteraiotita",
-      "date": "2026-12-29T18:18:45+00:00",
-      "summary": " Όταν οι αμερικανικές βόμβες έπεσαν στην Κούβα νωρίς τη Δευτέρα, το έδαφος σείστηκε κάτω από έναν πληθυσμό που ήδη ταλαιπωρούνταν από τη χειρότερη οικονομική κρίση του νησιού εδώ και δεκαετίες.&#8230; \n  Για τους περισσότερους Κουβανούς, η καθημερινή επιβίωση παραμένει η προτεραιότητα  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/kouba_epibiosi_proteraiotita.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΑΒΑΝΑ",
-        "ΗΠΑ",
-        "ΚΑΥΣΙΜΑ",
-        "ΚΟΥΒΑ",
-        "ΜΕΤΑΝΑΣΤΕΥΤΙΚΟ/ΠΡΟΣΦΥΓΙΚΟ",
-        "ΝΤΟΝΑΛΝΤ ΤΡΑΜΠ",
-        "ΤΟΥΡΙΣΜΟΣ",
-        "ΦΙΝΤΕΛ ΚΑΣΤΡΟ (1926-2016)"
-      ],
-      "id": "181ca590a03957904020225d",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Υγειονομική κάλυψη μετά τα 18: Τι αλλάζει για τους νέους που εργάζονται ή μένουν χωρίς ασφάλιση",
-      "link": "https://lawandorder.gr/ygeionomiki-kalypsi-meta-ta-18-ti-allazei-gia-tous-neous-pou-ergazontai-i-menoun-choris-asfalisi/",
-      "date": "2026-12-29T18:18:01+00:00",
-      "summary": "Παρατείνεται η δυνατότητα υγειονομικής κάλυψης των παιδιών ως προστατευόμενων μελών μετά την ενηλικίωσή τους, ενώ...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2025/08/ergazomenoi-pixabay-25-08-2025-1.jpg",
-      "categories": [],
-      "id": "0f66f69595eaf0674e46deaa",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Καστοριά: Πυρκαγιά σε στέγη πολυκατοικίας με φωτοβολταϊκά στο Άργος Ορεστικό",
-      "link": "https://www.naftemporiki.gr/society/2209729/kastoria-pyrkagia-se-stegi-polykatoikias-me-fotovoltaika-sto-argos-orestiko/?utm_source=rss&utm_medium=rss&utm_campaign=kastoria-pyrkagia-se-stegi-polykatoikias-me-fotovoltaika-sto-argos-orestiko",
-      "date": "2026-12-29T18:08:25+00:00",
-      "summary": " Πυρκαγιά εκδηλώθηκε το απόγευμα της Τρίτης 29 Δεκεμβρίου 2026 σε στέγη τριώροφης πολυκατοικίας, στην οποία υπάρχουν εγκατεστημένα φωτοβολταϊκά, στο Άργος Ορεστικό Καστοριάς. \nΤο Κέντρο Επιχειρήσεων του Πυροσβεστικού Σώματος ενημερώθηκε για&#8230; \n  Καστοριά: Πυρκαγιά σε στέγη πολυκατοικίας με φωτοβολταϊκά στο Άργος Ορεστικό  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/pyrosvestiki-katerini.jpg",
-      "categories": [
-        "Κοινωνία",
-        "ΠΥΡΚΑΓΙΕΣ",
-        "ΦΩΤΙΑ ΤΩΡΑ"
-      ],
-      "id": "c3c219ed5201c2a4c6db2fa5",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ιωάννινα: Στο νοσοκομείο ανήλικη με μέθη – Συνελήφθη εργαζόμενη καταστήματος για διάθεση αλκοόλ",
-      "link": "https://lawandorder.gr/ioannina-sto-nosokomeio-aniliki-me-methi-synelifthi-ergazomeni-katastimatos-gia-diathesi-alkool/",
-      "date": "2026-12-29T18:07:00+00:00",
-      "summary": "Σε νοσοκομείο στα Ιωάννινα μεταφέρθηκε ανήλικη σε κατάσταση μέθης τις πρώτες πρωινές ώρες της Δευτέρας (28/12),...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/anhlikoi-potiria-alkool.jpg",
-      "categories": [],
-      "id": "648745a0e054b8c32acbd465",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "«Κυκλώνας-βόμβα» στις ΗΠΑ: Τουλάχιστον 3 νεκροί, χωρίς ρεύμα 600.000 νοικοκυριά (Βίντεο)",
-      "link": "https://www.skai.gr/news/world/kyklonas-vomva-stis-ipa-toulaxiston-3-nekroi-xoris-reyma-600000-noikokyria",
-      "date": "2026-12-29T18:06:25+00:00",
-      "summary": "Εκατομμύρια κάτοικοι παραμένουν υπό προειδοποιήσεις για ακραία καιρικά φαινόμενα. Η πόλη της Νέας Υόρκης έσπασε ημερήσια ρεκόρ βροχόπτωσης δεκαετιών",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/ap_nea_iorki_vroxi.jpg?itok=JoUm94ZJ",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "5de79ecdf6c760e92a082062",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ο σχεδιασμός του 2027 στο τραπέζι του Υπουργικού – Αναμένεται τοποθέτηση Μητσοτάκη για τον εκλογικό νόμο",
-      "link": "https://www.naftemporiki.gr/politics/2209726/o-schediasmos-toy-2027-sto-trapezi-toy-ypoyrgikoy-anamenetai-topothetisi-mitsotaki-gia-ton-eklogiko-nomo/?utm_source=rss&utm_medium=rss&utm_campaign=o-schediasmos-toy-2027-sto-trapezi-toy-ypoyrgikoy-anamenetai-topothetisi-mitsotaki-gia-ton-eklogiko-nomo",
-      "date": "2026-12-29T18:06:22+00:00",
-      "summary": " Με επίκεντρο τις κυβερνητικές προτεραιότητες για το 2027 συνεδριάζει αύριο, Τετάρτη 30 Δεκεμβρίου, στις 11.00 το πρωί, στο Μέγαρο Μαξίμου, το Υπουργικό Συμβούλιο, υπό την προεδρία του Κυριάκου Μητσοτάκη. \nΜε&#8230; \n  Ο σχεδιασμός του 2027 στο τραπέζι του Υπουργικού &#8211; Αναμένεται τοποθέτηση Μητσοτάκη για τον εκλογικό νόμο  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/05/mitsotakis-8.jpg",
-      "categories": [
-        "Πολιτική",
-        "ΕΚΛΟΓΙΚΟΣ ΝΟΜΟΣ",
-        "ΚΥΡΙΑΚΟΣ ΜΗΤΣΟΤΑΚΗΣ",
-        "ΥΠΟΥΡΓΙΚΟ ΣΥΜΒΟΥΛΙΟ"
-      ],
-      "id": "ee591ad65a81b77816f5ee97",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Έως 100% η χρηματοδότηση της αναβάθμισης του Χιονοδρομικού Κέντρου Ανηλίου - Η απάντηση του υπουργείου Τουρισμού στον Κατρίνη",
-      "link": "https://www.skai.gr/news/politics/eos-100-i-xrimatodotisi-tis-anavathmisis-tou-xionodromikou-kentrou-aniliou-i-apantisi-tou",
-      "date": "2026-12-29T18:05:10+00:00",
-      "summary": "Το υπουργείο Τουρισμού απαντά στις δηλώσεις του βουλευτή του ΠΑΣΟΚ Μιχάλη Κατρίνη σχετικά με τη χρηματοδότηση της αναβάθμισης του Χιονοδρομικού Κέντρου Ανηλίου",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2025-09/ypourgeio-tourismou-eurokinissi.jpg?itok=bjNPYC_A",
-      "categories": [
-        "Πολιτική"
-      ],
-      "id": "bce6332d3afdcb47dee079ca",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ώρα ευθυνών για τους κολοσσούς του AI: Οι «5» της Big Tech «απολογούνται» στο Κογκρέσο",
-      "link": "https://www.naftemporiki.gr/kosmos/2209725/ora-eythynon-gia-toys-kolossoys-toy-ai-oi-5-tis-big-tech-apologoyntai-sto-kogkreso/?utm_source=rss&utm_medium=rss&utm_campaign=ora-eythynon-gia-toys-kolossoys-toy-ai-oi-5-tis-big-tech-apologoyntai-sto-kogkreso",
-      "date": "2026-12-29T18:02:03+00:00",
-      "summary": " Οι διευθύνοντες σύμβουλοι των κορυφαίων τεχνολογικών εταιρειών -Ντάριο Αμοντέι (Anthropic), Σαμ Άλτμαν (OpenAI), Μαρκ Ζάκερμπεργκ (Meta), Έλον Μασκ (SpaceX) και Σούνταρ Πιτσάι (Google) -θα καταθέσουν τον Φεβρουάριο ενώπιον της Επιτροπής&#8230; \n  Ώρα ευθυνών για τους κολοσσούς του AI: Οι «5» της Big Tech «απολογούνται» στο Κογκρέσο  -  Η ΝΑΥΤΕΜΠΟΡ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/02/congress.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΕΛΟΝ ΜΑΣΚ",
-        "ΚΟΓΚΡΕΣΟ",
-        "ΜΑΡΚ ΖΑΚΕΡΜΠΕΡΓΚ",
-        "ΝΤΑΡΙΟ ΑΜΟΝΤΕΙ",
-        "ΤΕΧΝΗΤΗ ΝΟΗΜΟΣΥΝΗ"
-      ],
-      "id": "cc082c8626fe6a177c4bc37a",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ο Τραμπ βλέπει «υπερόπλα» στην Κούβα αλλά οι ειδικοί μιλούν για drones... σε τιμή ευκαιρίας 150 λιρών από το Amazon",
-      "link": "https://www.skai.gr/news/world/kouva-apo-ta-yperopla-tou-tramp-sta-drones-ton-50-liron-tou-amazon",
-      "date": "2026-12-29T18:00:53+00:00",
-      "summary": "Οι ισχυρισμοί Τραμπ για τα «υπερόπλα» της Κούβας προκαλούν αμφιβολίες, καθώς ειδικοί εντοπίζουν παρόμοια drones... σε διαδικτυακές πλατφόρμες αγορών",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/fewfewf.jpg?itok=a_V6GrnH",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "a34e14e0636eb28a90a9a5e8",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Συνελήφθη επιχειρηματίας από τη Βενεζουέλα που διατηρούσε δεσμούς με τον Μαδούρο – Κατηγορίες για ξέπλυμα χρήματος",
-      "link": "https://www.naftemporiki.gr/kosmos/2209724/ipa-synelifthi-epicheirimatias-apo-ti-venezoyela-poy-diatiroyse-desmoys-me-ton-madoyro-katigories-gia-xeplyma-chrimatos/?utm_source=rss&utm_medium=rss&utm_campaign=ipa-synelifthi-epicheirimatias-apo-ti-venezoyela-poy-diatiroyse-desmoys-me-ton-madoyro-katigories-gia-xeplyma-chrimatos",
-      "date": "2026-12-29T17:59:08+00:00",
-      "summary": " Το υπουργείο Δικαιοσύνης των ΗΠΑ ανακοίνωσε την Τρίτη ότι μια ειδική ομάδα του υπουργείου Εσωτερικής Ασφάλειας συνέλαβε έναν Βενεζουελανό επιχειρηματία, ο οποίος διατηρεί δεσμούς με την κυβέρνηση του έκπτωτου προέδρου&#8230; \n  ΗΠΑ: Συνελήφθη επιχειρηματίας από τη Βενεζουέλα που διατηρούσε δεσμούς με τον Μαδούρο &#8211; Κατηγορίες για ξέπλυμα χρήμ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/ipa_syllipsi_epixeirimatias_benezouela.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΒΕΝΕΖΟΥΕΛΑ",
-        "ΗΠΑ",
-        "ΝΙΚΟΛΑΣ ΜΑΔΟΥΡΟ",
-        "ΞΕΠΛΥΜΑ ΧΡΗΜΑΤΟΣ"
-      ],
-      "id": "40da0d618d7fd86bc4a05012",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πύργος: Η στιγμή που ο 11χρονος παραδίδει 300.000 ευρώ στους απατεώνες – Δείτε βίντεο",
-      "link": "https://lawandorder.gr/pyrgos-i-stigmi-pou-o-11chronos-paradidei-300-000-evro-stous-apateones-deite-vinteo/",
-      "date": "2026-12-29T17:55:12+00:00",
-      "summary": "Επιτήδειοι εξαπάτησαν ένα 11χρονο αγόρι στον Πύργο και το έπεισαν να τους παραδώσει 300.000 ευρώ....",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/pyrgos-apati-29-12.jpg",
-      "categories": [],
-      "id": "eb632887a49d13181302df11",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πρέσβης Κούβας στην Ελλάδα: Θα υπερασπιστούμε την πατρίδα μας – Απαράδεκτος και γελοίος ο ισχυρισμός των ΗΠΑ περί απειλής",
-      "link": "https://www.naftemporiki.gr/kosmos/2209714/presvis-koyvas-stin-ellada-tha-yperaspistoyme-tin-patrida-mas-aparadektos-kai-geloios-o-ischyrismos-ton-ipa-peri-apeilis/?utm_source=rss&utm_medium=rss&utm_campaign=presvis-koyvas-stin-ellada-tha-yperaspistoyme-tin-patrida-mas-aparadektos-kai-geloios-o-ischyrismos-ton-ipa-peri-apeilis",
-      "date": "2026-12-29T17:52:50+00:00",
-      "summary": " Ο πρέσβης της Κούβας στην Ελλάδα, Αραμίς Φουέντε Ερνάντες, εξαπέλυσε «κεραυνούς» κατά της Ουάσιγκτον, στον απόηχο της χθεσινής αμερικανικής επίθεσης. \nΑναφερόμενος στο ενδεχόμενο κλιμάκωσης από τις ΗΠΑ, ο Κουβανός διπλωμάτης&#8230; \n  Πρέσβης Κούβας στην Ελλάδα: Θα υπερασπιστούμε την πατρίδα μας &#8211; Απαράδεκτος και γελοίος ο ισχυρισμός των ΗΠΑ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/presbis_kouba_ellas.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΗΠΑ",
-        "ΚΟΥΒΑ"
-      ],
-      "id": "d8d3a7bf182bb09f86e5f840",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "29 Δεκεμβρίου 1918: Η μνημειώδης επιστολή του Γερμανού Καραβαγγέλη για τα δεινά των Ελλήνων του Πόντου",
-      "link": "https://www.naftemporiki.gr/society/2209719/29-dekemvrioy-1918-i-mnimeiodis-epistoli-toy-germanoy-karavaggeli-gia-ta-deina-ton-ellinon-toy-pontoy/?utm_source=rss&utm_medium=rss&utm_campaign=29-dekemvrioy-1918-i-mnimeiodis-epistoli-toy-germanoy-karavaggeli-gia-ta-deina-ton-ellinon-toy-pontoy",
-      "date": "2026-12-29T17:49:12+00:00",
-      "summary": " Σαν σήμερα, στις 29 Δεκεμβρίου 1918, ο μητροπολίτης Αμάσειας και Σαμψούντας Γερμανός Καραβαγγέλης απηύθυνε επιστολή προς τον Κωνσταντίνο Κωνσταντινίδη, πρόεδρο της επιτροπής των Αλύτρωτων Ελλήνων του Πόντου, με έδρα τη&#8230; \n  29 Δεκεμβρίου 1918: Η μνημειώδης επιστολή του Γερμανού Καραβαγγέλη για τα δεινά των Ελλήνων του Πόντου  -  Η ΝΑΥΤΕΜΠΟΡΙΚ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/germanos.jpg",
-      "categories": [
-        "Κοινωνία",
-        "ΠΟΝΤΟΣ"
-      ],
-      "id": "7358121cc4f124cbc75747da",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ιωάννινα: Ταυτοποιήθηκε αλλοδαπός για τέσσερις κλοπές από το ίδιο σούπερ μάρκετ – Άρπαξε προϊόντα αξίας 4.500 ευρώ",
-      "link": "https://lawandorder.gr/ioannina-taftopoiithike-allodapos-gia-tesseris-klopes-apo-to-idio-souper-market-arpaxe-proionta-axias-4-500-evro/",
-      "date": "2026-12-29T17:44:50+00:00",
-      "summary": "Τέσσερις κλοπές από το ίδιο σούπερ μάρκετ στα Ιωάννινα εξιχνίασε η Αστυνομία, ταυτοποιώντας έναν αλλοδαπό...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2025/07/ioannina-xylokopisan-21chrono-opado-treis-syllipseis-apo-tin-astynomia-25-7-25.jpg",
-      "categories": [],
-      "id": "5fedd6ce6d37b61ee21f700f",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "ERGO Ασφαλιστική και CrediaBank υπέγραψαν δεκαετή συμφωνία για τη διάθεση ασφαλιστικών προϊόντων Ζωής, Υγείας και Επενδυτικών Προγραμμάτων",
-      "link": "https://www.skai.gr/news/business/ergo-asfalistiki-kai-crediabank-ypegrapsan-dekaeti-symfonia-gia-ti-diathesi-asfalistikon-p",
-      "date": "2026-12-29T17:42:34+00:00",
-      "summary": "Η συμφωνία εντάσσεται στο πλαίσιο της πολυκαναλικής στρατηγικής της ERGO, η οποία αξιοποιεί συμπληρωματικά τα διαφορετικά κανάλια διανομής και αναπτύσσει στρατηγικές συνεργασίες",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2025-09/crediabank_ape.jpeg?itok=djVvCl66",
-      "categories": [
-        "BUSINESS"
-      ],
-      "id": "4e93c7e44dc7344057a6c61e",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πρέσβης Κούβας στον ΟΗΕ: «Δειλή» η επίθεση των ΗΠΑ – Έκκληση για αποτροπή και αποκλιμάκωση",
-      "link": "https://www.naftemporiki.gr/kosmos/2209715/presvis-koyvas-ston-oie-deili-i-epithesi-ton-ipa-ekklisi-gia-apotropi-kai-apoklimakosi/?utm_source=rss&utm_medium=rss&utm_campaign=presvis-koyvas-ston-oie-deili-i-epithesi-ton-ipa-ekklisi-gia-apotropi-kai-apoklimakosi",
-      "date": "2026-12-29T17:42:02+00:00",
-      "summary": " Ο εκπρόσωπος της Κούβας στα Ηνωμένα Έθνη κατηγόρησε την Τρίτη τις Ηνωμένες Πολιτείες ότι θέτουν σε κίνδυνο την περιφερειακή και διεθνή ασφάλεια, μετά τα αμερικανικά πλήγματα στο νησί, κάνοντας λόγο&#8230; \n  Πρέσβης Κούβας στον ΟΗΕ: «Δειλή» η επίθεση των ΗΠΑ &#8211; Έκκληση για αποτροπή και αποκλιμάκωση  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/cubohe.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΗΠΑ",
-        "ΚΟΥΒΑ",
-        "ΟΗΕ"
-      ],
-      "id": "7ba439d924e65fc9a2c52d54",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ζάκερμπεργκ, Μασκ, Άλτμαν και Αμοντέι καταθέτουν στο Κογκρέσο στις 9 Φεβρουαρίου για τη ρύθμιση της AI",
-      "link": "https://www.skai.gr/news/world/kogkreso-zakermpergk-mask-altman-kai-amontei-katathetoun-gia-ti-rythmisi-tis-ai",
-      "date": "2026-12-29T17:37:11+00:00",
-      "summary": "Η σημαντική αύξηση των κυβερνοεπιθέσεων και άλλων περιστατικών διαρροής δεδομένων έχει ανάγει τη ρύθμιση της AI σε ζήτημα ολοένα και μεγαλύτερης σημασίας",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/ap_amodei_trump_zuckerberg.jpg?itok=36MiELLn",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "c18a743a6387b3e62d318c48",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Η Αργεντινή αυξάνει την τιμή του «χρυσού διαβατηρίου» στα 500.000 δολάρια, με πρόσθετες προϋποθέσεις διαμονής",
-      "link": "https://www.naftemporiki.gr/finance/world/2209710/i-argentini-ayxanei-tin-timi-toy-chrysoy-diavatirioy-sta-500-000-dolaria-me-prosthetes-proypotheseis-diamonis/?utm_source=rss&utm_medium=rss&utm_campaign=i-argentini-ayxanei-tin-timi-toy-chrysoy-diavatirioy-sta-500-000-dolaria-me-prosthetes-proypotheseis-diamonis",
-      "date": "2026-12-29T17:34:09+00:00",
-      "summary": " Η Αργεντινή αύξησε το ελάχιστο ποσό επένδυσης που απαιτείται για τους αλλοδαπούς που επιδιώκουν να αποκτήσουν την υπηκοότητα μέσω του νέου προγράμματος «υπηκοότητα μέσω επένδυσης» στα 500.000 δολάρια —από τα&#8230; \n  Η Αργεντινή αυξάνει την τιμή του «χρυσού διαβατηρίου» στα 500.000 δολάρια, με πρόσθετες προϋποθέσεις διαμονής  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/argentini_xryso_diabatirio.jpg",
-      "categories": [
-        "Διεθνή",
-        "ΑΡΓΕΝΤΙΝΗ",
-        "ΕΠΕΝΔΥΣΕΙΣ",
-        "ΧΑΒΙΕΡ ΜΙΛΕΙ"
-      ],
-      "id": "7406a0fab04d89582bdcae9a",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Φρεάτια: Οι δήμοι αναλαμβάνουν τον καθαρισμό τους – Τι προβλέπει η νέα εγκύκλιος του Υπουργείου Εσωτερικών",
-      "link": "https://lawandorder.gr/freatia-oi-dimoi-analamvanoun-ton-katharismo-tous-ti-provlepei-i-nea-egkyklios-tou-ypourgeiou-esoterikon/",
-      "date": "2026-12-29T17:33:48+00:00",
-      "summary": "Στους δήμους αναθέτει την ευθύνη για τον καθαρισμό και τη διατήρηση σε λειτουργική κατάσταση των...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2025/02/freatio-aspropyrgos-12-02-2025.jpg",
-      "categories": [],
-      "id": "7a2afd412ca6440d5794c62d",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Έκτακτη συνεδρίαση του ΣΑ του ΟΗΕ: Η Ελλάδα καλεί σε αυτοσυγκράτηση και πολιτικές μεταρρυθμίσεις στην Κούβα",
-      "link": "https://www.skai.gr/news/world/ektakti-synedriasi-tou-sa-tou-oie-i-ellada-kalei-se-aytosygkratisi-kai-politikes-metarryth",
-      "date": "2026-12-29T17:31:42+00:00",
-      "summary": "Η Αγλαΐα Μπαλτά ζήτησε να απέχουν από ενέργειες που θα μπορούσαν να επιδεινώσουν περαιτέρω την κατάσταση",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/screenshot_2026-12-29_192628.png?itok=HQA2TKhM",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "7e0ac324092efe4846c03d4d",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Καστοριά: Φωτιά σε στέγη πολυκατοικίας με φωτοβολταϊκά - Απομακρύνθηκαν προληπτικά οι κάτοικοι",
-      "link": "https://www.skai.gr/news/greece/kastoria-fotia-se-stegi-polykatoikias-me-fotovoltaika",
-      "date": "2026-12-29T17:30:10+00:00",
-      "summary": "Στο σημείο κινητοποιήθηκαν 18 πυροσβέστες με εννέα οχήματα - Οι πυροσβεστικές δυνάμεις προχώρησαν στην προληπτική απομάκρυνση των κατοίκων της πολυκατοικίας",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/pirosvestiki_eurokinissi_2.jpg?itok=ntEVMRLz",
-      "categories": [
-        "Ελλάδα"
-      ],
-      "id": "2cf7e710df45453cc5f05163",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "ΙΣΑ: Αντιδράσεις για την ανάθεση της επιστημονικής ευθύνης του Τμήματος Ανοσολογίας – Ιστοσυμβατότητας του «Ευαγγελισμού» σε μη ιατρό",
-      "link": "https://www.naftemporiki.gr/society/2209707/isa-antidraseis-gia-tin-anathesi-tis-epistimonikis-eythynis-toy-tmimatos-anosologias-istosymvatotitas-toy-eyaggelismoy-se-mi-iatro/?utm_source=rss&utm_medium=rss&utm_campaign=isa-antidraseis-gia-tin-anathesi-tis-epistimonikis-eythynis-toy-tmimatos-anosologias-istosymvatotitas-toy-eyaggelismoy-se-mi-iatro",
-      "date": "2026-12-29T17:26:22+00:00",
-      "summary": " Την απαρέγκλιτη εφαρμογή της κείμενης νομοθεσίας, ζητά ο Ιατρικός Σύλλογος Αθηνών με επιστολή του προς την διοίκηση του Νοσοκομείου «Ο Ευαγγελισμός- Πολυκλινική», εκφράζοντας την έντονη αντίθεσή του, στο ενδεχόμενο ανάθεσης&#8230; \n  ΙΣΑ: Αντιδράσεις για την ανάθεση της επιστημονικής ευθύνης του Τμήματος Ανοσολογίας &#8211; Ιστοσυμβατότητας του «Ε",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/Isa-e1798565101672.jpg",
-      "categories": [
-        "Κοινωνία",
-        "ΕΣΥ - ΝΟΣΟΚΟΜΕΙΑ",
-        "ΙΑΤΡΙΚΟΣ ΣΥΛΛΟΓΟΣ ΑΘΗΝΩΝ"
-      ],
-      "id": "adaa123d56952bbcdbbef103",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Politico: Εκθέσεις-φωτιά για την επίθεση στην Κούβα - Οι μυστικές υπηρεσίες των ΗΠΑ δεν έβλεπαν επικείμενη απειλή",
-      "link": "https://www.skai.gr/news/world/politico-oi-mystikes-ypiresies-ton-ipa-den-evlepan-epikeimeni-apeili-apo-tin-kouva",
-      "date": "2026-12-29T17:25:18+00:00",
-      "summary": "Σε σειρά εκθέσεων σχετικά με τις απειλές για την εθνική ασφάλεια, οι οποίες δημοσιοποιήθηκαν τους τελευταίους 13 μήνες, δεν γινόταν καμία αναφορά σε πιθανά σχέδια της Κούβας να επιτεθεί στις ΗΠΑ",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/trump-donald-meta-kouva-foto.jpg?itok=CYPXb_gq",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "7b02eed3ac9e383f842b5aa0",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Καινοτόμο εργαλείο AI εντοπίζει «κρυφή» φλεγμονή στην καρδιά χρόνια πριν από το έμφραγμα",
-      "link": "https://www.skai.gr/news/health/kardia-kainotomo-ergaleio-ai-entopizei-kryfi-flegmoni-xronia-prin-apo-to-emfragma",
-      "date": "2026-12-29T17:24:41+00:00",
-      "summary": "Ο έγκαιρος εντοπισμός της σε άτομα χωρίς συμπτώματα κακής υγείας θα μπορούσε να αναδείξει όσους κινδυνεύουν από μελλοντικό έμφραγμα",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/shutterstock_aksoniki_tomografos_kardia.jpg?itok=Wi2fF3Ev",
-      "categories": [
-        "Υγεία"
-      ],
-      "id": "a3106235acb79e3c2713d870",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Θεσσαλονίκη: Καρδιακή ανακοπή υπέστη 62χρονος στον χώρο εργασίας του – Τον επανέφεραν στη ζωή",
-      "link": "https://www.naftemporiki.gr/society/2209708/thessaloniki-kardiaki-anakopi-ypesti-62chronos-ston-choro-ergasias-toy-ton-epaneferan-sti-zoi/?utm_source=rss&utm_medium=rss&utm_campaign=thessaloniki-kardiaki-anakopi-ypesti-62chronos-ston-choro-ergasias-toy-ton-epaneferan-sti-zoi",
-      "date": "2026-12-29T17:21:10+00:00",
-      "summary": " Καρδιακή ανακοπή υπέστη την Τρίτη 29 Δεκεμβρίου ένας 62χρονος άνδρας, την ώρα που βρισκόταν στον χώρο εργασίας του, στην ανατολική Θεσσαλονίκη. \nΣύμφωνα με την ενημέρωση του ΕΚΑΒ Θεσσαλονίκης, οι συνάδελφοί&#8230; \n  Θεσσαλονίκη: Καρδιακή ανακοπή υπέστη 62χρονος στον χώρο εργασίας του &#8211; Τον επανέφεραν στη ζωή  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2025/07/asfenoforo-ekav-8.jpg",
-      "categories": [
-        "Κοινωνία",
-        "ΕΚΑΒ",
-        "ΘΕΣΣΑΛΟΝΙΚΗ"
-      ],
-      "id": "5a2ad6e4cfd1a7fc22584b85",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ιωάννινα: Επτάχρονος βρέθηκε ταυτόχρονα θετικός σε τρεις ασθένειες – Έκπληκτοι οι γιατροί με τα αποτελέσματα των τεστ",
-      "link": "https://lawandorder.gr/ioannina-eptachronos-vrethike-taftochrona-thetikos-se-treis-astheneies-ekpliktoi-oi-giatroi-me-ta-apotelesmata-ton-test/",
-      "date": "2026-12-29T17:20:22+00:00",
-      "summary": "Με ένα σπάνιο περιστατικό ήρθαν αντιμέτωποι οι γιατροί του νοσοκομείου στα Ιωάννινα, καθώς ένας 7χρονος...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/nosokomeio-24-9.jpg",
-      "categories": [],
-      "id": "d1bc6b0f2ab956be336dbc69",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ο πόλεμος και η ακρίβεια «ψαλιδίζουν» την Πρωτοχρονιά στη Ρωσία - Οικονομία ακόμη και στα γιορτινά έλατα",
-      "link": "https://www.skai.gr/news/world/rosia-protoxronia-sti-skia-tou-polemou-kai-tis-akriveias-oikonomia-akomi-kai-sta-elata?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=amarouli",
-      "date": "2026-12-29T17:13:01+00:00",
-      "summary": "Η αύξηση του ΦΠΑ και η ακρίβεια στη σκιά του πολέμου στην Ουκρανία αλλάζουν τις εορταστικές συνήθειες - Φθηνότερα έλατα ή κλαδιά επιλέγουν οι καταναλωτές",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/feedelio/ap-christmas-russia.jpg?itok=ybDVcmor",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "9cde976e6e7003ca09ea766b",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Όνειρο θερινής νυκτός οι διακοπές του 2027",
-      "link": "https://www.naftemporiki.gr/finance/economy/2209705/oneiro-therinis-nyktos-oi-diakopes-toy-2027/?utm_source=rss&utm_medium=rss&utm_campaign=oneiro-therinis-nyktos-oi-diakopes-toy-2027",
-      "date": "2026-12-29T17:12:30+00:00",
-      "summary": " Είδος προς… εξαφάνιση κινδυνεύουν να αποδειχθούν οι θερινές διακοπές το 2027. Σύμφωνα με τα αναλυτικά στοιχεία έρευνας της Ευρωπαϊκής Κεντρικής Τράπεζας, τα οποία διατέθηκαν κατόπιν αιτήματος στη «Ν», περισσότεροι από&#8230; \n  Όνειρο θερινής νυκτός οι διακοπές του 2027  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/therines_diakopes_ekt_ellada.jpg",
-      "categories": [
-        "Οικονομία",
-        "ΔΙΑΚΟΠΕΣ",
-        "ΕΥΡΩΠΑΙΚΗ ΚΕΝΤΡΙΚΗ ΤΡΑΠΕΖΑ"
-      ],
-      "id": "8deeaba5139982e66e9c1f2d",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κέρκυρα: 16χρονος παρέλαβε δέμα με κοκαΐνη και κάνναβη – Συνελήφθησαν και οι γονείς του",
-      "link": "https://lawandorder.gr/kerkyra-16chronos-parelave-dema-me-kokaini-kai-kannavi-synelifthisan-kai-oi-goneis-tou/",
-      "date": "2026-12-29T17:09:50+00:00",
-      "summary": "Στη σύλληψη ενός 16χρονου και των δύο γονέων του προχώρησαν στελέχη του Λιμενικού Σώματος στην...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/peripoliko-27-11.jpg",
-      "categories": [],
-      "id": "6413bfcb0e0f303488646429",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "«Πιο κοντά στην αλήθεια» η εισαγγελία της Σερβίας για την έκρηξη στο Μπάριτς – Ανοιχτή σε ρωσική συνδρομή στην έρευνα η νέα ηγεσία",
-      "link": "https://www.skai.gr/news/world/pio-konta-stin-alitheia-i-eisaggelia-tis-servias-gia-tin-ekriksi-sto-mparits?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=mkiassou",
-      "date": "2026-12-29T17:06:57+00:00",
-      "summary": "Η σερβική εισαγγελία βρίσκεται πλέον «πιο κοντά στην αλήθεια» σχετικά με τα αίτια της φονικής έκρηξης στο εργοστάσιο αμυντικής βιομηχανίας «Prva iskra»",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων",
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/apserbia.jpg?itok=EMga1_aE",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "9ef4a7385ea899943b98155b",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Στο τραπέζι πλαφόν στους μισθούς των οδηγών της Formula 1",
-      "link": "https://www.naftemporiki.gr/sports/2209703/sto-trapezi-plafon-stoys-misthoys-ton-odigon-tis-formula-1/?utm_source=rss&utm_medium=rss&utm_campaign=sto-trapezi-plafon-stoys-misthoys-ton-odigon-tis-formula-1",
-      "date": "2026-12-29T17:06:24+00:00",
-      "summary": " Ο πρόεδρος της FIA, Μοχάμεντ Μπεν Σουλαγέμ, εξετάζει την επιβολή ανώτατου ορίου στις αποδοχές των οδηγών της Formula 1, με στόχο τον περιορισμό των εξόδων. \nΠαρότι οι ομάδες λειτουργούν ήδη&#8230; \n  Στο τραπέζι πλαφόν στους μισθούς των οδηγών της Formula 1  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2025/12/G7GAc4uWwAAodqx.jpg",
-      "categories": [
-        "Αθλητικά",
-        "ΜΗΧΑΝΟΚΙΝΗΤΟΣ ΑΘΛΗΤΙΣΜΟΣ",
-        "ΦΟΡΜΟΥΛΑ 1"
-      ],
-      "id": "2800c3dc2aa9f87ff4a1b6b8",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Η επιλογή του θανάτου στον Καναδά γίνεται καθημερινότητα",
-      "link": "https://www.naftemporiki.gr/society/2209701/i-epilogi-toy-thanatoy-ston-kanada-ginetai-kathimerinotita/?utm_source=rss&utm_medium=rss&utm_campaign=i-epilogi-toy-thanatoy-ston-kanada-ginetai-kathimerinotita",
-      "date": "2026-12-29T17:05:25+00:00",
-      "summary": " Στον Καναδά, το τέλος της ζωής αντιμετωπίζεται πλέον όλο και συχνότερα ως μια οργανωμένη διαδικασία. Η ευθανασία παύει σταδιακά να αποτελεί μια σπάνια εξαίρεση για ακραίες περιπτώσεις και μετατρέπεται σε&#8230; \n  Η επιλογή του θανάτου στον Καναδά γίνεται καθημερινότητα  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2020/02/1462619.jpeg",
-      "categories": [
-        "Κοινωνία",
-        "ΕΥΘΑΝΑΣΙΑ",
-        "ΚΑΝΑΔΑΣ"
-      ],
-      "id": "6df2dc769d632a75c6983ec0",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Η ΕΛΑΣ πήρε μαζί της την... θωρακισμένη πόρτα από το διαμέρισμα με τα ναρκωτικά στην Αγία Βαρβάρα -Την φόρτωσαν στο αγροτικό [βίντεο]",
-      "link": "https://www.skai.gr/news/greece/apokleistiko-i-elas-pire-mazi-tis-tin-thorakismeni-porta-apo-to-diamerisma-me-ta-narkotika",
-      "date": "2026-12-29T17:01:10+00:00",
-      "summary": "Η εν λόγω πόρτα, την οποία φόρτωσαν σε αγροτικό όχημα ήταν η ίδια την οποία είχαν σπάσει και πριν έναν μήνα",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/porta-thorakismeni-narkotika-agia-varvara-19.jpg?itok=0bvvm8Is",
-      "categories": [
-        "Ελλάδα"
-      ],
-      "id": "82f519fa8bb1032d401dd887",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Τραμπ: Το Ιράν «επιδιώκει απεγνωσμένα» συμφωνία για τον τερματισμό του πολέμου, αλλά καθυστερεί εξαιτίας των Δημοκρατικών",
-      "link": "https://www.naftemporiki.gr/kosmos/2209699/tramp-to-iran-epidiokei-apegnosmena-na-ypograpsei-symfonia-gia-ton-termatismo-toy-polemoy-alla-kathysterei-exaitias-ton-dimokratikon/?utm_source=rss&utm_medium=rss&utm_campaign=tramp-to-iran-epidiokei-apegnosmena-na-ypograpsei-symfonia-gia-ton-termatismo-toy-polemoy-alla-kathysterei-exaitias-ton-dimokratikon",
-      "date": "2026-12-29T17:00:33+00:00",
-      "summary": " Ο Πρόεδρος των ΗΠΑ Ντόναλντ Τραμπ ισχυρίζεται ότι το Ιράν «επιδιώκει απεγνωσμένα» να συνάψει συμφωνία για τον τερματισμό της συνεχιζόμενης σύγκρουσης με την Ουάσιγκτον, αλλά καθυστερεί λόγω της αντίθεσης των&#8230; \n  Τραμπ: Το Ιράν «επιδιώκει απεγνωσμένα» συμφωνία για τον τερματισμό του πολέμου, αλλά καθυστερεί εξαιτίας των Δημοκρατικών  -  Η ΝΑΥ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/tramp_iran_ekexeiria_dimokratikoi.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΔΗΜΟΚΡΑΤΙΚΟΙ",
-        "ΕΚΕΧΕΙΡΙΑ",
-        "ΗΠΑ",
-        "ΙΡΑΝ",
-        "ΝΤΟΝΑΛΝΤ ΤΡΑΜΠ",
-        "ΠΟΛΕΜΟΣ ΣΤΗ ΜΕΣΗ ΑΝΑΤΟΛΗ",
-        "ΡΕΠΟΥΜΠΛΙΚΑΝΟΙ"
-      ],
-      "id": "516bfc9cf726f8f21abe362b",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Βόλος: Πατέρας έβαλε το σώμα του μπροστά για να προστατεύσει την 7χρονη κόρη του από επίθεση αδέσποτων",
-      "link": "https://lawandorder.gr/volos-pateras-evale-to-soma-tou-brosta-gia-na-prostatefsei-tin-7chroni-kori-tou-apo-epithesi-adespoton/",
-      "date": "2026-12-29T16:56:38+00:00",
-      "summary": "Ένας 34χρονος πατέρας τραυματίστηκε από δάγκωμα σκύλου στον Βόλο, όταν προσπάθησε να προστατεύσει την 7χρονη...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2024/12/nosokomeio-volou-6-12-24.jpg",
-      "categories": [],
-      "id": "86211e343e50d1d66fb04f28",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Το τελευταίο Υπουργικό Συμβούλιο του 2026 την Τετάρτη στο Μαξίμου: Τι περιλαμβάνει η ατζέντα",
-      "link": "https://www.skai.gr/news/politics/to-teleytaio-ypourgiko-symvoulio-tou-2026-poia-themata-vriskontai-sto-trapezi",
-      "date": "2026-12-29T16:55:05+00:00",
-      "summary": "Με αιχμή τον κυβερνητικό σχεδιασμό για το 2027 συνεδριάζει την Τετάρτη 30 Δεκεμβρίου, στις 11:00 το πρωί στο Μέγαρο Μαξίμου, το Υπουργικό Συμβούλιο",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/eurokinissi_ypourgiko_symvoulio.jpg?itok=fkjVwPUi",
-      "categories": [
-        "Πολιτική"
-      ],
-      "id": "71bab48d1e8bc0e2eb504c5c",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ισπανία: Στις 12 και 13 Ιανουαρίου η ψηφοφορία για την ανάδειξη νέου πρωθυπουργού",
-      "link": "https://www.naftemporiki.gr/kosmos/2209694/ispania-stis-12-kai-13-ianoyarioy-i-psifoforia-gia-tin-anadeixi-neoy-prothypoyrgoy/?utm_source=rss&utm_medium=rss&utm_campaign=ispania-stis-12-kai-13-ianoyarioy-i-psifoforia-gia-tin-anadeixi-neoy-prothypoyrgoy",
-      "date": "2026-12-29T16:54:15+00:00",
-      "summary": " Το ισπανικό κοινοβούλιο ανακοίνωσε την Τρίτη ότι οι βουλευτές θα συζητήσουν στις 12 και 13 Ιανουαρίου το ενδεχόμενο να ψηφίσουν υπέρ της ανάδειξης του επικεφαλής των συντηρητικών, Αλμπέρτο Νούνιεθ Φεϊχό,&#8230; \n  Ισπανία: Στις 12 και 13 Ιανουαρίου η ψηφοφορία για την ανάδειξη νέου πρωθυπουργού  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2020/01/881733.jpeg",
-      "categories": [
-        "Κόσμος",
-        "ΑΛΜΠΕΡΤΟ ΝΟΥΝΙΕΘ ΦΕΙΧΟ",
-        "ΙΣΠΑΝΙΑ"
-      ],
-      "id": "5eadf6efef94707b51bb8d41",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Η μάχη της Κούβας στον ΟΗΕ: Σφοδρό «κατηγορώ» Κίνας – Ρωσίας, αμετακίνητες οι ΗΠΑ, «δεν απειλούμε κανέναν» λέει η Αβάνα",
-      "link": "https://www.naftemporiki.gr/kosmos/2209696/ston-oie-i-machi-tis-koyvas-katigoro-apo-kina-rosia-o-tramp-ekane-to-kathikon-toy-apantoyn-oi-ipa/?utm_source=rss&utm_medium=rss&utm_campaign=ston-oie-i-machi-tis-koyvas-katigoro-apo-kina-rosia-o-tramp-ekane-to-kathikon-toy-apantoyn-oi-ipa",
-      "date": "2026-12-29T16:52:27+00:00",
-      "summary": " Με ιδιαίτερα σκληρή γλώσσα καταδίκασαν Ρωσία και Κίνα την αμερικανική στρατιωτική επιχείρηση στην Κούβα, κατά την έκτακτη συνεδρίαση του Συμβουλίου Ασφαλείας του ΟΗΕ, ζητώντας τον άμεσο τερματισμό των επιθέσεων και&#8230; \n  Η μάχη της Κούβας στον ΟΗΕ: Σφοδρό «κατηγορώ» Κίνας – Ρωσίας, αμετακίνητες οι ΗΠΑ, «δεν απειλούμε κανέναν» λέει η Αβάνα  -  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/OHE.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΗΠΑ",
-        "ΚΙΝΑ",
-        "ΚΟΥΒΑ",
-        "ΟΗΕ",
-        "ΡΩΣΙΑ"
-      ],
-      "id": "1628007cff4974007f44a6df",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Τέλος τα social media για τους ανήλικους κάτω των 15 από 1η Ιανουαρίου - Πώς θα εφαρμοστεί η απαγόρευση",
-      "link": "https://www.skai.gr/news/greece/telos-ta-social-media-gia-tous-anilikous-kato-ton-15-apo-1i-ianouariou-pos-tha-efarmostei",
-      "date": "2026-12-29T16:49:32+00:00",
-      "summary": "«Την 1η Ιανουαρίου ξεκινάμε πλέον και θέτουμε σε εφαρμογή τον νόμο για την απαγόρευση στα social media, θέτοντας τις πλατφόρμες προ των ευθυνών τους»",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2024-09/shutterstock_socialmedia.jpg?itok=Y2hZ3Ohe",
-      "categories": [
-        "Ελλάδα"
-      ],
-      "id": "37e59d1e4caa8343631bb46a",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Γιαννιτσά: Καρδιολόγος φέρεται να εξέδιδε από το 2024 παραπεμπτικά στο όνομα ασθενούς εν αγνοία του",
-      "link": "https://lawandorder.gr/giannitsa-kardiologos-feretai-na-exedide-apo-to-2024-parapebtika-sto-onoma-asthenous-en-agnoia-tou/",
-      "date": "2026-12-29T16:45:15+00:00",
-      "summary": "Δικογραφία σε βάρος 60χρονου καρδιολόγου στα Γιαννιτσά σχημάτισαν αστυνομικοί της Ασφάλειας Πέλλας, έπειτα από καταγγελία...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/giatros-20-11.jpg",
-      "categories": [],
-      "id": "fe372fd7c372d48dc955e506",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "ΗΠΑ στον ΟΗΕ: Ο Τραμπ δεν θα επιτρέψει στην Κούβα να γίνει οι «Χούθι της Καραϊβικής»",
-      "link": "https://www.naftemporiki.gr/kosmos/2209691/ipa-ston-oie-o-tramp-den-tha-epitrepsei-stin-koyva-na-ginei-oi-choythi-tis-karaivikis/?utm_source=rss&utm_medium=rss&utm_campaign=ipa-ston-oie-o-tramp-den-tha-epitrepsei-stin-koyva-na-ginei-oi-choythi-tis-karaivikis",
-      "date": "2026-12-29T16:45:05+00:00",
-      "summary": " Ο Αμερικανός πρεσβευτής στον ΟΗΕ, Μάικ Γουόλτς, δήλωσε την Τρίτη στο Συμβούλιο Ασφαλείας των Ηνωμένων Εθνών ότι ο πρόεδρος των ΗΠΑ, Ντόναλντ Τραμπ, προχώρησε σε πλήγμα κατά της Κούβας με&#8230; \n  ΗΠΑ στον ΟΗΕ: Ο Τραμπ δεν θα επιτρέψει στην Κούβα να γίνει οι «Χούθι της Καραϊβικής»  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/unusa.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΚΟΥΒΑ",
-        "ΝΤΟΝΑΛΝΤ ΤΡΑΜΠ",
-        "ΟΗΕ",
-        "ΧΟΥΘΙ"
-      ],
-      "id": "d218a22e94829fdf06b3727e",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "ΗΠΑ στο ΣΑ του ΟΗΕ: Η Κούβα φιλοξενεί μεγάλες στρατιωτικές και κατασκοπευτικές εγκαταστάσεις Κίνας και Ρωσίας",
-      "link": "https://www.skai.gr/news/world/ipa-sto-sa-tou-oie-i-kouva-filoksenei-megales-stratiotikes-kai-kataskopeytikes-egkatastase",
-      "date": "2026-12-29T16:36:36+00:00",
-      "summary": "Ο πρεσβευτής των ΗΠΑ στον ΟΗΕ υπεραμύνθηκε της αμερικανικής επίθεσης στην Κούβα, λέγοντας ότι ο Ντόναλντ Τραμπ έκανε το καθήκον του",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/screenshot_2026-12-29_183531.png?itok=IRo2zkW7",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "1198ac856dae58eb02193411",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Αντρίι Σιμπίχα: Η Ουκρανία φοβάται πως η αμερικανική επίθεση στην Κούβα θα στρέψει αλλού την προσοχή της διεθνούς κοινότητας",
-      "link": "https://www.naftemporiki.gr/kosmos/2209690/antrii-simpicha-i-oykrania-fovatai-pos-i-amerikaniki-epithesi-stin-koyva-tha-strepsei-alloy-tin-prosochi-tis-diethnoys-koinotitas/?utm_source=rss&utm_medium=rss&utm_campaign=antrii-simpicha-i-oykrania-fovatai-pos-i-amerikaniki-epithesi-stin-koyva-tha-strepsei-alloy-tin-prosochi-tis-diethnoys-koinotitas",
-      "date": "2026-12-29T16:36:35+00:00",
-      "summary": " Η ουκρανική κυβέρνηση φοβάται πως τα αμερικανικά πλήγματα στην Κούβα θα στρέψουν την προσοχή μακριά από τη συνεχιζόμενη ρωσική εισβολή στην Ουκρανία και θα αποδυναμώσουν τη διεθνή υποστήριξη προς το&#8230; \n  Αντρίι Σιμπίχα: Η Ουκρανία φοβάται πως η αμερικανική επίθεση στην Κούβα θα στρέψει αλλού την προσοχή της διεθνούς κοινότητας  -  Η ΝΑΥΤΕΜΠΟΡ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2024/12/oykrania_sibixa_nato_antiaeroporika.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΗΠΑ",
-        "ΚΟΥΒΑ",
-        "ΟΥΚΡΑΝΙΑ",
-        "ΠΟΛΕΜΟΣ ΣΤΗΝ ΟΥΚΡΑΝΙΑ",
-        "ΡΩΣΙΑ"
-      ],
-      "id": "cbbdbde2a6e29efce1677cef",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Αθήνα: Έφοδος σε παράνομο καζίνο με ρουλέτες και «φρουτάκια» – Τσιλιαδόροι έλεγχαν την είσοδο με τηλεχειριστήριο",
-      "link": "https://lawandorder.gr/athina-efodos-se-paranomo-kazino-me-rouletes-kai-froutakia-tsiliadoroi-elegchan-tin-eisodo-me-tilecheiristirio/",
-      "date": "2026-12-29T16:33:43+00:00",
-      "summary": "Δεκαπέντε άτομα συνέλαβαν αστυνομικοί που έκαναν έφοδο σε κατάστημα στην Αθήνα, όπου διεξάγονταν τυχερά παιχνίδια...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/kazino-athina-29-12.jpg",
-      "categories": [],
-      "id": "da30e39d33e65bc632beb833",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κεφαλονιά: Εγκρίθηκαν τέσσερις νέες θέσεις γιατρών στα δύο νοσοκομεία του νησιού – Ποιες ειδικότητες αφορούν",
-      "link": "https://www.naftemporiki.gr/society/2209686/kefalonia-egkrithikan-tesseris-nees-theseis-giatron-sta-dyo-nosokomeia-toy-nisioy-poies-eidikotites-aforoyn/?utm_source=rss&utm_medium=rss&utm_campaign=kefalonia-egkrithikan-tesseris-nees-theseis-giatron-sta-dyo-nosokomeia-toy-nisioy-poies-eidikotites-aforoyn",
-      "date": "2026-12-29T16:30:50+00:00",
-      "summary": " Ενισχύεται το ιατρικό προσωπικό των δύο νοσοκομείων της Κεφαλονιάς, με την έγκριση τεσσάρων θέσεων ειδικευμένων γιατρών, με απόφαση του υφυπουργού Υγείας Μάριου Θεμιστοκλέους. \nΣύμφωνα με ανακοίνωση του βουλευτή Κεφαλονιάς και&#8230; \n  Κεφαλονιά: Εγκρίθηκαν τέσσερις νέες θέσεις γιατρών στα δύο νοσοκομεία του νησιού &#8211; Ποιες ειδικότητες αφορο",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2019/02/1447148.jpeg",
-      "categories": [
-        "Κοινωνία",
-        "ΕΣΥ - ΝΟΣΟΚΟΜΕΙΑ",
-        "ΚΕΦΑΛΟΝΙΑ"
-      ],
-      "id": "0c21d917b0aad5e4629ea2c4",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Η Μογγολία ενθρόνισε ένα 11χρονο αγόρι ως ανώτατο πνευματικό ηγέτη (Βίντεο & Φωτό)",
-      "link": "https://www.naftemporiki.gr/kosmos/2209685/i-moggolia-enthronise-ena-11chrono-agori-os-anotero-pneymatiko-igeti-vinteo-foto/?utm_source=rss&utm_medium=rss&utm_campaign=i-moggolia-enthronise-ena-11chrono-agori-os-anotero-pneymatiko-igeti-vinteo-foto",
-      "date": "2026-12-29T16:28:34+00:00",
-      "summary": " Την Τρίτη, η Μογγολία ενθρόνισε ένα 11χρονο αγόρι, γεννημένο στις ΗΠΑ, ως τον ανώτατο Βουδιστή πνευματικό ηγέτη της χώρας, αναδεικνύοντάς το σε μία από τις πιο εξέχουσες θέσεις στον Θιβετιανό&#8230; \n  Η Μογγολία ενθρόνισε ένα 11χρονο αγόρι ως ανώτατο πνευματικό ηγέτη (Βίντεο &#038; Φωτό)  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/moggolia_11xronos_boudismos.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΘΙΒΕΤ",
-        "ΚΙΝΑ"
-      ],
-      "id": "72f68c571382559eb787bae3",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κλιντ Ίστγουντ: Η κόρη του δημοσίευσε την τελευταία φωτογραφία που τον τράβηξε- «Μόνο εις το επανιδείν»",
-      "link": "https://www.skai.gr/news/life-style-wellness/klint-istgount-i-kori-tou-dimosieyse-tin-teleytaia-foto-pou-ton-travikse",
-      "date": "2026-12-29T16:25:11+00:00",
-      "summary": "Η κόρη του Κλιντ Ίστγουντ δημοσίευσε στο instagram την τελευταία φωτογραφία που τον τράβηξε και τον αποχαιρέτησε με ένα συγκινητικό μήνυμα",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/clint-insta.jpg?itok=Y1MWXTG9",
-      "categories": [
-        "LIFE STYLE - WELLNESS"
-      ],
-      "id": "b4a6b3446605e75896cdbfb6",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Οι θάνατοι που σημάδεψαν το 2026 – Οι μεγάλες απώλειες στην Ελλάδα και τον κόσμο",
-      "link": "https://www.naftemporiki.gr/society/2208446/oi-thanatoi-poy-stigmatisan-to-2026/?utm_source=rss&utm_medium=rss&utm_campaign=oi-thanatoi-poy-stigmatisan-to-2026",
-      "date": "2026-12-29T16:24:48+00:00",
-      "summary": " Το 2026 ήταν ακόμα μία χρονιά με ηχηρές απώλειες από διάφορους χώρους εντός και εκτός Ελλάδας. \nΑπό σπουδαίους καλλιτέχνες μέχρι εμβληματικές προσωπικότητες που σημάδεψαν την εποχή τους, κάνουμε μία αναδρομή&#8230; \n  Οι θάνατοι που σημάδεψαν το 2026 – Οι μεγάλες απώλειες στην Ελλάδα και τον κόσμο  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/stigma-e1798385589854.jpeg",
-      "categories": [
-        "Κοινωνία",
-        "ΑΛΙ ΧΑΜΕΝΕΪ",
-        "ΒΑΣΙΛΗΣ ΛΕΒΕΝΤΗΣ",
-        "ΓΙΑΝΝΗΣ ΛΟΒΕΡΔΟΣ",
-        "ΓΙΩΡΓΟΣ ΜΑΖΩΝΑΚΗΣ",
-        "ΓΙΩΡΓΟΣ ΜΑΡΙΝΟΣ",
-        "ΓΙΩΡΓΟΣ ΠΑΠΑΔΑΚΗΣ",
-        "ΓΙΩΡΓΟΣ ΣΟΥΦΛΙΑΣ",
-        "ΓΟΥΟΡΕΝ ΜΠΑΦΕΤ",
-        "ΔΗΜΗΤΡΗΣ ΚΟΚΟΤΑΣ",
-        "ΕΛΕΝΗ ΓΛΥΚΑΤΖΗ - ΑΡΒΕΛΕΡ",
-        "ΚΛΙΝΤ ΙΣΤΓΟΥΝΤ",
-        "ΜΑΙΡΗ ΛΙΝΤΑ",
-        "ΜΑΡΓΑΡΙΤΑ ΠΑΠΑΝΔΡΕΟΥ",
-        "ΜΑΡΙΝΕΛΛΑ",
-        "ΜΑΡΩ ΚΟΝΤΟΥ",
-        "ΝΤΟΛΙ ΠΑΡΤΟΝ",
-        "ΤΣΑΚ ΝΟΡΙΣ"
-      ],
-      "id": "8e3c6bffd07b62ebed51873e",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Χρηματοδότηση 98,3 εκατ. ευρώ σε δήμους και περιφέρειες για την αποκατάσταση ζημιών από φυσικές καταστροφές",
-      "link": "https://www.skai.gr/news/greece/xrimatodotisi-983-ekat-eyro-se-dimous-kai-perifereies-gia-tin-apokatastasi-zimion",
-      "date": "2026-12-29T16:24:06+00:00",
-      "summary": "Στους δήμους κατανέμονται 69,4 εκατ. ευρώ και σε επτά περιφέρειες 28,85 εκατ. ευρώ - Ποια έργα και παρεμβάσεις προβλέπεται να χρηματοδοτηθούν",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/plimmiresstasivota_eurokinissi.jpg?itok=YvGuqK_a",
-      "categories": [
-        "Ελλάδα"
-      ],
-      "id": "e51001d5e79295c4faca0793",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ενδιαφέρεται για τον Ντένις Μαν ο Παναθηναϊκός, σύμφωνα με ιταλικό δημοσίευμα",
-      "link": "https://www.skai.gr/news/sports/italia-o-panathinaikos-endiaferetai-gia-ton-ntenis-man",
-      "date": "2026-12-29T16:21:53+00:00",
-      "summary": "Δημοσίευμα συνδέει το όνομα του Παναθηναϊκού με τον Ντένις Μαν, τονίζοντας ότι ο Ρουμάνος σκέφτεται σοβαρά το ενδεχόμενο να αποχωρήσει από την Αϊντχόφεν",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/ap_dennis_man.jpg?itok=yv0-2aGH",
-      "categories": [
-        "Αθλητικά"
-      ],
-      "id": "c75b7b8bec3bd56c31b758d2",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ιόνιο: 1.730 τροχονομικοί έλεγχοι και 440 παραβάσεις σε μία εβδομάδα – 15 οδηγοί εντοπίστηκαν μεθυσμένοι",
-      "link": "https://lawandorder.gr/ionio-1-730-trochonomikoi-elegchoi-kai-440-paravaseis-se-mia-evdomada-15-odigoi-entopistikan-methysmenoi/",
-      "date": "2026-12-29T16:20:04+00:00",
-      "summary": "Συνολικά 1.730 τροχονομικούς ελέγχους και 440 παραβάσεις βεβαίωσαν οι αστυνομικές υπηρεσίες σε νησιά στο Ιόνιο...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/troxonomos-prostimo-9-12.jpg",
-      "categories": [],
-      "id": "d7c33c017beb9f056c88f6db",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Οι 18 προβλέψεις του Claude για το 2027 - Από τον πόλεμο στην Κούβα και την παραπομπή Τραμπ μέχρι τους εξωγήινους",
-      "link": "https://www.skai.gr/news/technology/oi-18-provlepseis-tou-claude-gia-to-2027-apo-ton-polemo-stin-kouva-kai-tin-parapompi-tramp",
-      "date": "2026-12-29T16:10:27+00:00",
-      "summary": "Πριν από την αμερικανική επίθεση στην Κούβα, το Claude είχε προβλέψει ότι στις 14 Ιανουαρίου 2027 το Κογκρέσο θα ψηφίσει υπέρ του τερματισμού του πολέμου",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-10/claude.jpg?itok=8FODwmPl",
-      "categories": [
-        "Τεχνολογία και Επιστήμη"
-      ],
-      "id": "f140f5bdbcaaa96ee430a053",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Δεν «ψήνεται» ο Κουλιεράκης για Ελλάδα και Παναθηναϊκό",
-      "link": "https://www.naftemporiki.gr/sports/2209681/den-psinetai-o-koylierakis-gia-ellada-kai-panathinaiko/?utm_source=rss&utm_medium=rss&utm_campaign=den-psinetai-o-koylierakis-gia-ellada-kai-panathinaiko",
-      "date": "2026-12-29T16:09:23+00:00",
-      "summary": " Αρνητική ήταν η απάντηση του Κωνσταντίνου Κουλιεράκη στο ενδιαφέρον του Παναθηναϊκού, καθώς ο Έλληνας αμυντικός δεν βλέπει θετικά το ενδεχόμενο επιστροφής στο ελληνικό πρωτάθλημα και θέλει να συνεχίσει την καριέρα&#8230; \n  Δεν «ψήνεται» ο Κουλιεράκης για Ελλάδα και Παναθηναϊκό  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/5449682.jpg",
-      "categories": [
-        "Αθλητικά",
-        "ΠΑΝΑΘΗΝΑΙΚΟΣ",
-        "ΠΟΔΟΣΦΑΙΡΟ"
-      ],
-      "id": "18e6d402b5fdba74f6114852",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Θεσσαλονίκη: Έλεγχοι σε 59 ανηλίκους και 9 καταστήματα στην Πυλαία – Χορτιάτη",
-      "link": "https://lawandorder.gr/thessaloniki-elegchoi-se-59-anilikous-kai-9-katastimata-stin-pylaia-chortiati/",
-      "date": "2026-12-29T16:08:06+00:00",
-      "summary": "Ειδική αστυνομική επιχείρηση για την πρόληψη της παραβατικότητας των ανηλίκων και την αποτροπή κατανάλωσης αλκοόλ...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/thessaloniki-leukos-pyrgos-23-9-2026.jpg",
-      "categories": [],
-      "id": "cb840689af0a8121482d4544",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πιθανώς σκόπιμη η έκρηξη που προκάλεσε κατάρρευση πολυκατοικίας στο Λεβερκούζεν - Ύποπτος 56χρονος ένοικος",
-      "link": "https://www.skai.gr/news/world/germania-ereyna-gia-skopimi-proklisi-tis-ekriksis-sto-leverkouzen-ypoptos-56xronos-enoikos",
-      "date": "2026-12-29T16:07:21+00:00",
-      "summary": "Ο ύποπτος τραυματίστηκε σοβαρά κατά την κατάρρευση και νοσηλεύεται, και η κατάσταση της υγείας του δεν έχει επιτρέψει μέχρι στιγμής σε ερευνητές να τον ανακρίνουν",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/x_germania_ekriksi.jpg?itok=J-ppA876",
-      "categories": [
-        "Κόσμος"
-      ],
-      "id": "1407fa0e2cfedda17bcb34b9",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κώστας Τσιούφης: «Καμπανάκι» για τα καρδιαγγειακά εξαιτίας COVID και γρίπης από τον καθηγητή Καρδιολογίας",
-      "link": "https://www.skai.gr/news/health/kostas-tsioufis-kampanaki-gia-ta-kardiaggeiaka-eksaitias-covid-kai-gripis",
-      "date": "2026-12-29T16:06:51+00:00",
-      "summary": "Ο καθηγητής Κώστας Τσιούφης προειδοποιεί για τις καρδιακές επιπλοκές της γρίπης και τονίζει τη σημασία του εμβολιασμού κατά COVID και γρίπης",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/shutterstock_mers_covid.jpg?itok=vWBy-D7n",
-      "categories": [
-        "Υγεία"
-      ],
-      "id": "c6775339b95880012c79798e",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κινεζικά αυτοκίνητα: «Στρίβειν διά της Ισπανίας» το Πεκίνο προσπερνά τους ευρωπαϊκούς δασμούς",
-      "link": "https://www.naftemporiki.gr/finance/world/2209650/kinezika-aytokinita-strivein-dia-tis-ispanias-prosperna-toys-eyropaikoys-dasmoys/?utm_source=rss&utm_medium=rss&utm_campaign=kinezika-aytokinita-strivein-dia-tis-ispanias-prosperna-toys-eyropaikoys-dasmoys",
-      "date": "2026-12-29T16:05:35+00:00",
-      "summary": " Μπροστά στην επέλαση των κινεζικών ηλεκτρικών αυτοκινήτων, και ενώ το Πεκίνο στήνει παραγωγικά «προγεφυρώματα» για να παρακάμψει τους δασμούς της ΕΕ και να κατακτήσει την ευρωπαϊκή αγορά εκ των έσω,&#8230; \n  Κινεζικά αυτοκίνητα: «Στρίβειν διά της Ισπανίας» το Πεκίνο προσπερνά τους ευρωπαϊκούς δασμούς  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/CARS.jpg",
-      "categories": [
-        "Διεθνή",
-        "ΑΥΤΟΚΙΝΗΤΟΒΙΟΜΗΧΑΝΙΑ",
-        "ΔΑΣΜΟΙ",
-        "ΕΥΡΩΠΑΙΚΗ ΕΝΩΣΗ",
-        "ΙΣΠΑΝΙΑ",
-        "ΚΙΝΑ"
-      ],
-      "id": "d800a20083c77991879c73cd",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Θεσσαλονίκη: Αστυνομική επιχείρηση σε οικισμό της Περαίας – Ελέγχθηκαν 52 άτομα και 41 οχήματα",
-      "link": "https://lawandorder.gr/thessaloniki-astynomiki-epicheirisi-se-oikismo-tis-peraias-elegchthikan-52-atoma-kai-41-ochimata/",
-      "date": "2026-12-29T15:56:43+00:00",
-      "summary": "Αστυνομική επιχείρηση σε οικισμό της Περαίας, στη Θεσσαλονίκη, πραγματοποιήθηκε στις 28 Δεκεμβρίου 2026, με στόχο...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/listeia-astynomia-thessaloniki2-11.jpg",
-      "categories": [],
-      "id": "982e0c22161544f621a0d185",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Λάρισα: Οι αστυνομικοί προσέφεραν «γεύμα αγάπης» στους φιλοξενούμενους του Γηροκομείου",
-      "link": "https://lawandorder.gr/larisa-oi-astynomikoi-proseferan-gevma-agapis-stous-filoxenoumenous-tou-girokomeiou/",
-      "date": "2026-12-29T15:44:52+00:00",
-      "summary": "Μια ξεχωριστή δράση κοινωνικής αλληλεγγύης διοργάνωσαν οι αστυνομικοί της Γενικής Περιφερειακής Αστυνομικής Διεύθυνσης Θεσσαλίας, προσφέροντας...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2025/01/ilikiomenos-ghrokomeio-29-01-2025.jpg",
-      "categories": [],
-      "id": "a90100cc0140d7442699659a",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ηράκλειο: Δύο μεθυσμένοι οδηγοί χτύπησαν επτά αυτοκίνητα και παρέσυραν διανομέα",
-      "link": "https://lawandorder.gr/irakleio-dyo-methysmenoi-odigoi-chtypisan-epta-aftokinita-kai-paresyran-dianomea/",
-      "date": "2026-12-29T15:32:38+00:00",
-      "summary": "Δύο οδηγοί υπό την επήρεια αλκοόλ προκάλεσαν ζημιές σε συνολικά επτά σταθμευμένα αυτοκίνητα στο Ηράκλειο,...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/troxaio-irakleio-29-12.jpg",
-      "categories": [],
-      "id": "5c7893c9dc02bf9fa2b4c303",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Σάμος: Σε εξέλιξη έρευνες για αγνοουμένους μετά τον εντοπισμό 27 μεταναστών",
-      "link": "https://lawandorder.gr/samos-se-exelixi-erevnes-gia-agnooumenous-meta-ton-entopismo-27-metanaston/",
-      "date": "2026-12-29T15:21:05+00:00",
-      "summary": "Σε εξέλιξη βρίσκεται επιχείρηση έρευνας και διάσωσης στη θαλάσσια περιοχή βορειοανατολικά της Σάμου, υπό τον...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/metanastes-kriti-4-11.jpg",
-      "categories": [],
-      "id": "eb5442801a2bcb9f16502907",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "ΠΟΜΕΝΣ: Ζητά την ηλεκτρονική έκδοση της Ευρωπαϊκής Κάρτας Ασφάλισης Ασθένειας για όλους τους στρατιωτικούς",
-      "link": "https://lawandorder.gr/pomens-zita-tin-ilektroniki-ekdosi-tis-evropaikis-kartas-asfalisis-astheneias-gia-olous-tous-stratiotikous/",
-      "date": "2026-12-29T15:10:00+00:00",
-      "summary": "Την ψηφιακή έκδοση της Ευρωπαϊκής Κάρτας Ασφάλισης Ασθένειας (ΕΚΑΑ) για όλους τους εν ενεργεία στρατιωτικούς...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/astinomia-10-12-1.jpg",
-      "categories": [],
-      "id": "1e4e7de248ab78a6b53bf7c8",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Άργος: Υποχρεωτική η παρουσία κηδεμόνα στην εξέταση ανήλικων εγκύων μετά την υπόθεση της 12χρονης",
-      "link": "https://lawandorder.gr/argos-ypochreotiki-i-parousia-kidemona-stin-exetasi-anilikon-egkyon-meta-tin-ypothesi-tis-12chronis/",
-      "date": "2026-12-29T14:57:39+00:00",
-      "summary": "Οι γιατροί της Μαιευτικής και Γυναικολογικής Κλινικής του Γενικού Νοσοκομείου Άργους θέτουν ζήτημα προστασίας των...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/nosokomeio-14-11-2026.jpg",
-      "categories": [],
-      "id": "0089ea891e05bda2bba93ba9",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Αίγιο: Συνελήφθη οδηγός που κινούνταν μεθυσμένος με αυτοκίνητο σε πεζόδρομο",
-      "link": "https://lawandorder.gr/aigio-synelifthi-odigos-pou-kinountan-methysmenos-me-aftokinito-se-pezodromo/",
-      "date": "2026-12-29T14:44:13+00:00",
-      "summary": "Στη σύλληψη ενός άνδρα που οδηγούσε υπό την επήρεια μέθης σε πεζόδρομο στο Αίγιο προχώρησαν...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/troxaia-alkotest-11-12.jpg",
-      "categories": [],
-      "id": "493d2441b7aabbcac61c0ccd",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πειραιάς: Έκρηξη φιάλης υγραερίου σε διαμέρισμα πρώτου ορόφου στη Μοναστηρίου – Στο νοσοκομείο 87χρονη με εγκαύματα",
-      "link": "https://lawandorder.gr/peiraias-ekrixi-fialis-ygraeriou-se-monokatoikia-sto-nosokomeio-zevgari-88-kai-92-eton/",
-      "date": "2026-12-29T14:32:49+00:00",
-      "summary": "Έκρηξη σημειώθηκε το μεσημέρι της Τρίτης (29/12) σε διαμέρισμα πρώτου ορόφου διπλοκατοικίας στην οδό Μοναστηρίου...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/10/ekrixi-kolonos-21-10-2026-2.jpg",
-      "categories": [],
-      "id": "c39ef20c9ee68af161b39cb1",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ζάκυνθος: Νεκρός 68χρονος οδηγός μετά από εκτροπή αυτοκινήτου σε χάνδακα",
-      "link": "https://lawandorder.gr/zakynthos-nekros-68chronos-odigos-meta-apo-ektropi-aftokinitou-se-chandaka/",
-      "date": "2026-12-29T14:20:26+00:00",
-      "summary": "Τραγικό θάνατο βρήκε ένας 68χρονος αλλοδαπός σε τροχαίο δυστύχημα που σημειώθηκε το βράδυ της Δευτέρας...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/09/ekav-21-9.jpg",
-      "categories": [],
-      "id": "7146bfd72e6e569daec87087",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Αγρίνιο: Χειροπέδες σε οικιακή βοηθό ύστερα από καταγγελία για τραυματισμό ηλικιωμένης",
-      "link": "https://lawandorder.gr/agrinio-cheiropedes-se-oikiaki-voitho-ystera-apo-katangelia-gia-travmatismo-ilikiomenis/",
-      "date": "2026-12-29T14:09:58+00:00",
-      "summary": "Αστυνομικοί συνέλαβαν στο Αγρίνιο μια 70χρονη οικιακή βοηθό έπειτα από μήνυση για τραυματισμό ηλικιωμένης. Οι...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/peripoliko-27-11.jpg",
-      "categories": [],
-      "id": "54d7cfbfb0891ba6eee2e90c",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Μαρκόπουλο: Φωτιά σε μονοκατοικία – Κινητοποιήθηκαν 10 πυροσβέστες (εικόνες)",
-      "link": "https://lawandorder.gr/markopoulo-fotia-se-monokatoikia-kinitopoiithikan-10-pyrosvestes-eikones/",
-      "date": "2026-12-29T13:57:08+00:00",
-      "summary": "Φωτιά ξέσπασε το μεσημέρι της Τρίτης (29/12) στο Μαρκόπουλο Αττικής, σε ισόγεια μονοκατοικία στην οδό...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/fotia-markopoylo-29-12.jpg",
-      "categories": [],
-      "id": "c93d4bfac5820aa5c8c06c4e",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Πέλλα: Συνελήφθη άνδρας με σχεδόν 600 γραμμάρια κάνναβης στο σπίτι του",
-      "link": "https://lawandorder.gr/pella-synelifthi-andras-me-schedon-600-grammaria-kannavis-sto-spiti-tou/",
-      "date": "2026-12-29T13:46:38+00:00",
-      "summary": "Στη σύλληψη ενός άνδρα για κατοχή ναρκωτικών προχώρησαν το πρωί της Δευτέρας (28/12) αστυνομικοί του...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/10/mixani-astynomias-27-10.jpg",
-      "categories": [],
-      "id": "d9444c952d11e24962f572a0",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Βόλος: Άνδρας παρακολούθησε την πρώην σύζυγό του, την έβρισε και της επιτέθηκε – Συνελήφθη ο 35χρονος",
-      "link": "https://lawandorder.gr/volos-andras-parakolouthise-tin-proin-29-12/",
-      "date": "2026-12-29T13:35:30+00:00",
-      "summary": "Ένα σοβαρό επεισόδιο ενδοοικογενειακής βίας σημειώθηκε την παραμονή των Χριστουγέννων στον Βόλο, όταν ένας 35χρονος...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/peripoliko-10-11-2026.jpg",
-      "categories": [],
-      "id": "db4bd51d6998c3fdadd5224c",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Διόδια: Αυξήσεις από την Πρωτοχρονιά σε πέντε αυτοκινητοδρόμους – Οι νέες τιμές ανά σταθμό",
-      "link": "https://lawandorder.gr/diodia-afxiseis-apo-tin-protochronia-se-pente-aftokinitodromous-oi-nees-times-ana-stathmo/",
-      "date": "2026-12-29T13:21:45+00:00",
-      "summary": "Ακριβότερες θα γίνουν από την Πρωτοχρονιά οι μετακινήσεις σε πέντε αυτοκινητοδρόμους της χώρας, καθώς θα...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2024/12/diodia-autokinita-dromos-10-12-2024.jpg",
-      "categories": [],
-      "id": "94ce192b9267b5efde222947",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Θεσσαλονίκη: Χειροπέδες σε 48χρονο Ρουμάνο – Είχε καταδικαστεί για βιασμό στον Καναδά",
-      "link": "https://lawandorder.gr/thessaloniki-cheiropedes-se-48chrono-roumano-eiche-katadikastei-gia-viasmo-ston-kanada/",
-      "date": "2026-12-29T13:08:09+00:00",
-      "summary": "Αστυνομικοί στη Θεσσαλονίκη συνέλαβαν έναν 48χρονο Ρουμάνο, σε βάρος του οποίου εκκρεμούσε διεθνές ένταλμα σύλληψης....",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/03/peripoliko-peiraias-11-3.jpg",
-      "categories": [],
-      "id": "bb139489ed89ee0ec8319b22",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Κέρκυρα: Συνελήφθη 25χρονος για διακίνηση ναρκωτικών – Χτύπησε τους αστυνομικούς για να διαφύγει",
-      "link": "https://lawandorder.gr/kerkyra-25chronos-diakinisi-narkotikon-29-12/",
-      "date": "2026-12-29T12:56:36+00:00",
-      "summary": "Αστυνομικοί του Τμήματος Δίωξης Ναρκωτικών της Υποδιεύθυνσης Δίωξης και Εξιχνίασης Εγκλημάτων συνέλαβαν τη Δευτέρα (28/12)...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/narkotika-kerkyra-29-12-2026.jpg",
-      "categories": [],
-      "id": "87a4e0c3a260cf2ad30a07ab",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Αλβανός ξυλοκόπησε τη σύντροφό του στο Ηράκλειο – Ο 56χρονος συνελήφθη από τις Αρχές",
-      "link": "https://lawandorder.gr/alvanos-xylokopise-syntrofo-tou-irakleio-29-12/",
-      "date": "2026-12-29T12:42:22+00:00",
-      "summary": "Οι Αρχές συνέλαβαν έναν 56χρονο που ξυλοκόπησε την 29χρονη σύντροφό του στο Ηράκλειο Κρήτης. Ο...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/04/peripoliko-22-4-26.jpg",
-      "categories": [],
-      "id": "c85016aeb7b6953ec68e2e17",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Ζεφύρι: Χειροπέδες σε 42χρονο που αποπειράθηκε να ληστέψει δύο οδηγούς ταξί μέσα σε λίγες ώρες",
-      "link": "https://lawandorder.gr/zefyri-cheiropedes-se-42chrono-pou-apopeirathike-na-listepsei-dyo-odigous-taxi-mesa-se-liges-ores/",
-      "date": "2026-12-29T12:29:59+00:00",
-      "summary": "Αστυνομικοί της Ομάδας ΔΙ.ΑΣ. συνέλαβαν το πρωί στο Ζεφύρι έναν 42χρονο, ο οποίος φέρεται να...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/10/taxi-1-10-2026.jpg",
-      "categories": [],
-      "id": "257b9b8ed13551f7b1673b50",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Έβρος: Δωρεά τεσσάρων θωρακισμένων σκοπιών για την ενίσχυση των υποδομών φύλαξης των συνόρων με απόφαση του Τασούλα",
-      "link": "https://lawandorder.gr/evros-dorea-tessaron-thorakismenon-skopion-29-12/",
-      "date": "2026-12-29T12:17:34+00:00",
-      "summary": "Η Προεδρία της Δημοκρατίας, κατόπιν απόφασης του Προέδρου της Δημοκρατίας, Κωνσταντίνου Τασούλα προχώρησε στη δωρεά...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/fylakia-evros-29-12-2026.jpg",
-      "categories": [],
-      "id": "afbd4c7f4e68ed49e7d3d6fc",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "«Βούλιαξε» με 32.000 μετανάστες η Κρήτη το 2026 – «Ζούμε πρωτόγνωρες καταστάσεις» λέει ο Πρόεδρος της Ένωσης Εργαζομένων Λιμενικού",
-      "link": "https://lawandorder.gr/vouliaxe-me-32-000-metanastes-kriti-to-2026/",
-      "date": "2026-12-29T12:05:00+00:00",
-      "summary": "Το ένα αρνητικό ρεκόρ μετά το άλλο «σπάνε» οι αριθμοί άφιξης παράτυπων μεταναστών στην Κρήτη, καθώς το 2026 έφτασαν στο νησί...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/metanastes-kriti-20-12-2026.jpg",
-      "categories": [],
-      "id": "c7a1d681b3346936e7b7f231",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Άγιος Ελευθέριος: Πυροσβέστες διέσωσαν τον ηλικιωμένο που έπεσε στις γραμμές του ΗΣΑΠ",
-      "link": "https://lawandorder.gr/agios-eleftherios-pyrosvestes-diesosan-ton-ilikiomeno-pou-epese-stis-grammes-tou-isap/",
-      "date": "2026-12-29T11:52:59+00:00",
-      "summary": "Ασθενοφόρο του ΕΚΑΒ παρέλαβε τον 97χρονη που τραυματίστηκε το μεσημέρι της Τρίτης (29/12), όταν έπεσε...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2025/07/isap-ptosi-atomou-stis-grammes-sta-ano-patisia-kleistoi-2-stathmoi-symfona-me-tin-stasy-23-7-25.jpg",
-      "categories": [],
-      "id": "be8ff5e043b7fd9d1155699f",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Φωτιά σε υπόγειο εγκαταλελειμμένου κτιρίου στη Νέα Ιωνία – Κινητοποιήθηκαν 16 πυροσβέστες",
-      "link": "https://lawandorder.gr/fotia-se-ypogeio-egkataleleimmenou-ktiriou-sti-nea-ionia-kinitopoiithikan-16-pyrosvestes/",
-      "date": "2026-12-29T11:37:47+00:00",
-      "summary": "Φωτιά εκδηλώθηκε το μεσημέρι της Τρίτης (29/12) στη Νέα Ιωνία Αττικής, σε υπόγειο εγκαταλελειμμένου κτιρίου...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/11/pyrosvestiki-25-11.jpg",
-      "categories": [],
-      "id": "93d7a383c82dc669765d6368",
-      "selected_at": "2026-12-29T18:59:29.851442+00:00"
-    },
-    {
-      "title": "Στημένοι αγώνες μπάσκετ: Στο μικροσκόπιο τα «πόθεν έσχες» τεσσάρων διαιτητών για ποσά έως 950.000 ευρώ",
-      "link": "https://lawandorder.gr/stimenoi-agones-basket-sto-mikroskopio-ta-pothen-esches-tessaron-diaititon-gia-posa-eos-950-000-evro/",
-      "date": "2026-12-29T11:24:17+00:00",
-      "summary": "Τέσσερις διαιτητές που κατηγορούνται στην υπόθεση των στημένων αγώνων μπάσκετ φέρονται να απέκρυψαν ή να...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/10/basket-23-10-1.jpg",
-      "categories": [],
-      "id": "172ae2f15bc66efc34274b71",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Αδήλωτη περιουσία 10 εκατ. ευρώ αποκάλυψε η Αρχή για το ξέπλυμα βρώμικου χρήματος την τελευταία τριετία",
-      "link": "https://www.naftemporiki.gr/society/2209519/adiloti-perioysia-10-ekat-eyro-apokalypse-i-archi-gia-to-xeplyma-vromikoy-chrimatos-tin-teleytaia-trietia/?utm_source=rss&utm_medium=rss&utm_campaign=adiloti-perioysia-10-ekat-eyro-apokalypse-i-archi-gia-to-xeplyma-vromikoy-chrimatos-tin-teleytaia-trietia",
-      "date": "2026-12-29T11:21:40+00:00",
-      "summary": " Τα 10 εκατ. ευρώ ξεπερνά την τελευταία τριετία η αδήλωτη περιουσία υπόχρεων «πόθεν έσχες», που είτε δεν είχαν προβεί σε δηλώσεις, είτε οι δηλώσεις τους ήταν ανακριβείς, σύμφωνα με τα&#8230; \n  Αδήλωτη περιουσία 10 εκατ. ευρώ αποκάλυψε η Αρχή για το ξέπλυμα βρώμικου χρήματος την τελευταία τριετία  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/01/banknotes1-.jpg",
-      "categories": [
-        "Κοινωνία",
-        "ΔΙΚΑΣΤΙΚΟ ΡΕΠΟΡΤΑΖ",
-        "ΞΕΠΛΥΜΑ ΧΡΗΜΑΤΟΣ",
-        "ΠΟΘΕΝ ΕΣΧΕΣ"
-      ],
-      "id": "96be0ada03423c397aa803f2",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "HELLENiQ ENERGY: 32 νέοι απόφοιτοι στο πρόγραμμα «Empowering Future Leaders»",
-      "link": "https://www.skai.gr/news/business/helleniq-energy-programma-apasxolisis-gia-32-neous-apofoitous",
-      "date": "2026-12-29T11:20:12+00:00",
-      "summary": "Στον δεύτερο κύκλο εντάχθηκαν 14 απόφοιτοι, οι οποίοι θα εργαστούν σε διαφορετικές εταιρείες και μονάδες του Ομίλου για δύο χρόνια",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/helleniq_energy_3.png?itok=Wi6Kjnap",
-      "categories": [
-        "BUSINESS"
-      ],
-      "id": "4b976af83faa6e2d18de87d5",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Θεμιστοκλέους στον ΣΚΑΪ 100,3: Σύσταση για μάσκες σε όλους τους χώρους υγείας -Τι είπε για την εικόνα της Ελλάδας σε σχέση με την Ευρώπη",
-      "link": "https://www.skai.gr/news/politics/themistokleous-ston-skai-1003-systasi-gia-maskes-se-olous-tous-xorous-ygeias",
-      "date": "2026-12-29T11:13:21+00:00",
-      "summary": "Ο υφυπουργός Υγείας εμφανίστηκε καθησυχαστικός για τις αντοχές του ΕΣΥ και απηύθυνε νέα έκκληση για εμβολιασμό - Τουλάχιστον έως τις αρχές Φεβρουαρίου το κύμα της γρίπης",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-07/themistokleous-ape.jpeg?itok=QJUdu6qY",
-      "categories": [
-        "Πολιτική"
-      ],
-      "id": "8cc2da693c943ada82daa781",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Από το Μεξικό τα 60 κιλά κοκαΐνης που εντοπίστηκαν στο αεροδρόμιο «Ελ. Βενιζέλος» – Η Γαλλία ενημέρωσε τις ελληνικές Αρχές",
-      "link": "https://lawandorder.gr/mexiko-60-kokainis-entopistikan-aerodromio-29-12/",
-      "date": "2026-12-29T11:12:58+00:00",
-      "summary": "Νέα στοιχεία έρχονται στη δημοσιότητα για το φορτίο κοκαΐνης που κατασχέθηκε από τις ελληνικές Αρχές...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/kokaini-aerodromio-29-12-2026-2.jpg",
-      "categories": [],
-      "id": "cc34a8dfdf39751398b38ce4",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "CXMT: Ο κινεζικός κολοσσός βγήκε από τη «μαύρη λίστα» του Πενταγώνου",
-      "link": "https://www.naftemporiki.gr/finance/world/2209507/cxmt-o-kinezikos-kolossos-vgike-apo-ti-mayri-lista-toy-pentagonoy/?utm_source=rss&utm_medium=rss&utm_campaign=cxmt-o-kinezikos-kolossos-vgike-apo-ti-mayri-lista-toy-pentagonoy",
-      "date": "2026-12-29T11:11:57+00:00",
-      "summary": " Εκτός «μαύρης λίστας» με τις εταιρείες που κατηγορούνται ότι υποστηρίζουν τον κινεζικό στρατό έθεσε το Πεντάγωνο την κινεζική ChangXin Memory Technologies (CXMT). \nΤο αμερικανικό υπουργείο Άμυνας ανακοίνωσε ότι αφαιρεί την&#8230; \n  CXMT: Ο κινεζικός κολοσσός βγήκε από τη «μαύρη λίστα» του Πενταγώνου  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/08/CXMT.jpg",
-      "categories": [
-        "Διεθνή",
-        "ΗΠΑ",
-        "ΚΙΝΑ",
-        "ΤΕΧΝΗΤΗ ΝΟΗΜΟΣΥΝΗ",
-        "ΤΣΙΠ"
-      ],
-      "id": "1747779ccfac1a5519d64e1e",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "«Akis' Food Tour» με τον Άκη Πετρετζίκη - Έρχεται στον ΣΚΑΪ με τον 5ο κύκλο και φέρνει νέες γευστικές περιπέτειες",
-      "link": "https://www.skai.gr/news/entertainment/akis-food-tour-me-ton-aki-petretziki-erxetai-ston-skai-kai-fernei-nees-geystikes-peripetei",
-      "date": "2026-12-29T11:11:22+00:00",
-      "summary": "Πρεμιέρα, την Παρασκευή 15 Ιανουαρίου στις 22.20, στον ΣΚΑΪ",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2026-12/07320f7a-3d17-48ad-9bf6-c8abc1cb1000.jpg?itok=CfUp1fF4",
-      "categories": [
-        "Ψυχαγωγία"
-      ],
-      "id": "4f76431c7e169a6723b60377",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "«Αρχαία Πύδνα: Άνθρωποι και Τόπος, στην πλοκή της Ιστορίας»",
-      "link": "https://www.naftemporiki.gr/culture/museums/2209487/archaia-pydna-anthropoi-kai-topos-stin-ploki-tis-istorias/?utm_source=rss&utm_medium=rss&utm_campaign=archaia-pydna-anthropoi-kai-topos-stin-ploki-tis-istorias",
-      "date": "2026-12-29T11:09:29+00:00",
-      "summary": " Μόνιμη έκθεση με θέμα «Αρχαία Πύδνα: Άνθρωποι και Τόπος, στην πλοκή της Ιστορίας», αφιερωμένη σε μία από τις σημαντικότερες πόλεις του Μακεδονικού Βασιλείου, θα παρουσιάσει το Υπουργείο Πολιτισμού στο Αρχαιολογικό&#8230; \n  «Αρχαία Πύδνα: Άνθρωποι και Τόπος, στην πλοκή της Ιστορίας»  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/Master-2.jpg",
-      "categories": [
-        "Μουσεία",
-        "ΑΡΧΑΙΟΛΟΓΙΑ",
-        "ΑΤΟΜΑ ΜΕ ΑΝΑΠΗΡΙΑ",
-        "ΘΕΣΣΑΛΟΝΙΚΗ",
-        "ΛΙΝΑ ΜΕΝΔΩΝΗ",
-        "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ"
-      ],
-      "id": "eee4ed501f10fae522f6a4ec",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Ανακαλύφθηκε άγνωστος δεινόσαυρος «τανκ» που ζούσε στην Αμερική",
-      "link": "https://www.naftemporiki.gr/techscience/2209508/anakalyfthike-agnostos-deinosayros-tank-poy-zoyse-stin-ameriki/?utm_source=rss&utm_medium=rss&utm_campaign=anakalyfthike-agnostos-deinosayros-tank-poy-zoyse-stin-ameriki",
-      "date": "2026-12-29T11:08:41+00:00",
-      "summary": " Ομάδα παλαιοντολόγων περιγράφει σε μελέτη της ένα άγνωστο μέχρι σήμερα είδος αγκυλόσαυρου που ανακαλύφθηκε στην ανατολική Γιούτα το οποίο ρίχνει νέο φως στην πρώιμη εξελικτική ιστορία των θωρακισμένων δεινοσαύρων στη&#8230; \n  Ανακαλύφθηκε άγνωστος δεινόσαυρος «τανκ» που ζούσε στην Αμερική  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/thorakismenosdeinosauros1.jpg",
-      "categories": [
-        "Τεχνολογία & Επιστήμη",
-        "ΔΕΙΝΟΣΑΥΡΟΙ",
-        "ΠΑΛΑΙΟΝΤΟΛΟΓΙΑ"
-      ],
-      "id": "a5a55bfea401d30d5336981d",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Τέλη κυκλοφορίας 2027: Λήγει η προθεσμία – Τι ισχύει με πρόστιμα και ακινησία οχήματος",
-      "link": "https://www.naftemporiki.gr/auto/2209513/teli-kykloforias-2027-ligei-i-prothesmia-ti-ischyei-me-prostima-kai-akinisia-ochimatos/?utm_source=rss&utm_medium=rss&utm_campaign=teli-kykloforias-2027-ligei-i-prothesmia-ti-ischyei-me-prostima-kai-akinisia-ochimatos",
-      "date": "2026-12-29T11:07:38+00:00",
-      "summary": " Εκπνέει την Πέμπτη 31 Δεκεμβρίου 2026 η προθεσμία για την πληρωμή των τελών κυκλοφορίας, καθώς δεν προβλέπεται να δοθεί παράταση. \nΟι ιδιοκτήτες οχημάτων που δεν θα εξοφλήσουν εμπρόθεσμα τα τέλη&#8230; \n  Τέλη κυκλοφορίας 2027: Λήγει η προθεσμία &#8211; Τι ισχύει με πρόστιμα και ακινησία οχήματος  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/kinisi.jpg",
-      "categories": [
-        "Auto",
-        "myCAR",
-        "ΑΑΔΕ",
-        "ΤΕΛΗ ΚΥΚΛΟΦΟΡΙΑΣ 2027"
-      ],
-      "id": "caf9578dff8bcd9d9425e265",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Ουκρανία: Τρεις νεκροί από ρωσική επίθεση στη Ζαπορίζια – Διακοπές ρεύματος σε εννέα περιφέρειες",
-      "link": "https://www.naftemporiki.gr/kosmos/2209510/oykrania-treis-nekroi-apo-rosiki-epithesi-sti-zaporizia-diakopes-reymatos-se-ennea-perifereies/?utm_source=rss&utm_medium=rss&utm_campaign=oykrania-treis-nekroi-apo-rosiki-epithesi-sti-zaporizia-diakopes-reymatos-se-ennea-perifereies",
-      "date": "2026-12-29T11:05:18+00:00",
-      "summary": " Τουλάχιστον τρεις άνθρωποι έχασαν τη ζωή τους από ρωσική επίθεση που σημειώθηκε το πρωί στη Ζαπορίζια της Ουκρανίας, σύμφωνα με ανακοίνωση του περιφερειακού κυβερνήτη, Μιχαΐλο Σέμκιν. \nΟι ρωσικές δυνάμεις έχουν&#8230; \n  Ουκρανία: Τρεις νεκροί από ρωσική επίθεση στη Ζαπορίζια – Διακοπές ρεύματος σε εννέα περιφέρειες  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2026/12/KYIV-1.jpg",
-      "categories": [
-        "Κόσμος",
-        "ΟΥΚΡΑΝΙΑ",
-        "ΠΟΛΕΜΟΣ ΣΤΗΝ ΟΥΚΡΑΝΙΑ",
-        "ΡΩΣΙΑ"
-      ],
-      "id": "97a9808cfacc189a01fbafe6",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "40 άτομα απέκρυψαν 10 εκατ. ευρώ από τα πόθεν έσχες, ανάμεσά τους οι 4 κατηγορούμενοι διαιτητές -Οι 15 σοβαρότερες περιπτώσεις και ποιοι είναι",
-      "link": "https://www.skai.gr/news/finance/pothen-esxes-adiloti-periousia-10-ekat-eyro-entopise-i-arxi-gia-to-kseplyma",
-      "date": "2026-12-29T11:03:47+00:00",
-      "summary": "Στο μικροσκόπιο διαιτητές που φέρονται να εμπλέκονται σε στημένους αγώνες μπάσκετ, ελεγκτές δόμησης, εργολάβοι και δημόσιοι υπάλληλοι",
-      "sources": [
-        "Skai.gr: Ροή Ειδήσεων"
-      ],
-      "weight": 1.0,
-      "image": "https://cdn.skai.gr/sites/default/files/styles/article_16_9/public/2023-08/pothen_documents_shutterstock_543880450.jpg?itok=1zaa-vQD",
-      "categories": [
-        "Οικονομία"
-      ],
-      "id": "97e3793c1be31f695411cdcb",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Επιστροφή ενοικίου: Μέχρι αύριο (30/12) οι διορθώσεις στις δηλώσεις Ε1 – Πότε θα γίνουν οι πληρωμές",
-      "link": "https://lawandorder.gr/epistrofi-enoikiou-mechri-avrio-30-12-diorthoseis/",
-      "date": "2026-12-29T10:58:57+00:00",
-      "summary": "Προθεσμία έως και αύριο, 30 Δεκεμβρίου 2026, μπορούν να υποβληθούν ή να τροποποιηθούν οι δηλώσεις...",
-      "sources": [
-        "Law & Order"
-      ],
-      "weight": 1.0,
-      "image": "https://lawandorder.gr/wp-content/uploads/2026/12/polykatoikies-spitia-athina-29-12-2026.jpg",
-      "categories": [],
-      "id": "fe0093f937502cadfd5a5f45",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
-    },
-    {
-      "title": "Επεισοδιακή καταδίωξη ανήλικου οδηγού στην Ανάβυσσο",
-      "link": "https://www.naftemporiki.gr/society/2209504/epeisodiaki-katadioxi-anilikoy-odigoy-stin-anavysso/?utm_source=rss&utm_medium=rss&utm_campaign=epeisodiaki-katadioxi-anilikoy-odigoy-stin-anavysso",
-      "date": "2026-12-29T10:57:52+00:00",
-      "summary": " Ένας ανήλικος οδηγός Ι.Χ. που δεν διέθετε δίπλωμα οδήγησης, συνελήφθη μετά από καταδίωξη στην Ανάβυσσο. \nΣύμφωνα με την ΕΛΑΣ, περίπου στη 01:10, πλήρωμα περιπολικού της Άμεσης Δράσης έκανε σήμα για&#8230; \n  Επεισοδιακή καταδίωξη ανήλικου οδηγού στην Ανάβυσσο  -  Η ΝΑΥΤΕΜΠΟΡΙΚΗ  ",
-      "sources": [
-        "Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
-      ],
-      "weight": 1.0,
-      "image": "https://www.naftemporiki.gr/wp-content/uploads/2025/10/ELAS_peripoliko.jpg",
-      "categories": [
-        "Κοινωνία",
-        "ΑΝΗΛΙΚΟΙ",
-        "ΑΣΤΥΝΟΜΙΚΟ ΔΕΛΤΙΟ",
-        "ΠΑΡΑΒΑΤΙΚΟΤΗΤΑ ΑΝΗΛΙΚΩΝ"
-      ],
-      "id": "cf958adca4e0c0106f925f29",
-      "selected_at": "2026-12-29T11:25:02.585132+00:00"
     }
   ],
   "v02_initialized": true,
