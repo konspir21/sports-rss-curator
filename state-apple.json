@@ -1,6 +1,38 @@
 {
   "selected": [
     {
+      "title": "Your iPhone Can Show You Where You Went in 2026",
+      "link": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
+      "date": "2027-01-02T06:00:11+00:00",
+      "summary": " If you can't remember the name of a restaurant you visited on vacation in 2026,  Apple Maps  may have saved it even if you never asked for directions. Open Maps on your iPhone, tap Places, then tap  Visited Places . Tap All Visits to browse your history, or narrow your search by city, category, or date. Visited Places is available in select region",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2025/07/iOS-26-Maps-Glass.jpg",
+      "categories": [
+        "No Linkback"
+      ],
+      "id": "f5accf6f6e117b378665528c",
+      "selected_at": "2027-01-02T06:40:21.327175+00:00"
+    },
+    {
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "link": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+      "date": "2027-01-02T04:32:46+00:00",
+      "summary": "    GymKit has been one of Apple Watch’s smartest fitness features since it launched in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. \n\n\n\n With iOS 27, Apple is expanding that idea beyond  Apple Watch . I tested the new GymKit",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "e8a7c086439ab9855d1dedee",
+      "selected_at": "2027-01-02T06:40:21.327175+00:00"
+    },
+    {
       "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
       "link": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
       "date": "2027-01-01T23:35:10+00:00",
@@ -1360,77 +1392,6 @@
         "Gadgets"
       ],
       "id": "b5f4f11f4c757b6c23caa52b",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Apple wants to make the iPhone Duo’s invisible camera actually good",
-      "link": "https://www.cultofmac.com/news/apple-wants-iphone-duos-invisible-camera-actually-good",
-      "date": "2026-12-30T06:26:27+00:00",
-      "summary": "   \n Apple’s next-generation under-display camera could deliver much better selfies, but the upgrade is still years away. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/10/iPhone-Duo-1.jpeg",
-      "categories": [
-        "News",
-        "iPhone Duo"
-      ],
-      "id": "881842a89b03ebddf3f9b475",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "A silly Apple typo is causing iPhones to run out of storage",
-      "link": "https://www.cultofmac.com/news/a-silly-apple-typo-causing-iphones-run-out-of-storage",
-      "date": "2026-12-30T05:05:18+00:00",
-      "summary": "   \n A typo on Apple’s end is causing some iPhones to download the same AirPods Pro 3 firmware update hundreds of times. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2025/10/AirPods-Pro-3-Buds-on-Wood-2040x1530-1.jpeg",
-      "categories": [
-        "News",
-        "AirPods Pro 3"
-      ],
-      "id": "fc5fe2f8a7199149bb94f8ef",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Hacker Stole Google Gemini AI Code",
-      "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
-      "date": "2026-12-30T00:48:39+00:00",
-      "summary": "Google  today said  that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemini models.\n \n\n \n \n \nCode from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen before Google's security team blocked the hacker's access. Hydrogen a",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
-      "categories": [
-        "Gemini",
-        "Google"
-      ],
-      "id": "721e1da85e2be4ddedb03631",
-      "selected_at": "2026-12-30T06:59:32.321054+00:00"
-    },
-    {
-      "title": "iPhone’s jiggle mode might get massive makeover",
-      "link": "https://www.cultofmac.com/news/iphone-home-screen-jiggle-mode-changes",
-      "date": "2026-12-30T00:41:04+00:00",
-      "summary": "   \n Apple reportedly is testing sweeping changes to how you edit the iPhone's Home Screen. An iOS beta contains big jiggle mode tweaks. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/iPhone-Home-Screen-editing-changes-rumor.jpg.webp",
-      "categories": [
-        "News",
-        "Top Stories",
-        "Apple rumors",
-        "iOS 27",
-        "iPhone"
-      ],
-      "id": "67360de54d72e3d080883a22",
       "selected_at": "2026-12-30T14:59:26.628662+00:00"
     }
   ],
