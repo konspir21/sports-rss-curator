@@ -1,6 +1,72 @@
 {
   "selected": [
     {
+      "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "link": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+      "date": "2027-01-01T23:35:10+00:00",
+      "summary": "     Apple’s four-day New Year sale  is live in Japan, where it’s already January 2. Select Macs come with an Apple Gift Card worth up to ¥48,000 (about $295). Four iPhone models qualify for both a gift card and a free limited-edition AirTag. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-japan-new-year-daruma-airtag-2027.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "df226449e7e9ea75d71623d4",
+      "selected_at": "2027-01-02T00:14:46.900189+00:00"
+    },
+    {
+      "title": "Three Apple Stores Temporarily Closing Later This Month",
+      "link": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/",
+      "date": "2027-01-01T21:49:40+00:00",
+      "summary": " Three of Apple's retail stores will be temporarily closed for renovations later this month:  Apple King of Prussia  (Philadelphia area) starting January 10,  Apple Manchester Arndale  (England) starting January 17, and  Apple Southdale  (Minneapolis area) starting January 24. The stores will likely remain closed for several months. Tag:  Apple Sto",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/11/Wooden-Apple-Logo-Feature.jpg",
+      "categories": [
+        "No Linkback",
+        "Apple Store"
+      ],
+      "id": "8f1ff3a52d1dd6dde968a123",
+      "selected_at": "2027-01-02T00:14:46.900189+00:00"
+    },
+    {
+      "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "link": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
+      "date": "2027-01-01T20:00:12+00:00",
+      "summary": "Twenty years ago, Apple greeted visitors to its website with an 11-word message just eight days before Steve Jobs unveiled the original iPhone.\n \n\n \n \n \n\"The first 30 years were just the beginning. Welcome to 2007,\" read the message above a backlit Apple logo on January 1, 2007.\n \n\n \nAs we  pointed out at the time , Apple had done something similar",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png",
+      "categories": [
+        "Featured",
+        "iPhone"
+      ],
+      "id": "a7c569808960656401294412",
+      "selected_at": "2027-01-02T00:14:46.900189+00:00"
+    },
+    {
+      "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "link": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+      "date": "2027-01-01T19:58:00+00:00",
+      "summary": "    Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s  new smart lighting lineup  includes six new products with plenty of great use cases. \n\n\n\n  more… ",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "7d7480b1b42b4148e046ad6b",
+      "selected_at": "2027-01-02T00:14:46.900189+00:00"
+    },
+    {
       "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
       "link": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
       "date": "2027-01-01T17:38:59+00:00",
@@ -1366,137 +1432,6 @@
       ],
       "id": "67360de54d72e3d080883a22",
       "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
-      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
-      "date": "2026-12-30T00:14:24+00:00",
-      "summary": "    Earlier this month,  Apple detailed its plans  to comply with new age assurance legislation taking effect in California. In a  new support document  published today, the company has officially revealed more information — and says that changes take effect today. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "361a7975c60441a3c6fdbe43",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
-    },
-    {
-      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-      "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
-      "date": "2026-12-29T23:05:08+00:00",
-      "summary": "    Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "86e4a47376af6a4a799e9d19",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
-    },
-    {
-      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
-      "link": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
-      "date": "2026-12-29T21:16:50+00:00",
-      "summary": "    Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-03.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "2055cc562d46f7d60fd990ff",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
-    },
-    {
-      "title": "Apple Watch Series 12 drops back to lowest price ever",
-      "link": "https://www.cultofmac.com/deals/apple-watch-deal",
-      "date": "2026-12-29T20:22:34+00:00",
-      "summary": "   \n Fresh discounts slash 100 bucks off the price of Apple Watch Series 12, in both sizes and many strap options. \n (via  Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals. ) ",
-      "sources": [
-        "Cult of Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://www.cultofmac.com/wp-content/uploads/2026/04/Apple-Watch-Series-12-deal.jpg",
-      "categories": [
-        "Deals",
-        "Apple deals",
-        "Apple Watch",
-        "Apple Watch Series 12"
-      ],
-      "id": "3232c6228cc6e4911a82d900",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "HomeView is getting a new wall mount option with one key advantage",
-      "link": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
-      "date": "2026-12-29T20:13:56+00:00",
-      "summary": "    If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "8dd2ced59bff101a14085876",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
-    },
-    {
-      "title": "watchOS 27 has three new updates for Apple Watch faces",
-      "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
-      "date": "2026-12-29T20:11:12+00:00",
-      "summary": "    watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "a99f6c0099b29ebd64e55ec2",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
-    },
-    {
-      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
-      "link": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
-      "date": "2026-12-29T20:00:35+00:00",
-      "summary": "    You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1. \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-TV-4K-261013.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "93e38a75b6ec2655426b80a3",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
-    },
-    {
-      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
-      "link": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
-      "date": "2026-12-29T19:23:53+00:00",
-      "summary": "Anthropic included an undisclosed fraud detection test in its Claude desktop app that was collecting extensive amounts of device data from users. The  code has been removed  after customer backlash, but some Claude users  described it as spyware  and have lost trust in the company.\n \n\n \n \n \nFrom December 15 to December 27, Anthropic's desktop app r",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
-      "categories": [
-        "Anthropic"
-      ],
-      "id": "5fd91c8bcba773536475775a",
-      "selected_at": "2026-12-30T00:25:51.957247+00:00"
     }
   ],
   "v02_initialized": true,
