@@ -1,6 +1,73 @@
 {
   "selected": [
     {
+      "title": "Top Stories: Apple's 2027 Plans, iPhone Rumors, and More",
+      "link": "https://www.macrumors.com/2027/01/02/top-stories-apple-2027-plans/",
+      "date": "2027-01-02T14:00:12+00:00",
+      "summary": "Happy New Year! After a busy 2026 for Apple, it looks like 2027 might end being even busier, so buckle up and enjoy the ride!\n \n\n \n \n \nWe've got a full guide outlining what we're expecting from Apple this year, plus fresh rumors specifically about a couple of the upcoming iPhone models, as well as a look back at rumors for the original iPhone 20 ye",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2027/01/top-stories-2027-01-02.jpg",
+      "categories": [
+        "Featured",
+        "Top Stories"
+      ],
+      "id": "9efd84ddd9de9885761daca3",
+      "selected_at": "2027-01-02T14:05:12.889574+00:00"
+    },
+    {
+      "title": "Apple New Year deals: MacBook Air $300 off, Series 12 $100 off, Mac Studio all-time low, AirPods, more",
+      "link": "https://9to5mac.com/2027/01/02/apple-new-year-deals-macbook-air-300-off-series-12-100-off-mac-studio-all-time-low-airpods-more/",
+      "date": "2027-01-02T12:21:30+00:00",
+      "summary": "    We are bringing in the New Year with a host of price drops on Apple gear, starting with the return of Amazon all-time lows on  Apple Watch Series 12 at  $100 off  , as well as  AirPods Pro 3 at  $50 off   and  AirPods Max 2 at  $100 off  . \n\n\n\n But another serious headliner here, and one that might not stick around for long, is the return of Bl",
+      "sources": [
+        "9to5Mac"
+      ],
+      "weight": 1.0,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/Apple-New-Years-2027-deals.jpg?quality=82&strip=all&w=1600",
+      "categories": [
+        "News"
+      ],
+      "id": "958e31a720c93c5b7b22c1e8",
+      "selected_at": "2027-01-02T14:05:12.889574+00:00"
+    },
+    {
+      "title": "Gmail Is Losing Two Features This Month: Here's What to Do",
+      "link": "https://www.macrumors.com/2027/01/02/gmail-losing-two-features-this-month/",
+      "date": "2027-01-02T12:00:04+00:00",
+      "summary": "You can still read your Gmail and Yahoo Mail messages in one inbox on your iPhone when Google  discontinues two features  this month.\n \n\n \n \n \nGmail will stop fetching messages from other email providers using POP. Google is also dropping Gmailify, which lets Gmail sort messages and filter out spam for linked accounts.\n \n\n \nTo find out if you're af",
+      "sources": [
+        "MacRumors: Mac News and Rumors - All Stories"
+      ],
+      "weight": 1.0,
+      "image": "https://images.macrumors.com/article-new/2026/12/gmail.png",
+      "categories": [
+        "Featured",
+        "Gmail"
+      ],
+      "id": "910f10b9823a37f4ea27078b",
+      "selected_at": "2027-01-02T14:05:12.889574+00:00"
+    },
+    {
+      "title": "Run Windows apps on your Mac with a $9.97 Windows 11 Pro license",
+      "link": "https://www.macworld.com/article/3317702/run-windows-apps-on-your-mac-with-a-9-97-windows-11-pro-license.html",
+      "date": "2027-01-02T08:00:22+00:00",
+      "summary": "  Macworld  \n  \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Run Windows apps on your Mac in Parallels Desktop with a  Microsoft Windows 11 Pro  lifetime license for $9.97 (reg. $199). \n\n\n\n There are still a few apps out there that just don’t have a Mac version, from certain games to accounting and work tools. Parallels Desktop and VMware Fusion can run them",
+      "sources": [
+        "Macworld - News, Tips & Reviews from the Apple Experts"
+      ],
+      "weight": 1.0,
+      "image": "https://www.macworld.com/wp-content/uploads/2027/01/3317702-0-90421300-1798876821-Windows-11-Pro-4.jpg?quality=50&strip=all",
+      "categories": [
+        "Windows",
+        "Windows"
+      ],
+      "id": "dc20603a396721a65edd0c17",
+      "selected_at": "2027-01-02T14:05:12.889574+00:00"
+    },
+    {
       "title": "Your iPhone Can Show You Where You Went in 2026",
       "link": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
       "date": "2027-01-02T06:00:11+00:00",
@@ -1306,92 +1373,6 @@
         "iPad mini"
       ],
       "id": "d6fb5928776867b7bb743183",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Mac pricing went crazy this year. Here’s how bad it got",
-      "link": "https://www.macworld.com/article/3310988/the-mac-blew-up-in-2026-in-the-best-and-worst-ways.html",
-      "date": "2026-12-30T13:55:34+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n 2026 was an excellent year for Mac releases. Apple introduced two new models and updated every other model in the lineup. We even got new displays. The Mac lineup is fresher than ever heading into 2027, and there’s never been a better mix of models to choose from. \n\n\n\n Until you start shopping and you no",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3310988-0-85503000-1798630242-apple-mac-family-2026.jpg?quality=50&strip=all",
-      "categories": [
-        "Desktop PCs, Laptops, Mac, MacBook",
-        "Desktop PCs, Laptops, Mac, MacBook"
-      ],
-      "id": "da5eab27259f110d167ca890",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Mac mini (M6) review: Boosted performance comes at a price",
-      "link": "https://www.macworld.com/article/3310844/mac-mini-m6-review.html",
-      "date": "2026-12-30T12:15:27+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n  At a glance  Expert's Rating   \n  \n  Pros \n \n Significantly more processing power than the Mac mini M4 \n\n\n\n Compact design \n \n \n\n\n\n  Cons \n \n Higher price \n\n\n\n 256GB SSD on base model too small \n \n \n\n\n\n Our Verdict  \n The Mac mini M6 offers significantly more performance than the previous model with the ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3310844-0-52173200-1798632926-Aufmacher_907622.jpg?quality=50&strip=all",
-      "categories": [
-        "Mac Mini",
-        "Mac Mini"
-      ],
-      "id": "eb56b5c8c546051557ff50d0",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
-      "link": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
-      "date": "2026-12-30T12:15:00+00:00",
-      "summary": "    Apple  released  iOS 27 to everyone in September, including a ton of new Siri and Apple Intelligence features. One of the biggest changes here is the addition of an all-new Siri app. This marks the first time that Siri has been offered as a standalone app for iPhone users, once you opt in to Siri AI… \n\n\n\n  more… ",
-      "sources": [
-        "9to5Mac"
-      ],
-      "weight": 1.0,
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/siri-ai-27-light.jpg?quality=82&strip=all&w=1600",
-      "categories": [
-        "News"
-      ],
-      "id": "5581e6166e2e097fd55c182c",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
-      "link": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
-      "date": "2026-12-30T11:24:19+00:00",
-      "summary": "Apple's rumored titanium iPhone 20 Pro variant feels \"unbeatable\" in the hand and could be slightly smaller, according to the Chinese leaker known as \" Fixed Focus Digital .\"\n \n\n \n \n \nIn a new  post on Weibo , Fixed Focus Digital used the phrase \"slightly smaller\" when comparing the titanium \"special edition\" of the iPhone 20 Pro with the aluminum-",
-      "sources": [
-        "MacRumors: Mac News and Rumors - All Stories"
-      ],
-      "weight": 1.0,
-      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
-      "categories": [
-        "iPhone 18 Pro",
-        "iPhone 20 Pro",
-        "20th-Anniversary iPhone",
-        "Fixed Focus Digital"
-      ],
-      "id": "353e238368943029aaa8f6db",
-      "selected_at": "2026-12-30T14:59:26.628662+00:00"
-    },
-    {
-      "title": "Leave frantic wallet searches behind with this 3-pack of slim tracker cards for $39.97",
-      "link": "https://www.macworld.com/article/3317497/leave-frantic-wallet-searches-behind-with-this-3-pack-of-slim-tracker-cards-for-39-97.html",
-      "date": "2026-12-30T08:00:50+00:00",
-      "summary": "  Macworld  \n \n\t\t \n\t\t\t\t\t   \n\t\t\t\t\t\t \n    \n\n\n\n  TL;DR:  Get  three rechargeable KeySmart SmartCards  for $39.97 (reg. $74.97) through Jan. 3, with Apple Find My tracking and up to eight months of battery life per charge. \n\n\n\n Your wallet has a talent for disappearing right when you need to leave. A KeySmart SmartCard makes it easy to find it without ",
-      "sources": [
-        "Macworld - News, Tips & Reviews from the Apple Experts"
-      ],
-      "weight": 1.0,
-      "image": "https://www.macworld.com/wp-content/uploads/2026/12/3317497-0-04112600-1798617650-KeySmart-Gen-2.jpg?quality=50&strip=all",
-      "categories": [
-        "Gadgets",
-        "Gadgets"
-      ],
-      "id": "b5f4f11f4c757b6c23caa52b",
       "selected_at": "2026-12-30T14:59:26.628662+00:00"
     }
   ],
